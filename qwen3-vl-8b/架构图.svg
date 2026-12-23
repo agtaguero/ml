@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" width="1400" height="1000" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>Qwen3-VL-8B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="1000" fill="#ffffff"/>
+<rect x="20" y="96" width="440" height="880" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<rect x="85" y="142" width="310" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="85" y="208" width="310" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M240 188 L240 208" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="85" y="274" width="310" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M240 254 L240 274" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="85" y="340" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M240 320 L240 340" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38" y="408" width="404" height="276" rx="10" fill="#eefaf2" stroke="#2f9e58" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="105" y="446" width="270" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="105" y="489" width="270" height="32" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M240 478 L240 489" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="240" cy="545" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M240 521 L240 532" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="569" width="270" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M240 558 L240 569" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="612" width="270" height="32" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M240 601 L240 612" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="240" cy="668" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M240 644 L240 655" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M240 386 L240 446" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="240" cy="440" r="4" fill="#1c6ff0"/>
+<path d="M240 440 L66 440 L66 545 L227 545" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<circle cx="240" cy="563.5" r="4" fill="#1c6ff0"/>
+<path d="M240 563.5 L66 563.5 L66 668 L227 668" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="75" y="712" width="330" height="64" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M240 681 L240 712" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="480" y="96" width="440" height="880" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="680" y="142" width="220" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="515" y="142" width="150" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<rect x="500" y="222" width="400" height="64" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M790 188 L790 222" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M590 188 L590 222" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M405 744 L470 744 L470 165 L515 165" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#o)"/>
+<rect x="610" y="320" width="240" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<circle cx="730" cy="392" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M730 366 L730 379" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="610" y="432" width="240" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<circle cx="730" cy="504" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M730 478 L730 491" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="610" y="544" width="240" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<circle cx="730" cy="616" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M730 590 L730 603" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M730 286 L730 320" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M730 405 L730 432" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M730 517 L730 544" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="610" y="656" width="240" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M730 629 L730 656" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="610" y="722" width="240" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="610" y="785" width="240" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M730 768 L730 785" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M730 702 L730 722" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="491" y="369" width="110" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M601 392 L717 392" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<rect x="491" y="481" width="110" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M601 504 L717 504" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<rect x="491" y="593" width="110" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M601 616 L717 616" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<rect x="940" y="96" width="440" height="300" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="956" y="142" width="408" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="169" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="196" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="223" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="250" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="940" y="414" width="440" height="266" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="960" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="976.6" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="993.2" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="1009.8" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="1026.4" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="1043" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="1059.6" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="1076.2" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="1092.8" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="1109.4" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="1126" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="1142.6" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="1159.2" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="1175.8" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="1192.4" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="1209" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="1225.6" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="1242.2" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="1258.8" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="1275.4" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="1292" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="1308.6" y="570" width="14.6" height="26" rx="3" fill="#ffa94d"/>
+<rect x="1325.2" y="570" width="14.6" height="26" rx="3" fill="#74c0fc"/>
+<rect x="1341.8" y="570" width="14.6" height="26" rx="3" fill="#8ce99a"/>
+<rect x="940" y="698" width="440" height="278" rx="12" fill="#fafffb" stroke="#2f9e58" stroke-width="1.6"/>
+<rect x="956" y="742" width="408" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="769" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="796" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="823" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="850" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="877" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Qwen3-VL-8B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">视觉语言模型（VLM）：把图片切块编码成“视觉 token”，和文字 token 排在一起，交给你已经学过的 Qwen3-8B</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">1. 视觉编码器（ViT，27 层）</text>
+<text x="240" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">输入图片</text>
+<text x="240" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">例：1024 × 1024 像素</text>
+<text x="240" y="227.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">切成 16 × 16 的小块（patch）</text>
+<text x="240" y="245.5" font-size="13" text-anchor="middle" fill="#48527a">64 × 64 = 4096 块</text>
+<text x="240" y="293.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Patch Embedding（Conv3d）</text>
+<text x="240" y="311.5" font-size="13" text-anchor="middle" fill="#48527a">每块 → 1152 维；视频每 2 帧合并</text>
+<text x="240" y="359.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">加可学习位置向量</text>
+<text x="240" y="377.5" font-size="13" text-anchor="middle" fill="#48527a">按图片尺寸做插值</text>
+<text x="52" y="432" font-size="15" font-weight="700" text-anchor="start" fill="#1e7a43">ViT Block × 27</text>
+<text x="240" y="467.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm ①</text>
+<text x="240" y="510.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">双向自注意力，16 头 + 2D RoPE</text>
+<text x="240" y="551" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="240" y="590.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm ②</text>
+<text x="240" y="633.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MLP：1152 → 4304 → 1152</text>
+<text x="240" y="674" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="240" y="731.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Merger：相邻 2 × 2 块合并</text>
+<text x="240" y="749.5" font-size="13" text-anchor="middle" fill="#48527a">4 × 1152 = 4608 → 4096（对齐语言模型）</text>
+<text x="240" y="767.5" font-size="13" text-anchor="middle" fill="#48527a">4096 块 → 1024 个视觉 token</text>
+<text x="44" y="816" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">一张图占多少 token？</text>
+<text x="44" y="839" font-size="14" text-anchor="start" fill="#1b2550">每边 ÷16 切块，再 ÷2 合并，等于每 32×32 像素 1 个 token：</text>
+<text x="44" y="862" font-size="14" text-anchor="start" fill="#1b2550">token 数 ≈（宽 ÷ 32）×（高 ÷ 32）</text>
+<text x="44" y="885" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">为什么要合并？</text>
+<text x="44" y="908" font-size="14" text-anchor="start" fill="#1b2550">图片块数量很大，先压缩 4 倍，语言模型才负担得起。</text>
+<text x="498" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">2. 语言模型（Qwen3-8B 结构，36 层）</text>
+<text x="790" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">文字 token → Embedding</text>
+<text x="790" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">151936 → 4096</text>
+<text x="590" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">视觉 token</text>
+<text x="590" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">1024 × 4096</text>
+<text x="700" y="241.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">按顺序拼成一条序列</text>
+<text x="700" y="259.5" font-size="13" text-anchor="middle" fill="#48527a">&lt;vision_start&gt; 图 图 … 图 &lt;vision_end&gt; 这是什么？</text>
+<text x="700" y="277.5" font-size="13" text-anchor="middle" fill="#48527a">占位符 &lt;image_pad&gt; 的位置换成视觉 token</text>
+<text x="730" y="339.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">DecoderLayer 1</text>
+<text x="730" y="357.5" font-size="13" text-anchor="middle" fill="#48527a">GQA + SwiGLU（同 Qwen3-8B）</text>
+<text x="730" y="398" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="730" y="451.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">DecoderLayer 2</text>
+<text x="730" y="469.5" font-size="13" text-anchor="middle" fill="#48527a">GQA + SwiGLU（同 Qwen3-8B）</text>
+<text x="730" y="510" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="730" y="563.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">DecoderLayer 3</text>
+<text x="730" y="581.5" font-size="13" text-anchor="middle" fill="#48527a">GQA + SwiGLU（同 Qwen3-8B）</text>
+<text x="730" y="622" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="730" y="675.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">DecoderLayer 4 ～ 36</text>
+<text x="730" y="693.5" font-size="13" text-anchor="middle" fill="#48527a">结构不变</text>
+<text x="730" y="741.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
+<text x="730" y="759.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 151936</text>
+<text x="730" y="806.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">下一个文字 token</text>
+<text x="546" y="388.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">Merger 1</text>
+<text x="546" y="406.5" font-size="13" text-anchor="middle" fill="#48527a">来自 ViT 第 9 层</text>
+<text x="546" y="500.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">Merger 2</text>
+<text x="546" y="518.5" font-size="13" text-anchor="middle" fill="#48527a">来自 ViT 第 17 层</text>
+<text x="546" y="612.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">Merger 3</text>
+<text x="546" y="630.5" font-size="13" text-anchor="middle" fill="#48527a">来自 ViT 第 25 层</text>
+<text x="498" y="858" font-size="14" text-anchor="start" fill="#1b2550">橙色虚线 = DeepStack：把 ViT 中间层的特征，</text>
+<text x="498" y="881" font-size="14" text-anchor="start" fill="#1b2550">直接加到语言模型前 3 层输出的视觉位置上。</text>
+<text x="498" y="904" font-size="14" text-anchor="start" fill="#1b2550">语言模型的因果自注意力同时处理文字和图片，</text>
+<text x="498" y="927" font-size="14" text-anchor="start" fill="#1b2550">不需要交叉注意力。</text>
+<text x="958" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">3. DeepStack 为什么有用</text>
+<text x="965" y="160.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">ViT 层</text>
+<text x="1115" y="160.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">大致侧重</text>
+<text x="965" y="187.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">第 9 层（浅）</text>
+<text x="1115" y="187.5" font-size="13.5" text-anchor="start" fill="#1b2550">边缘、纹理、文字笔画等细节</text>
+<text x="965" y="214.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">第 17 层（中）</text>
+<text x="1115" y="214.5" font-size="13.5" text-anchor="start" fill="#1b2550">部件、局部结构</text>
+<text x="965" y="241.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">第 25 层（深）</text>
+<text x="1115" y="241.5" font-size="13.5" text-anchor="start" fill="#1b2550">物体、场景等语义</text>
+<text x="965" y="268.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">第 27 层（最后）</text>
+<text x="1115" y="268.5" font-size="13.5" text-anchor="start" fill="#1b2550">走主路，直接变成视觉 token</text>
+<text x="958" y="304" font-size="14" text-anchor="start" fill="#1b2550">只用最后一层会丢细节；把浅层也送进去，</text>
+<text x="958" y="327" font-size="14" text-anchor="start" fill="#1b2550">有利于 OCR、小物体和精确定位，而且</text>
+<text x="958" y="350" font-size="14" text-anchor="start" fill="#1b2550">不增加 token 数量。（左列为从 1 开始计数）</text>
+<text x="958" y="444" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">4. 位置编码：交错 MRoPE</text>
+<text x="958" y="472" font-size="14" text-anchor="start" fill="#1b2550">每个 token 有三个坐标（时间 t, 高 h, 宽 w）：</text>
+<text x="958" y="495" font-size="14" text-anchor="start" fill="#1b2550">• 文字：t = h = w，等价于普通 RoPE</text>
+<text x="958" y="518" font-size="14" text-anchor="start" fill="#1b2550">• 图片：t 不变，h、w 随行列变化</text>
+<text x="958" y="541" font-size="14" text-anchor="start" fill="#1b2550">• 视频：逐帧编码，每帧前插入文字时间戳</text>
+<text x="967.3" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="983.9" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1000.5" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="1017.1" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="1033.7" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1050.3" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="1066.9" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="1083.5" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1100.1" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="1116.7" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="1133.3" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1149.9" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="1166.5" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="1183.1" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1199.7" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="1216.3" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="1232.9" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1249.5" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="1266.1" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="1282.7" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1299.3" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="1315.9" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">t</text>
+<text x="1332.5" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="1349.1" y="588" font-size="12" font-weight="700" text-anchor="middle" fill="#1b2550">w</text>
+<text x="958" y="626" font-size="14" text-anchor="start" fill="#1b2550">三种频率交错分配（24 / 20 / 20），每个坐标都有</text>
+<text x="958" y="649" font-size="14" text-anchor="start" fill="#1b2550">高频和低频，长视频定位更稳。</text>
+<text x="958" y="728" font-size="18" font-weight="700" text-anchor="start" fill="#2f9e58">5. 关键参数</text>
+<text x="965" y="760.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1151" y="760.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="965" y="787.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">视觉编码器</text>
+<text x="1151" y="787.5" font-size="13.5" text-anchor="start" fill="#1b2550">27 层 / 1152 维 / 16 头</text>
+<text x="965" y="814.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">patch / 合并</text>
+<text x="1151" y="814.5" font-size="13.5" text-anchor="start" fill="#1b2550">16 × 16 ／ 2 × 2</text>
+<text x="965" y="841.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">语言模型</text>
+<text x="1151" y="841.5" font-size="13.5" text-anchor="start" fill="#1b2550">36 层 / 4096 维</text>
+<text x="965" y="868.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">Q 头 / KV 头</text>
+<text x="1151" y="868.5" font-size="13.5" text-anchor="start" fill="#1b2550">32 / 8</text>
+<text x="965" y="895.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>
+<text x="1151" y="895.5" font-size="13.5" text-anchor="start" fill="#1b2550">262144</text>
+<text x="956" y="932" font-size="14" text-anchor="start" fill="#1b2550">同类：LLaVA、Gemma 3、InternVL 都是</text>
+<text x="956" y="955" font-size="14" text-anchor="start" fill="#1b2550">“视觉编码器 + 投影层 + 语言模型”三段式。</text>
+</svg>

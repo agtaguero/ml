@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 840" width="1400" height="840" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>Mamba-2.8B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="840" fill="#ffffff"/>
+<rect x="20" y="96" width="380" height="720" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="65" y="142" width="290" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="38" y="216" width="344" height="292" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="95" y="256" width="230" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="95" y="322" width="230" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M210 302 L210 322" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="374" width="230" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M210 354 L210 374" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="210" cy="453" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M210 420 L210 440" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M210 188 L210 256" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="95" cy="279" r="4" fill="#1c6ff0"/>
+<path d="M95 279 L53 279 L53 453 L197 453" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="65" y="532" width="290" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="65" y="581" width="290" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M210 564 L210 581" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="65" y="644" width="290" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M210 627 L210 644" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M210 466 L210 532" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="420" y="96" width="470" height="720" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="515" y="146" width="280" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="515" y="216" width="280" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M655 192 L655 216" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="445" y="306" width="210" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="445" y="378" width="210" height="32" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M550 352 L550 378" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="445" y="436" width="210" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M550 410 L550 436" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="695" y="370" width="170" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M655 262 L655 284 L550 284 L550 306" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M655 284 L780 284 L780 370" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="655" cy="560" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M550 482 L550 560 L642 560" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M780 416 L780 560 L668 560" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="515" y="604" width="280" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M655 573 L655 604" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="910" y="96" width="470" height="410" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="937" y="206" width="96" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<rect x="1097" y="206" width="96" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<rect x="1257" y="206" width="96" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M1033 229 L1097 229" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#o)"/>
+<path d="M1193 229 L1257 229" fill="none" stroke="#e8590c" stroke-width="2.4" marker-end="url(#o)"/>
+<rect x="943" y="290" width="84" height="30" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M985 290 L985 252" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="943" y="140" width="84" height="30" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M985 206 L985 170" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1103" y="290" width="84" height="30" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M1145 290 L1145 252" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1103" y="140" width="84" height="30" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M1145 206 L1145 170" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1263" y="290" width="84" height="30" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M1305 290 L1305 252" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1263" y="140" width="84" height="30" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M1305 206 L1305 170" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="910" y="524" width="470" height="292" rx="12" fill="#fafffb" stroke="#2f9e58" stroke-width="1.6"/>
+<rect x="926" y="566" width="438" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="926" y="593" width="438" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="926" y="620" width="438" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="926" y="647" width="438" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="926" y="674" width="438" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Mamba-2.8B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">完全不用注意力：用一个固定大小的“状态”边读边更新，序列变长时每步的计算量和显存都不变</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
+<text x="210" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="210" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">50280 → 2560（无位置编码）</text>
+<text x="52" y="240" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">MambaBlock × 64</text>
+<text x="210" y="275.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
+<text x="210" y="293.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 2560]</text>
+<text x="210" y="343.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="210" y="393.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Mamba Mixer</text>
+<text x="210" y="411.5" font-size="13" text-anchor="middle" fill="#48527a">见右侧展开</text>
+<text x="210" y="459" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="210" y="553.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm</text>
+<text x="210" y="600.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：2560 → 50280</text>
+<text x="210" y="618.5" font-size="13" text-anchor="middle" fill="#48527a">与 Embedding 共享权重</text>
+<text x="210" y="665.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="44" y="712" font-size="14" text-anchor="start" fill="#1b2550">每层只有一个 Mixer，没有单独的 MLP：</text>
+<text x="44" y="735" font-size="14" text-anchor="start" fill="#1b2550">扩维、门控都已包含在 Mixer 里。</text>
+<text x="44" y="758" font-size="14" text-anchor="start" fill="#1b2550">顺序信息由“逐个更新状态”天然带入。</text>
+<text x="438" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. Mamba Mixer 内部</text>
+<text x="655" y="165.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm(x)</text>
+<text x="655" y="183.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 2560]</text>
+<text x="655" y="235.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">in_proj，切成两路</text>
+<text x="655" y="253.5" font-size="13" text-anchor="middle" fill="#48527a">2560 → 2 × 5120</text>
+<text x="550" y="325.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">因果深度卷积 Conv1d</text>
+<text x="550" y="343.5" font-size="13" text-anchor="middle" fill="#48527a">核大小 4，混合邻近 4 个 token</text>
+<text x="550" y="399.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">SiLU</text>
+<text x="550" y="455.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">选择性 SSM</text>
+<text x="550" y="473.5" font-size="13" text-anchor="middle" fill="#48527a">见右侧：唯一的长程记忆</text>
+<text x="780" y="389.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">SiLU</text>
+<text x="780" y="407.5" font-size="13" text-anchor="middle" fill="#48527a">门控支路</text>
+<text x="540" y="298" font-size="12.5" text-anchor="end" fill="#48527a">主路 5120</text>
+<text x="790" y="298" font-size="12.5" text-anchor="start" fill="#48527a">门控 5120</text>
+<text x="655" y="566" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">⊙</text>
+<text x="655" y="623.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">out_proj</text>
+<text x="655" y="641.5" font-size="13" text-anchor="middle" fill="#48527a">5120 → 2560</text>
+<text x="446" y="694" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">和 Transformer 对照着记</text>
+<text x="446" y="717" font-size="14" text-anchor="start" fill="#1b2550">SSM ≈ 注意力（在 token 之间传递信息）</text>
+<text x="446" y="740" font-size="14" text-anchor="start" fill="#1b2550">门控 ⊙ ≈ SwiGLU（逐个 token 做筛选）</text>
+<text x="446" y="763" font-size="14" text-anchor="start" fill="#1b2550">两者合成一个模块，所以不再需要 MLP 层。</text>
+<text x="928" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">3. 选择性 SSM：状态怎样更新</text>
+<text x="985" y="225.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">h(t−1)</text>
+<text x="985" y="243.5" font-size="13" text-anchor="middle" fill="#48527a">5120 × 16</text>
+<text x="1145" y="225.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">h(t)</text>
+<text x="1145" y="243.5" font-size="13" text-anchor="middle" fill="#48527a">5120 × 16</text>
+<text x="1305" y="225.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">h(t+1)</text>
+<text x="1305" y="243.5" font-size="13" text-anchor="middle" fill="#48527a">5120 × 16</text>
+<text x="1065" y="219" font-size="13.5" font-weight="700" text-anchor="middle" fill="#e8590c">× A′</text>
+<text x="1225" y="219" font-size="13.5" font-weight="700" text-anchor="middle" fill="#e8590c">× A′</text>
+<text x="985" y="310.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">x(t−1)</text>
+<text x="985" y="160.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y(t−1)</text>
+<text x="1145" y="310.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">x(t)</text>
+<text x="1145" y="160.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y(t)</text>
+<text x="1305" y="310.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">x(t+1)</text>
+<text x="1305" y="160.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y(t+1)</text>
+<text x="1154" y="276" font-size="13" text-anchor="start" fill="#48527a">× B′</text>
+<text x="1154" y="194" font-size="13" text-anchor="start" fill="#48527a">× C</text>
+<text x="932" y="350" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">h(t) = A′ · h(t−1) + B′ · x(t)</text>
+<text x="932" y="373" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">y(t) = C · h(t) + D · x(t)</text>
+<text x="932" y="396" font-size="14" text-anchor="start" fill="#1b2550">Δ、B、C 都由当前输入 x(t) 算出：5120 → 160 + 16 + 16，</text>
+<text x="932" y="419" font-size="14" text-anchor="start" fill="#1b2550">Δ 再经 dt_proj 和 softplus；A′ = exp(Δ·A)，</text>
+<text x="932" y="442" font-size="14" text-anchor="start" fill="#1b2550">B′ ≈ Δ·B。“选择性”：Δ 大 → 忘掉旧的、写入当前；</text>
+<text x="932" y="465" font-size="14" text-anchor="start" fill="#1b2550">　　　　　　　　　　Δ 小 → 跳过当前、保留记忆。</text>
+<text x="928" y="554" font-size="18" font-weight="700" text-anchor="start" fill="#2f9e58">4. 与 Transformer 对比</text>
+<text x="935" y="584.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550"></text>
+<text x="1061" y="584.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">Transformer</text>
+<text x="1211" y="584.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">Mamba</text>
+<text x="935" y="611.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">信息传递</text>
+<text x="1061" y="611.5" font-size="13.5" text-anchor="start" fill="#1b2550">每步回看全部历史</text>
+<text x="1211" y="611.5" font-size="13.5" text-anchor="start" fill="#1b2550">只看上一个状态</text>
+<text x="935" y="638.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">训练计算量</text>
+<text x="1061" y="638.5" font-size="13.5" text-anchor="start" fill="#1b2550">随长度平方增长</text>
+<text x="1211" y="638.5" font-size="13.5" text-anchor="start" fill="#1b2550">随长度线性增长</text>
+<text x="935" y="665.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">推理时每步</text>
+<text x="1061" y="665.5" font-size="13.5" text-anchor="start" fill="#1b2550">随历史变长而变慢</text>
+<text x="1211" y="665.5" font-size="13.5" text-anchor="start" fill="#1b2550">固定不变</text>
+<text x="935" y="692.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">推理缓存</text>
+<text x="1061" y="692.5" font-size="13.5" text-anchor="start" fill="#1b2550">KV 随长度增长</text>
+<text x="1211" y="692.5" font-size="13.5" text-anchor="start" fill="#1b2550">固定大小的状态</text>
+<text x="926" y="729" font-size="14" text-anchor="start" fill="#1b2550">短板：状态大小固定，精确回忆很久以前的某个细节不如注意力。</text>
+<text x="926" y="752" font-size="14" text-anchor="start" fill="#1b2550">因此如今主流是混合架构：大部分层用线性结构，</text>
+<text x="926" y="775" font-size="14" text-anchor="start" fill="#1b2550">少数层保留注意力（见 Qwen3-Next）。</text>
+</svg>

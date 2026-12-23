@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 970" width="1400" height="970" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>Llama-3.1-8B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="970" fill="#ffffff"/>
+<rect x="20" y="96" width="420" height="850" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="85" y="142" width="310" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="85" y="205" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M240 188 L240 205" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38" y="264" width="384" height="452" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="125" y="300" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="125" y="359" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M250 346 L250 359" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="125" y="404" width="250" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M250 391 L250 404" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="250" cy="476" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M250 450 L250 463" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="125" y="502" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M250 489 L250 502" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="125" y="561" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M250 548 L250 561" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="125" y="606" width="250" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M250 593 L250 606" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="250" cy="678" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M250 652 L250 665" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M250 251 L250 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="125" cy="323" r="4" fill="#1c6ff0"/>
+<path d="M125 323 L75 323 L75 476 L237 476" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<circle cx="125" cy="525" r="4" fill="#1c6ff0"/>
+<path d="M125 525 L75 525 L75 678 L237 678" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="85" y="738" width="310" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="85" y="787" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M240 770 L240 787" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="85" y="850" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M240 833 L240 850" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M250 691 L250 738" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="460" y="96" width="480" height="850" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="560" y="146" width="280" height="48" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="482" y="238" width="136" height="48" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="482" y="308" width="136" height="48" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M550 286 L550 308" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="632" y="238" width="136" height="48" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="632" y="308" width="136" height="48" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M700 286 L700 308" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="782" y="238" width="136" height="48" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="782" y="308" width="136" height="48" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M850 286 L850 308" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 194 L700 238" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 216 L550 216 L550 238" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 216 L850 216 L850 238" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="482" y="378" width="136" height="34" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="632" y="378" width="136" height="34" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M550 356 L550 378" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 356 L700 378" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="632" y="434" width="136" height="48" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="782" y="434" width="136" height="48" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M700 412 L700 434" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M850 356 L850 434" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="482" y="526" width="436" height="52" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M550 412 L550 526" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 482 L700 526" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M850 482 L850 526" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="550" y="600" width="300" height="48" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M700 578 L700 600" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="550" y="670" width="300" height="34" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M700 648 L700 670" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="960" y="96" width="420" height="330" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="976" y="142" width="388" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="169" width="388" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="196" width="388" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="223" width="388" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="250" width="388" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="277" width="388" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="304" width="388" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="960" y="444" width="420" height="252" rx="12" fill="#fff8fb" stroke="#e0427c" stroke-width="1.6"/>
+<rect x="1070" y="488" width="200" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="985" y="544" width="170" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<rect x="1185" y="544" width="170" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M1170 520 L1170 532 L1070 532 L1070 544" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1170 532 L1270 532 L1270 544" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="1170" cy="614" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M1070 590 L1070 614 L1157 614" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1270 590 L1270 614 L1183 614" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1030" y="642" width="280" height="34" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1170 627 L1170 642" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="960" y="714" width="420" height="232" rx="12" fill="#fafffb" stroke="#2f9e58" stroke-width="1.6"/>
+<rect x="976" y="758" width="388" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="785" width="388" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="812" width="388" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="839" width="388" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="866" width="388" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="976" y="893" width="388" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Llama-3.1-8B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">现代稠密大模型的“标准配方”：Pre-Norm + RMSNorm + RoPE + GQA + SwiGLU，读懂它就读懂了大半开源模型</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
+<text x="240" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids</text>
+<text x="240" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T]</text>
+<text x="240" y="224.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Token Embedding</text>
+<text x="240" y="242.5" font-size="13" text-anchor="middle" fill="#48527a">128256 → 4096（这里不加位置向量）</text>
+<text x="52" y="288" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 32</text>
+<text x="250" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
+<text x="250" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
+<text x="250" y="380.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm ①</text>
+<text x="250" y="423.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">GQA 因果自注意力</text>
+<text x="250" y="441.5" font-size="13" text-anchor="middle" fill="#48527a">32 Q 头 / 8 KV 头，RoPE</text>
+<text x="250" y="482" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="250" y="521.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="250" y="539.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
+<text x="250" y="582.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm ②</text>
+<text x="250" y="625.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MLP（SwiGLU）</text>
+<text x="250" y="643.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 14336 → 4096</text>
+<text x="250" y="684" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="240" y="759.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm</text>
+<text x="240" y="806.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：4096 → 128256</text>
+<text x="240" y="824.5" font-size="13" text-anchor="middle" fill="#48527a">不与 Embedding 共享权重</text>
+<text x="240" y="871.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 采样 → 下一个 token</text>
+<text x="478" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. GQA 注意力（展开）</text>
+<text x="700" y="166.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">u = RMSNorm①(x)</text>
+<text x="700" y="184.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
+<text x="550" y="258.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">q_proj</text>
+<text x="550" y="276.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 4096</text>
+<text x="550" y="328.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">分头</text>
+<text x="550" y="346.5" font-size="13" text-anchor="middle" fill="#48527a">32 × 128</text>
+<text x="700" y="258.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">k_proj</text>
+<text x="700" y="276.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 1024</text>
+<text x="700" y="328.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">分头</text>
+<text x="700" y="346.5" font-size="13" text-anchor="middle" fill="#48527a">8 × 128</text>
+<text x="850" y="258.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">v_proj</text>
+<text x="850" y="276.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 1024</text>
+<text x="850" y="328.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">分头</text>
+<text x="850" y="346.5" font-size="13" text-anchor="middle" fill="#48527a">8 × 128</text>
+<text x="550" y="400.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RoPE 旋转</text>
+<text x="700" y="400.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RoPE 旋转</text>
+<text x="700" y="454.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">复制 4 份</text>
+<text x="700" y="472.5" font-size="13" text-anchor="middle" fill="#48527a">8 → 32 组</text>
+<text x="850" y="454.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">复制 4 份</text>
+<text x="850" y="472.5" font-size="13" text-anchor="middle" fill="#48527a">8 → 32 组</text>
+<text x="700" y="548.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">因果注意力 softmax(QKᵀ/√128 + mask)·V</text>
+<text x="700" y="566.5" font-size="13" text-anchor="middle" fill="#48527a">每 4 个 Q 头共用同一组 K / V</text>
+<text x="700" y="620.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">拼接各头</text>
+<text x="700" y="638.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 32 × 128 = 4096]</text>
+<text x="700" y="692.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">o_proj：4096 → 4096</text>
+<text x="484" y="744" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">和 Qwen3-8B 的区别只有几处</text>
+<text x="484" y="769" font-size="14" text-anchor="start" fill="#1b2550">• Llama 没有 q_norm / k_norm；Qwen3 有</text>
+<text x="484" y="794" font-size="14" text-anchor="start" fill="#1b2550">• 层数 32 vs 36；MLP 中间维 14336 vs 12288；词表不同</text>
+<text x="484" y="819" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">RoPE 做了什么</text>
+<text x="484" y="844" font-size="14" text-anchor="start" fill="#1b2550">把位置信息变成对 Q、K 的“旋转角度”，两者点积后只剩</text>
+<text x="484" y="869" font-size="14" text-anchor="start" fill="#1b2550">相对距离，因此不需要额外的位置向量，V 也不用旋转。</text>
+<text x="978" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">3. 从 GPT-2 到 Llama：改了什么</text>
+<text x="985" y="160.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">部件</text>
+<text x="1081" y="160.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">GPT-2</text>
+<text x="1201" y="160.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">Llama 3.1</text>
+<text x="985" y="187.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">归一化</text>
+<text x="1081" y="187.5" font-size="13.5" text-anchor="start" fill="#1b2550">LayerNorm</text>
+<text x="1201" y="187.5" font-size="13.5" text-anchor="start" fill="#1b2550">RMSNorm（不减均值）</text>
+<text x="985" y="214.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">位置</text>
+<text x="1081" y="214.5" font-size="13.5" text-anchor="start" fill="#1b2550">可学习向量</text>
+<text x="1201" y="214.5" font-size="13.5" text-anchor="start" fill="#1b2550">RoPE（旋转 Q、K）</text>
+<text x="985" y="241.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">前馈</text>
+<text x="1081" y="241.5" font-size="13.5" text-anchor="start" fill="#1b2550">GELU MLP</text>
+<text x="1201" y="241.5" font-size="13.5" text-anchor="start" fill="#1b2550">SwiGLU 门控</text>
+<text x="985" y="268.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">注意力</text>
+<text x="1081" y="268.5" font-size="13.5" text-anchor="start" fill="#1b2550">MHA</text>
+<text x="1201" y="268.5" font-size="13.5" text-anchor="start" fill="#1b2550">GQA（KV 头更少）</text>
+<text x="985" y="295.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">偏置项</text>
+<text x="1081" y="295.5" font-size="13.5" text-anchor="start" fill="#1b2550">有</text>
+<text x="1201" y="295.5" font-size="13.5" text-anchor="start" fill="#1b2550">无</text>
+<text x="985" y="322.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>
+<text x="1081" y="322.5" font-size="13.5" text-anchor="start" fill="#1b2550">1024</text>
+<text x="1201" y="322.5" font-size="13.5" text-anchor="start" fill="#1b2550">131072</text>
+<text x="976" y="362" font-size="14" text-anchor="start" fill="#1b2550">这五处改动之后成为行业默认，Qwen、</text>
+<text x="976" y="385" font-size="14" text-anchor="start" fill="#1b2550">Mistral、DeepSeek 等都建立在其上。</text>
+<text x="978" y="474" font-size="18" font-weight="700" text-anchor="start" fill="#e0427c">4. SwiGLU 前馈网络</text>
+<text x="1170" y="509.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">v = RMSNorm②(h)</text>
+<text x="1070" y="563.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">gate_proj + SiLU</text>
+<text x="1070" y="581.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 14336</text>
+<text x="1270" y="563.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">up_proj</text>
+<text x="1270" y="581.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 14336</text>
+<text x="1170" y="620" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">⊙</text>
+<text x="1170" y="664.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">down_proj：14336 → 4096</text>
+<text x="978" y="744" font-size="18" font-weight="700" text-anchor="start" fill="#2f9e58">5. 关键参数</text>
+<text x="985" y="776.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1155" y="776.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="985" y="803.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">层数 / 隐藏维度</text>
+<text x="1155" y="803.5" font-size="13.5" text-anchor="start" fill="#1b2550">32 / 4096</text>
+<text x="985" y="830.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">Q 头 / KV 头 / 头维度</text>
+<text x="1155" y="830.5" font-size="13.5" text-anchor="start" fill="#1b2550">32 / 8 / 128</text>
+<text x="985" y="857.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">词表大小</text>
+<text x="1155" y="857.5" font-size="13.5" text-anchor="start" fill="#1b2550">128256</text>
+<text x="985" y="884.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">RoPE θ</text>
+<text x="1155" y="884.5" font-size="13.5" text-anchor="start" fill="#1b2550">500000</text>
+<text x="985" y="911.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">参数量</text>
+<text x="1155" y="911.5" font-size="13.5" text-anchor="start" fill="#1b2550">约 80 亿</text>
+</svg>

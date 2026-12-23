@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 910" width="1400" height="910" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>BERT-base 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="910" fill="#ffffff"/>
+<rect x="20" y="96" width="430" height="790" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="95" y="146" width="300" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="95" y="209" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M245 192 L245 209" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38" y="268" width="394" height="452" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="115" y="306" width="260" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="115" y="369" width="260" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M245 352 L245 369" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="245" cy="445" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M245 415 L245 432" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="115" y="475" width="260" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M245 458 L245 475" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="115" y="524" width="260" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M245 507 L245 524" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="245" cy="600" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M245 570 L245 587" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="115" y="630" width="260" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M245 613 L245 630" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M245 255 L245 306" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="115" cy="329" r="4" fill="#1c6ff0"/>
+<path d="M115 329 L65 329 L65 445 L232 445" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<circle cx="115" cy="491" r="4" fill="#1c6ff0"/>
+<path d="M115 491 L65 491 L65 600 L232 600" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="95" y="746" width="300" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M245 662 L245 746" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="470" y="96" width="440" height="372" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="500" y="196" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="528" y="196" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="556" y="196" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="584" y="196" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="612" y="196" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="640" y="196" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="500" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="528" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="556" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="584" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="612" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="640" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="500" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="528" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="556" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="584" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="612" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="640" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="500" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="528" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="556" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="584" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="612" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="640" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="500" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="528" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="556" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="584" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="612" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="640" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="500" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="528" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="556" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="584" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="612" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="640" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="710" y="196" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="738" y="196" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="766" y="196" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="794" y="196" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="822" y="196" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="850" y="196" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="710" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="738" y="224" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="766" y="224" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="794" y="224" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="822" y="224" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="850" y="224" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="710" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="738" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="766" y="252" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="794" y="252" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="822" y="252" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="850" y="252" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="710" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="738" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="766" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="794" y="280" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="822" y="280" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="850" y="280" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="710" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="738" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="766" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="794" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="822" y="308" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="850" y="308" width="26" height="26" rx="3" fill="#edf0f5"/>
+<rect x="710" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="738" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="766" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="794" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="822" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="850" y="336" width="26" height="26" rx="3" fill="#f7a35c"/>
+<rect x="470" y="486" width="440" height="400" rx="12" fill="#fffdf4" stroke="#b08900" stroke-width="1.6"/>
+<rect x="485" y="540" width="250" height="50" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M735 565 L790 565 L790 618" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="485" y="606" width="250" height="50" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M735 631 L777 631" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="485" y="672" width="250" height="50" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M735 697 L790 697 L790 644" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="790" cy="631" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<rect x="645" y="748" width="230" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M803 631 L850 631 L850 748" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="645" y="820" width="230" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M760 794 L760 820" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="930" y="96" width="450" height="372" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="1005" y="144" width="300" height="44" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="945" y="222" width="210" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="945" y="271" width="210" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1050 254 L1050 271" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="945" y="334" width="210" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M1050 317 L1050 334" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="945" y="397" width="210" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M1050 380 L1050 397" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1168" y="222" width="200" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="1168" y="271" width="200" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1268 254 L1268 271" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1168" y="334" width="200" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M1268 317 L1268 334" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="1168" y="397" width="200" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M1268 380 L1268 397" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1155 188 L1155 204 L1050 204 L1050 222" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1155 204 L1268 204 L1268 222" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="930" y="486" width="450" height="400" rx="12" fill="#fafffb" stroke="#2f9e58" stroke-width="1.6"/>
+<rect x="950" y="532" width="410" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="950" y="559" width="410" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="950" y="586" width="410" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="950" y="613" width="410" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="950" y="640" width="410" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="950" y="667" width="410" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">BERT-base 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">只用编码器（Encoder-only）：每个位置都能同时看到左右两侧的词，擅长“理解”，不用于逐词生成</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
+<text x="245" y="165.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">输入 token</text>
+<text x="245" y="183.5" font-size="13" text-anchor="middle" fill="#48527a">[CLS] 今天 [MASK] 很好 [SEP]</text>
+<text x="245" y="228.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">三种 Embedding 相加</text>
+<text x="245" y="246.5" font-size="13" text-anchor="middle" fill="#48527a">再做 LayerNorm + Dropout → [B, T, 768]</text>
+<text x="52" y="292" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">编码器层 × 12</text>
+<text x="245" y="325.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
+<text x="245" y="343.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 768]</text>
+<text x="245" y="388.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">双向多头自注意力</text>
+<text x="245" y="406.5" font-size="13" text-anchor="middle" fill="#48527a">12 头 × 64 维，不加因果掩码</text>
+<text x="245" y="451" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="245" y="496.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm</text>
+<text x="245" y="543.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">FFN：768 → 3072 → 768</text>
+<text x="245" y="561.5" font-size="13" text-anchor="middle" fill="#48527a">激活函数 GELU</text>
+<text x="245" y="606" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="245" y="651.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm</text>
+<text x="245" y="765.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">最后一层输出</text>
+<text x="245" y="783.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 768]</text>
+<text x="245" y="822" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">Post-Norm：先残差相加，再 LayerNorm</text>
+<text x="245" y="846" font-size="14" text-anchor="middle" fill="#48527a">x ← LN(x + Attn(x))；x ← LN(x + FFN(x))</text>
+<text x="488" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. 双向注意力 vs 因果注意力</text>
+<text x="584" y="160" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">BERT：双向</text>
+<text x="584" y="184" font-size="12" text-anchor="middle" fill="#48527a">被看的位置 →</text>
+<text x="794" y="160" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">GPT：因果</text>
+<text x="794" y="184" font-size="12" text-anchor="middle" fill="#48527a">被看的位置 →</text>
+<text x="490" y="392" font-size="14" text-anchor="start" fill="#1b2550">行 = 当前位置，橙色 = 允许看到。</text>
+<text x="490" y="415" font-size="14" text-anchor="start" fill="#1b2550">BERT 看得到右侧的词，所以能做“完形填空”；</text>
+<text x="490" y="438" font-size="14" text-anchor="start" fill="#1b2550">GPT 看不到未来，所以能逐词往下生成。</text>
+<text x="488" y="516" font-size="18" font-weight="700" text-anchor="start" fill="#b08900">3. 输入 Embedding 的组成</text>
+<text x="610" y="561.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Token Embedding</text>
+<text x="610" y="579.5" font-size="13" text-anchor="middle" fill="#48527a">词是什么（30522 × 768）</text>
+<text x="610" y="627.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Position Embedding</text>
+<text x="610" y="645.5" font-size="13" text-anchor="middle" fill="#48527a">第几个位置，可学习（512 × 768）</text>
+<text x="610" y="693.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Segment Embedding</text>
+<text x="610" y="711.5" font-size="13" text-anchor="middle" fill="#48527a">属于句子 A 还是 B（2 × 768）</text>
+<text x="790" y="637" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="760" y="767.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm</text>
+<text x="760" y="785.5" font-size="13" text-anchor="middle" fill="#48527a">再接 Dropout</text>
+<text x="858" y="690" font-size="13" text-anchor="start" fill="#48527a">相加</text>
+<text x="760" y="839.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">进入第 1 层编码器</text>
+<text x="760" y="857.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 768]</text>
+<text x="948" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">4. 预训练的两个任务</text>
+<text x="1155" y="162.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">最后一层输出</text>
+<text x="1155" y="180.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 768]</text>
+<text x="1050" y="243.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">被遮住的位置</text>
+<text x="1050" y="290.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Linear + GELU + LN</text>
+<text x="1050" y="308.5" font-size="13" text-anchor="middle" fill="#48527a">768 → 768</text>
+<text x="1050" y="353.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Linear</text>
+<text x="1050" y="371.5" font-size="13" text-anchor="middle" fill="#48527a">768 → 30522</text>
+<text x="1050" y="418.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MLM：猜原词</text>
+<text x="1268" y="243.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">[CLS] 位置</text>
+<text x="1268" y="290.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Pooler：Linear + tanh</text>
+<text x="1268" y="308.5" font-size="13" text-anchor="middle" fill="#48527a">768 → 768</text>
+<text x="1268" y="353.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Linear</text>
+<text x="1268" y="371.5" font-size="13" text-anchor="middle" fill="#48527a">768 → 2</text>
+<text x="1268" y="418.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">NSP：B 是 A 的下句？</text>
+<text x="1155" y="450" font-size="13" text-anchor="middle" fill="#48527a">MLM 的输出矩阵与 Token Embedding 共享权重</text>
+<text x="948" y="516" font-size="18" font-weight="700" text-anchor="start" fill="#2f9e58">5. 关键参数与要点</text>
+<text x="959" y="550.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1149" y="550.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="959" y="577.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">层数 / 隐藏维度</text>
+<text x="1149" y="577.5" font-size="13.5" text-anchor="start" fill="#1b2550">12 / 768</text>
+<text x="959" y="604.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">注意力头</text>
+<text x="1149" y="604.5" font-size="13.5" text-anchor="start" fill="#1b2550">12（每头 64 维）</text>
+<text x="959" y="631.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">FFN 中间维度</text>
+<text x="1149" y="631.5" font-size="13.5" text-anchor="start" fill="#1b2550">3072</text>
+<text x="959" y="658.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">词表 / 最大长度</text>
+<text x="1149" y="658.5" font-size="13.5" text-anchor="start" fill="#1b2550">30522 / 512</text>
+<text x="959" y="685.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">参数量</text>
+<text x="1149" y="685.5" font-size="13.5" text-anchor="start" fill="#1b2550">约 1.1 亿</text>
+<text x="950" y="724" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">要点</text>
+<text x="950" y="747" font-size="14" text-anchor="start" fill="#1b2550">• 没有解码器，也没有交叉注意力</text>
+<text x="950" y="770" font-size="14" text-anchor="start" fill="#1b2550">• 同类思路至今仍用于文本分类、检索向量、</text>
+<text x="950" y="793" font-size="14" text-anchor="start" fill="#1b2550">　重排序（reranker）等“理解”类任务</text>
+<text x="950" y="816" font-size="14" text-anchor="start" fill="#1b2550">• 微调时常取 [CLS] 或各位置平均作句向量</text>
+</svg>
