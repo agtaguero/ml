@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1020" width="1400" height="1020" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>Nemotron-3-Super-120B-A12B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="1020" fill="#ffffff"/>
+<rect x="20" y="96" width="380" height="900" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="60" y="142" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="38" y="216" width="344" height="292" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="100" y="256" width="240" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="100" y="322" width="240" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M220 302 L220 322" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="100" y="374" width="240" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 354 L220 374" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="220" cy="453" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M220 420 L220 440" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 188 L220 256" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="100" cy="279" r="4" fill="#1c6ff0"/>
+<path d="M100 279 L58 279 L58 453 L207 453" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="60" y="532" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="60" y="595" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M210 578 L210 595" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 466 L220 532" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="46" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="61" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="76" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="91" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="106" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="121" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="136" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="151" y="678" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="166" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="181" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="196" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="211" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="226" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="241" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="256" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="271" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="286" y="678" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="301" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="316" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="331" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="346" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="361" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="46" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="61" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="76" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="91" y="704" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="106" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="121" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="136" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="151" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="166" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="181" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="196" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="211" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="226" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="241" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="256" y="704" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="271" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="286" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="301" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="316" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="331" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="346" y="704" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="361" y="704" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="46" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="61" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="76" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="91" y="730" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="106" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="121" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="136" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="151" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="166" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="181" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="196" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="211" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="226" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="241" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="256" y="730" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="271" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="286" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="301" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="316" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="331" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="346" y="730" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="361" y="730" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="46" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="61" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="76" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="91" y="756" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="106" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="121" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="136" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="151" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="166" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="181" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="196" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="211" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="226" y="756" width="13" height="22" rx="2" fill="#f3722c"/>
+<rect x="241" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="256" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="271" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="286" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="301" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="316" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="331" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="346" y="756" width="13" height="22" rx="2" fill="#74c69d"/>
+<rect x="361" y="756" width="13" height="22" rx="2" fill="#f783ac"/>
+<rect x="46" y="795" width="13" height="13" rx="3" fill="#74c69d"/>
+<rect x="162" y="795" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="266" y="795" width="13" height="13" rx="3" fill="#f783ac"/>
+<rect x="420" y="96" width="440" height="900" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<rect x="500" y="142" width="280" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="480" y="212" width="320" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M640 188 L640 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="441" y="300" width="130" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<rect x="585" y="300" width="140" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="735" y="300" width="110" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M640 258 L640 278 L506 278 L506 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M640 258 L640 278 L655 278 L655 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M640 258 L640 278 L790 278 L790 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="555" y="386" width="290" height="84" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M655 346 L655 386" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M790 346 L790 386" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="555" y="500" width="290" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M700 470 L700 500" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M506 346 L506 523 L555 523" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="555" y="576" width="290" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M700 546 L700 576" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="880" y="96" width="500" height="500" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="1020" y="140" width="220" height="34" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="898" y="208" width="140" height="64" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="1055" y="208" width="150" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="1226" y="208" width="140" height="64" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M1130 174 L1130 190 L968 190 L968 208" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1130 174 L1130 190 L1130 190 L1130 208" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1130 174 L1130 190 L1296 190 L1296 208" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="915" y="308" width="330" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M1130 272 L1130 308" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M968 272 L968 308" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<rect x="915" y="378" width="330" height="34" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M1080 354 L1080 378" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="915" y="436" width="330" height="34" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1080 412 L1080 436" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="1296" cy="453" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M1245 453 L1283 453" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1296 272 L1296 440" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1296 466 L1296 486" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="880" y="614" width="500" height="382" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="896" y="658" width="468" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="896" y="685" width="468" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="896" y="712" width="468" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="896" y="739" width="468" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="896" y="766" width="468" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="896" y="793" width="468" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="896" y="820" width="468" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="896" y="847" width="468" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Nemotron-3-Super-120B-A12B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">以 Mamba-2 为主、注意力为辅的混合架构：88 个小块里只有 8 个注意力；MoE 改在压缩后的低维空间里进行（LatentMoE）</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
+<text x="210" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="210" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">131072 → 4096（无位置编码）</text>
+<text x="52" y="240" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">小块 × 88</text>
+<text x="220" y="275.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
+<text x="220" y="293.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
+<text x="220" y="343.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="220" y="393.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">一个 Mixer</text>
+<text x="220" y="411.5" font-size="13" text-anchor="middle" fill="#48527a">Mamba-2 / 注意力 / MoE 三选一</text>
+<text x="220" y="459" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="210" y="551.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
+<text x="210" y="569.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 131072</text>
+<text x="210" y="616.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="210" y="664" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">88 个小块的排列（逐行从左到右）</text>
+<text x="64" y="806" font-size="12.5" text-anchor="start" fill="#1b2550">Mamba-2（40）</text>
+<text x="180" y="806" font-size="12.5" text-anchor="start" fill="#1b2550">注意力（8）</text>
+<text x="284" y="806" font-size="12.5" text-anchor="start" fill="#1b2550">MoE（40）</text>
+<text x="44" y="842" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">和普通 Transformer 的写法不同</text>
+<text x="44" y="865" font-size="14" text-anchor="start" fill="#1b2550">普通一层 =（注意力 + FFN）两个子层；</text>
+<text x="44" y="888" font-size="14" text-anchor="start" fill="#1b2550">这里拆成单独的小块，每块只做一件事。</text>
+<text x="44" y="911" font-size="14" text-anchor="start" fill="#1b2550">Mamba-2 或注意力负责 token 之间的信息传递，</text>
+<text x="44" y="934" font-size="14" text-anchor="start" fill="#1b2550">MoE 负责逐个 token 加工，两类基本交替出现。</text>
+<text x="438" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">2. Mamba-2 Mixer</text>
+<text x="640" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm(x)</text>
+<text x="640" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
+<text x="640" y="231.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">in_proj，切成三份</text>
+<text x="640" y="249.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 8192 + 10240 + 128</text>
+<text x="506" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门控 z</text>
+<text x="506" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">8192</text>
+<text x="655" y="319.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">因果卷积+SiLU</text>
+<text x="655" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">x′、B、C；核 4</text>
+<text x="790" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">步长 Δ</text>
+<text x="790" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">每头 1 个</text>
+<text x="700" y="406.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">状态空间扫描</text>
+<text x="700" y="424.5" font-size="13" text-anchor="middle" fill="#48527a">128 个头，每头 64 维</text>
+<text x="700" y="442.5" font-size="13" text-anchor="middle" fill="#48527a">状态 h：每头 64 × 128</text>
+<text x="700" y="460.5" font-size="13" text-anchor="middle" fill="#48527a">h ← 衰减 · h ＋ Δ · B · x′</text>
+<text x="700" y="528.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y = C · h，再 RMSNorm(y ⊙ SiLU(z))</text>
+<text x="700" y="595.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">out_proj</text>
+<text x="700" y="613.5" font-size="13" text-anchor="middle" fill="#48527a">8192 → 4096</text>
+<text x="440" y="660" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">Mamba-2 比 Mamba 改了什么？</text>
+<text x="440" y="683" font-size="14" text-anchor="start" fill="#1b2550">Mamba：每个通道有自己的衰减矩阵，只能逐步扫描。</text>
+<text x="440" y="706" font-size="14" text-anchor="start" fill="#1b2550">Mamba-2：同一个头内共用一个衰减值，于是整段计算</text>
+<text x="440" y="729" font-size="14" text-anchor="start" fill="#1b2550">可以写成矩阵乘法，训练更快，状态也能做得更大</text>
+<text x="440" y="752" font-size="14" text-anchor="start" fill="#1b2550">（每通道 16 → 128）。</text>
+<text x="440" y="790" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">为什么还要 8 层注意力？</text>
+<text x="440" y="813" font-size="14" text-anchor="start" fill="#1b2550">状态大小固定，难以逐字找回很久以前的细节。</text>
+<text x="440" y="836" font-size="14" text-anchor="start" fill="#1b2550">论文把注意力层称作“全局锚点”：让任意两个位置</text>
+<text x="440" y="859" font-size="14" text-anchor="start" fill="#1b2550">可以直接交换信息，补上 Mamba 的短板。</text>
+<text x="440" y="898" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">位置编码：完全没有</text>
+<text x="440" y="921" font-size="14" text-anchor="start" fill="#1b2550">顺序信息由 Mamba-2 逐步更新状态自然带入，</text>
+<text x="440" y="944" font-size="14" text-anchor="start" fill="#1b2550">注意力层也不加 RoPE。</text>
+<text x="898" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">3. LatentMoE：在低维空间里请专家</text>
+<text x="1130" y="162.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm(x)：4096 维</text>
+<text x="968" y="227.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">路由器</text>
+<text x="968" y="245.5" font-size="13" text-anchor="middle" fill="#48527a">512 个打分</text>
+<text x="968" y="263.5" font-size="13" text-anchor="middle" fill="#48527a">选 22 个</text>
+<text x="1130" y="236.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">降维</text>
+<text x="1130" y="254.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 1024</text>
+<text x="1296" y="227.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">共享专家</text>
+<text x="1296" y="245.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 5376</text>
+<text x="1296" y="263.5" font-size="13" text-anchor="middle" fill="#48527a">→ 4096，ReLU²</text>
+<text x="1080" y="327.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">22 个被选中的专家</text>
+<text x="1080" y="345.5" font-size="13" text-anchor="middle" fill="#48527a">各自 1024 → 2688 → 1024，ReLU²</text>
+<text x="1080" y="400.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">按权重求和（1024 维）</text>
+<text x="1080" y="458.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">升维：1024 → 4096</text>
+<text x="1296" y="459" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="898" y="504" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">直觉：专家的读取量和通信量都与输入维度成正比。</text>
+<text x="898" y="527" font-size="14" text-anchor="start" fill="#1b2550">把维度缩小到 1/4，省下的开销用来放更多专家、每次选更多：</text>
+<text x="898" y="550" font-size="14" text-anchor="start" fill="#1b2550">同样的成本下，组合更丰富。路由和共享专家仍用完整的 4096 维。</text>
+<text x="898" y="644" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">4. 关键参数</text>
+<text x="905" y="676.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1075" y="676.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="905" y="703.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">隐藏维度</text>
+<text x="1075" y="703.5" font-size="13.5" text-anchor="start" fill="#1b2550">4096</text>
+<text x="905" y="730.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">Mamba-2</text>
+<text x="1075" y="730.5" font-size="13.5" text-anchor="start" fill="#1b2550">128 头 × 64，状态 128，扩展 2 倍</text>
+<text x="905" y="757.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">注意力（GQA）</text>
+<text x="1075" y="757.5" font-size="13.5" text-anchor="start" fill="#1b2550">32 Q 头 / 2 KV 头 × 128，无位置编码</text>
+<text x="905" y="784.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">专家</text>
+<text x="1075" y="784.5" font-size="13.5" text-anchor="start" fill="#1b2550">512 选 22 ＋ 1 个共享</text>
+<text x="905" y="811.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">总参数 / 激活参数</text>
+<text x="1075" y="811.5" font-size="13.5" text-anchor="start" fill="#1b2550">1206 亿 / 127 亿</text>
+<text x="905" y="838.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>
+<text x="1075" y="838.5" font-size="13.5" text-anchor="start" fill="#1b2550">最高 100 万</text>
+<text x="905" y="865.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">预训练精度</text>
+<text x="1075" y="865.5" font-size="13.5" text-anchor="start" fill="#1b2550">NVFP4（4 位浮点）</text>
+<text x="898" y="904" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">同类</text>
+<text x="898" y="927" font-size="14" text-anchor="start" fill="#1b2550">Jamba、Granite 4 也是 Mamba + 注意力的混合；</text>
+<text x="898" y="950" font-size="14" text-anchor="start" fill="#1b2550">Kimi K3 则把 LatentMoE 与线性注意力 KDA 组合。</text>
+</svg>

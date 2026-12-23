@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1080" width="1400" height="1080" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>Qwen4-35B-A3B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="1080" fill="#ffffff"/>
+<rect x="20" y="96" width="400" height="960" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="65" y="142" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="65" y="205" width="310" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 188 L220 205" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38" y="278" width="364" height="322" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="70" y="314" width="300" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="70" y="357" width="300" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M220 346 L220 357" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="70" y="414" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 403 L220 414" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="70" y="457" width="300" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M220 446 L220 457" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="70" y="500" width="300" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M220 489 L220 500" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="70" y="557" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 546 L220 557" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 251 L220 314" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="65" y="622" width="310" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="65" y="671" width="310" height="32" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M220 654 L220 671" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="65" y="720" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 703 L220 720" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 589 L220 622" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38.00" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="47.10" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="56.20" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="65.30" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="74.40" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="83.50" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="92.60" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="101.70" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="110.80" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="119.90" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="129.00" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="138.10" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="147.20" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="156.30" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="165.40" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="174.50" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="183.60" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="192.70" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="201.80" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="210.90" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="220.00" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="229.10" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="238.20" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="247.30" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="256.40" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="265.50" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="274.60" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="283.70" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="292.80" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="301.90" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="311.00" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="320.10" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="329.20" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="338.30" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="347.40" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="356.50" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="365.60" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="374.70" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="383.80" y="798" width="7.70" height="30" rx="1.5" fill="#74c69d"/>
+<rect x="392.90" y="798" width="7.70" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="62" y="839" width="13" height="13" rx="3" fill="#74c69d"/>
+<rect x="226" y="839" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="440" y="96" width="470" height="470" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="462" y="146" width="76" height="34" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="554" y="146" width="76" height="34" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="646" y="146" width="76" height="34" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="738" y="146" width="76" height="34" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="458" y="212" width="360" height="64" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M500 180 L500 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M592 180 L592 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M684 180 L684 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M776 180 L776 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="458" y="304" width="360" height="34" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M638 276 L638 304" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="458" y="364" width="360" height="34" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M638 338 L638 364" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="500" cy="430" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M500 398 L500 417" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M500 443 L500 458" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="592" cy="430" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M592 398 L592 417" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M592 443 L592 458" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="684" cy="430" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M684 398 L684 417" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M684 443 L684 458" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="776" cy="430" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M776 398 L776 417" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M776 443 L776 458" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="814" cy="163" r="4" fill="#1c6ff0"/>
+<path d="M814 163 L850 163 L850 430 L789 430" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="440" y="584" width="470" height="472" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="455" y="630" width="210" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="705" y="630" width="190" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="525" y="724" width="300" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M560 694 L560 724" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M790 694 L790 724" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="485" y="798" width="380" height="64" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M675 770 L675 798" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="525" y="890" width="300" height="34" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M675 862 L675 890" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="930" y="96" width="450" height="520" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<rect x="990" y="142" width="330" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="990" y="212" width="330" height="64" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M1155 188 L1155 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="990" y="300" width="330" height="34" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M1155 276 L1155 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="970" y="364" width="180" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="1170" y="364" width="170" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1155 334 L1155 350 L1060 350 L1060 364" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1155 350 L1255 350 L1255 364" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="970" y="436" width="180" height="34" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M1060 410 L1060 436" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="1255" cy="453" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M1150 453 L1242 453" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1255 410 L1255 440" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="990" y="490" width="330" height="34" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M1255 466 L1255 490" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="930" y="634" width="450" height="422" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="946" y="678" width="418" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="705" width="418" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="732" width="418" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="759" width="418" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="786" width="418" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="813" width="418" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="840" width="418" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="867" width="418" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="946" y="894" width="418" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Qwen4-35B-A3B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">Qwen3-Next 的后继：线性注意力保留，标准注意力换成稀疏注意力 QSA，残差变成 4 路门控，并加入 N-gram 记忆表</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
+<text x="220" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="220" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">248320 → 2048</text>
+<text x="220" y="224.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">复制成 4 路残差流</text>
+<text x="220" y="242.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4, 2048]</text>
+<text x="52" y="302" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 40</text>
+<text x="220" y="335.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门控合并：4 路 → 1 路</text>
+<text x="220" y="376.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Token 混合器</text>
+<text x="220" y="394.5" font-size="13" text-anchor="middle" fill="#48527a">GDN 线性注意力 或 QSA 稀疏注意力</text>
+<text x="220" y="435.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">按门控分别加回 4 路</text>
+<text x="220" y="478.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门控合并：4 路 → 1 路</text>
+<text x="220" y="519.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MoE</text>
+<text x="220" y="537.5" font-size="13" text-anchor="middle" fill="#48527a">256 选 8 ＋ 1 个共享专家</text>
+<text x="220" y="578.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">按门控分别加回 4 路</text>
+<text x="220" y="643.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门控合并：4 路 → 1 路</text>
+<text x="220" y="692.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：2048 → 248320</text>
+<text x="220" y="741.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="220" y="786" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">40 层 = 10 组 ×（3 层 GDN + 1 层 QSA）</text>
+<text x="80" y="850" font-size="12.5" text-anchor="start" fill="#1b2550">GDN（30 层）</text>
+<text x="244" y="850" font-size="12.5" text-anchor="start" fill="#1b2550">QSA（10 层）</text>
+<text x="44" y="884" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">GDN 与 Qwen3-Next 相同</text>
+<text x="44" y="907" font-size="14" text-anchor="start" fill="#1b2550">固定大小的状态 + 遗忘门 + 纠错写入，</text>
+<text x="44" y="930" font-size="14" text-anchor="start" fill="#1b2550">细节见 Qwen3-Next 那张图。</text>
+<text x="44" y="953" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">N-gram 记忆只在第 2 层注入一次（见第 4 栏）</text>
+<text x="44" y="976" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">另有视觉编码器（27 层），图片用法同 Qwen3-VL</text>
+<text x="458" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">2. 门控残差：4 路并行的主干</text>
+<text x="500" y="168.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">第 1 路</text>
+<text x="592" y="168.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">第 2 路</text>
+<text x="684" y="168.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">第 3 路</text>
+<text x="776" y="168.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">第 4 路</text>
+<text x="638" y="231.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">逐元素加权，再取平均</text>
+<text x="638" y="249.5" font-size="13" text-anchor="middle" fill="#48527a">各路先 RMSNorm；权重 = sigmoid(低秩投影)</text>
+<text x="638" y="267.5" font-size="13" text-anchor="middle" fill="#48527a">4 × 2048 → 256 → 4 × 2048</text>
+<text x="638" y="326.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">子层：注意力 或 MoE（2048 维）</text>
+<text x="638" y="386.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">× 每路一个门：2·sigmoid(·)</text>
+<text x="500" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="592" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="684" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="776" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="858" y="300" font-size="12.5" text-anchor="start" fill="#1c6ff0">原流</text>
+<text x="858" y="318" font-size="12.5" text-anchor="start" fill="#1c6ff0">不变</text>
+<text x="460" y="486" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">与 mHC 的区别</text>
+<text x="460" y="509" font-size="14" text-anchor="start" fill="#1b2550">mHC 会让 4 路互相混合，需要约束矩阵保持稳定；这里各路</text>
+<text x="460" y="532" font-size="14" text-anchor="start" fill="#1b2550">自己直接相加、互不混合，只在读取和写入时用门控调节。</text>
+<text x="458" y="614" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">3. QSA：以 4 个 token 为一块来挑选</text>
+<text x="560" y="649.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">索引 K：1 头 × 128</text>
+<text x="560" y="667.5" font-size="13" text-anchor="middle" fill="#48527a">每 4 个 token 取平均 → 1 块</text>
+<text x="560" y="685.5" font-size="13" text-anchor="middle" fill="#48527a">RMSNorm，再 RoPE</text>
+<text x="800" y="658.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">索引 Q：4 头 × 128</text>
+<text x="800" y="676.5" font-size="13" text-anchor="middle" fill="#48527a">RMSNorm，再 RoPE</text>
+<text x="675" y="743.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">块分数 = Σ ReLU(q · k) / √128</text>
+<text x="675" y="761.5" font-size="13" text-anchor="middle" fill="#48527a">选出 512 块 = 2048 个 token</text>
+<text x="675" y="817.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">在选中 token 的原始 K、V 上做注意力</text>
+<text x="675" y="835.5" font-size="13" text-anchor="middle" fill="#48527a">Q 16 头 / KV 2 头 × 256；QK-Norm</text>
+<text x="675" y="853.5" font-size="13" text-anchor="middle" fill="#48527a">RoPE 只作用于 25% 的维度</text>
+<text x="675" y="912.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">⊙ sigmoid 门 → o_proj</text>
+<text x="460" y="950" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">和 DSA、CSA 对照</text>
+<text x="460" y="973" font-size="14" text-anchor="start" fill="#1b2550">打分按块进行（像 CSA，便宜 4 倍），注意力仍看原始 token</text>
+<text x="460" y="996" font-size="14" text-anchor="start" fill="#1b2550">（像 DSA，不丢细节）。代价是 KV 缓存没有变小，但 40 层里</text>
+<text x="460" y="1019" font-size="14" text-anchor="start" fill="#1b2550">只有 10 层需要这份缓存。</text>
+<text x="948" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">4. N-gram 记忆表（第 2 层注入）</text>
+<text x="1155" y="161.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">当前 token 与前面 1～2 个 token</text>
+<text x="1155" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">例：“北京 大学”“我 爱 北京”</text>
+<text x="1155" y="231.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">哈希成表格行号</text>
+<text x="1155" y="249.5" font-size="13" text-anchor="middle" fill="#48527a">2-gram、3-gram 各 8 个哈希</text>
+<text x="1155" y="267.5" font-size="13" text-anchor="middle" fill="#48527a">16 张子表，每张约 1000 万行 × 128 维</text>
+<text x="1155" y="322.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">取出 16 行，拼成 2048 维</text>
+<text x="1060" y="383.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">key（每路一份）</text>
+<text x="1060" y="401.5" font-size="13" text-anchor="middle" fill="#48527a">与各路残差流点积</text>
+<text x="1255" y="383.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">value（共享）</text>
+<text x="1255" y="401.5" font-size="13" text-anchor="middle" fill="#48527a">2048 维</text>
+<text x="1060" y="458.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">sigmoid 门</text>
+<text x="1255" y="459" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">⊙</text>
+<text x="1155" y="512.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">加深度卷积平滑，加到 4 路残差流上</text>
+<text x="950" y="552" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">直觉：固定搭配、专有名词直接“查词典”，不必占用</text>
+<text x="950" y="575" font-size="14" text-anchor="start" fill="#1b2550">专家去死记。表约 200 亿参数，但每个 token 只读 16 行，</text>
+<text x="950" y="598" font-size="14" text-anchor="start" fill="#1b2550">可以放在便宜的内存里，几乎不增加计算。</text>
+<text x="948" y="664" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">5. 关键参数</text>
+<text x="955" y="696.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1131" y="696.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="955" y="723.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">层数 / 隐藏维度</text>
+<text x="1131" y="723.5" font-size="13.5" text-anchor="start" fill="#1b2550">40 / 2048</text>
+<text x="955" y="750.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">GDN</text>
+<text x="1131" y="750.5" font-size="13.5" text-anchor="start" fill="#1b2550">Q、K 16 头，V 32 头 × 128</text>
+<text x="955" y="777.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">专家</text>
+<text x="1131" y="777.5" font-size="13.5" text-anchor="start" fill="#1b2550">256 选 8 ＋ 1 个共享</text>
+<text x="955" y="804.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">专家中间维度</text>
+<text x="1131" y="804.5" font-size="13.5" text-anchor="start" fill="#1b2550">512</text>
+<text x="955" y="831.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">总参数 / 激活参数</text>
+<text x="1131" y="831.5" font-size="13.5" text-anchor="start" fill="#1b2550">350 亿 / 30 亿</text>
+<text x="955" y="858.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">另加 N-gram 表</text>
+<text x="1131" y="858.5" font-size="13.5" text-anchor="start" fill="#1b2550">约 200 亿</text>
+<text x="955" y="885.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">另加 MTP</text>
+<text x="1131" y="885.5" font-size="13.5" text-anchor="start" fill="#1b2550">1 层，约 20 亿</text>
+<text x="955" y="912.5" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>
+<text x="1131" y="912.5" font-size="13.5" text-anchor="start" fill="#1b2550">1048576</text>
+<text x="948" y="951" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">读图顺序建议</text>
+<text x="948" y="974" font-size="14" text-anchor="start" fill="#1b2550">先看 Qwen3-Next（GDN、3:1 混合）和 GLM-5.3</text>
+<text x="948" y="997" font-size="14" text-anchor="start" fill="#1b2550">（稀疏注意力），再看这张会轻松很多。</text>
+</svg>

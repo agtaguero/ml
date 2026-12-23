@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1120" width="1400" height="1120" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>DeepSeek-V4.1-Flash 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="1120" fill="#ffffff"/>
+<rect x="20" y="96" width="420" height="1000" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="65" y="142" width="330" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="40" y="212" width="380" height="190" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="40" y="480" width="380" height="190" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="70" y="248" width="320" height="32" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="70" y="300" width="320" height="32" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M230 280 L230 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M230 188 L230 248" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="65" y="420" width="330" height="40" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M230 402 L230 420" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M230 460 L230 516" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="70" y="516" width="320" height="32" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="70" y="568" width="320" height="32" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M230 548 L230 568" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="65" y="690" width="330" height="32" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="65" y="739" width="330" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M230 722 L230 739" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M230 670 L230 690" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="40" y="804" width="380" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="40" y="831" width="380" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="40" y="858" width="380" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="460" y="96" width="470" height="640" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="480.00" y="142" width="9.35" height="36" rx="1.5" fill="#adb5bd"/>
+<rect x="490.75" y="142" width="9.35" height="36" rx="1.5" fill="#adb5bd"/>
+<rect x="501.50" y="142" width="9.35" height="36" rx="1.5" fill="#7048e8"/>
+<rect x="512.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="523.00" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="533.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="544.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="555.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="566.00" y="142" width="9.35" height="36" rx="1.5" fill="#7048e8"/>
+<rect x="576.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="587.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="598.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="609.00" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="619.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="630.50" y="142" width="9.35" height="36" rx="1.5" fill="#7048e8"/>
+<rect x="641.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="652.00" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="662.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="673.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="684.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="695.00" y="142" width="9.35" height="36" rx="1.5" fill="#7048e8"/>
+<rect x="705.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="716.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="727.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="738.00" y="142" width="9.35" height="36" rx="1.5" fill="#f3722c"/>
+<rect x="748.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="759.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="770.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="781.00" y="142" width="9.35" height="36" rx="1.5" fill="#f3722c"/>
+<rect x="791.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="802.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="813.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="824.00" y="142" width="9.35" height="36" rx="1.5" fill="#f3722c"/>
+<rect x="834.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="845.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="856.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="867.00" y="142" width="9.35" height="36" rx="1.5" fill="#f3722c"/>
+<rect x="877.75" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="888.50" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<rect x="899.25" y="142" width="9.35" height="36" rx="1.5" fill="#d0bfff"/>
+<path d="M695 184 L695 138" fill="none" stroke="#1b2550" stroke-width="1.8" stroke-dasharray="6 4"/>
+<rect x="476" y="212" width="438" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="239" width="438" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="266" width="438" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="293" width="438" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="320" width="438" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="544" y="246" width="13" height="13" rx="3" fill="#adb5bd"/>
+<rect x="544" y="273" width="13" height="13" rx="3" fill="#7048e8"/>
+<rect x="544" y="300" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="544" y="327" width="13" height="13" rx="3" fill="#d0bfff"/>
+<rect x="475" y="376" width="170" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="475" y="472" width="170" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M560 440 L560 472" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="711" y="376" width="190" height="64" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="490" y="556" width="400" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M560 518 L560 556" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M806 440 L806 556" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="460" y="754" width="470" height="342" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<rect x="476" y="798" width="438" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="825" width="438" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="852" width="438" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="879" width="438" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="906" width="438" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="476" y="933" width="438" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="950" y="96" width="430" height="392" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="990" y="140" width="350" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="990" y="206" width="350" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M1165 186 L1165 206" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="990" y="282" width="160" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="1190" y="282" width="150" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1165 252 L1165 267 L1070 267 L1070 282" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1165 267 L1265 267 L1265 282" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="990" y="352" width="160" height="32" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M1070 328 L1070 352" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="1265" cy="368" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M1150 368 L1252 368" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1265 328 L1265 355" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1265 381 L1265 398" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="950" y="506" width="430" height="230" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<rect x="950" y="754" width="430" height="342" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="966" y="798" width="398" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="966" y="825" width="398" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="966" y="852" width="398" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="966" y="879" width="398" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="966" y="906" width="398" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="966" y="933" width="398" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="966" y="960" width="398" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="966" y="987" width="398" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">DeepSeek-V4.1-Flash 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">把 40 层拆成“编码器 20 层 + 解码器 20 层”：读长文时几乎只跑前一半，写答案时才跑全部；全局 KV 缓存每 token 只有 890 字节</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 因果编码器-解码器（CED）</text>
+<text x="230" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding → 复制成 4 路</text>
+<text x="230" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">129280 → 5120</text>
+<text x="54" y="236" font-size="15" font-weight="700" text-anchor="start" fill="#3b82f6">编码器：第 1～20 层</text>
+<text x="54" y="504" font-size="15" font-weight="700" text-anchor="start" fill="#e8590c">解码器：第 21～40 层</text>
+<text x="230" y="269.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">CSA2 压缩稀疏注意力</text>
+<text x="230" y="321.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MoE：384 选 6 ＋ 1 个共享</text>
+<text x="230" y="356" font-size="12.5" text-anchor="middle" fill="#48527a">第 2、15 层之前各查一次 Engram 记忆表</text>
+<text x="230" y="380" font-size="12.5" text-anchor="middle" fill="#48527a">每个子层外面都套着 4 路 mHC 残差</text>
+<text x="230" y="445.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">编码器输出 → 投影成全局 K、V</text>
+<text x="230" y="537.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">CSA2：20 层共用同一份全局 K、V</text>
+<text x="230" y="589.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MoE：384 选 6 ＋ 1 个共享</text>
+<text x="230" y="626" font-size="12.5" text-anchor="middle" fill="#48527a">每层另存自己最近 128 个 token 的 K、V</text>
+<text x="230" y="650" font-size="12.5" text-anchor="middle" fill="#48527a">查找远处信息时，只读编码器给出的那一份</text>
+<text x="230" y="711.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">4 路合并 → RMSNorm → LM Head</text>
+<text x="230" y="760.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="49" y="822.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">阶段</text>
+<text x="157" y="822.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">跑哪些层</text>
+<text x="289" y="822.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">每 token 激活参数</text>
+<text x="49" y="849.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">读提示词</text>
+<text x="157" y="849.5" font-size="13" text-anchor="start" fill="#1b2550">主要是编码器</text>
+<text x="289" y="849.5" font-size="13" text-anchor="start" fill="#1b2550">80 亿</text>
+<text x="49" y="876.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">逐字生成</text>
+<text x="157" y="876.5" font-size="13" text-anchor="start" fill="#1b2550">编码器 + 解码器</text>
+<text x="289" y="876.5" font-size="13" text-anchor="start" fill="#1b2550">160 亿</text>
+<text x="44" y="913" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">为什么读提示词时可以跳过解码器？</text>
+<text x="44" y="936" font-size="14" text-anchor="start" fill="#1b2550">普通模型每一层都要为历史 token 存自己的 K、V，所以每层</text>
+<text x="44" y="959" font-size="14" text-anchor="start" fill="#1b2550">都得跑。这里解码器需要的远处 K、V 全部来自编码器输出，</text>
+<text x="44" y="982" font-size="14" text-anchor="start" fill="#1b2550">只需再补跑最后一小段，把最近窗口的缓存填好。</text>
+<text x="44" y="1005" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">和 Transformer 原版编码器-解码器的区别</text>
+<text x="44" y="1028" font-size="14" text-anchor="start" fill="#1b2550">这里的编码器也是因果的，新生成的 token 同样先过编码器，</text>
+<text x="44" y="1051" font-size="14" text-anchor="start" fill="#1b2550">所以本质上仍是逐字生成的语言模型。</text>
+<text x="478" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">2. CSA2：谁算 K/V、谁算索引、谁直接沿用</text>
+<text x="587" y="196" font-size="12.5" text-anchor="middle" fill="#48527a">编码器</text>
+<text x="803" y="196" font-size="12.5" text-anchor="middle" fill="#48527a">解码器</text>
+<text x="485" y="230.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">模式</text>
+<text x="581" y="230.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">全局 K/V</text>
+<text x="655" y="230.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">索引</text>
+<text x="729" y="230.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">层（从 1 开始）</text>
+<text x="485" y="257.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">仅滑窗</text>
+<text x="581" y="257.5" font-size="13" text-anchor="start" fill="#1b2550">无</text>
+<text x="655" y="257.5" font-size="13" text-anchor="start" fill="#1b2550">无</text>
+<text x="729" y="257.5" font-size="13" text-anchor="start" fill="#1b2550">1、2</text>
+<text x="485" y="284.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">Full</text>
+<text x="581" y="284.5" font-size="13" text-anchor="start" fill="#1b2550">自己算</text>
+<text x="655" y="284.5" font-size="13" text-anchor="start" fill="#1b2550">自己算</text>
+<text x="729" y="284.5" font-size="13" text-anchor="start" fill="#1b2550">3、9、15、21</text>
+<text x="485" y="311.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">Reindex</text>
+<text x="581" y="311.5" font-size="13" text-anchor="start" fill="#1b2550">沿用</text>
+<text x="655" y="311.5" font-size="13" text-anchor="start" fill="#1b2550">自己算</text>
+<text x="729" y="311.5" font-size="13" text-anchor="start" fill="#1b2550">25、29、33、37</text>
+<text x="485" y="338.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">Reuse</text>
+<text x="581" y="338.5" font-size="13" text-anchor="start" fill="#1b2550">沿用</text>
+<text x="655" y="338.5" font-size="13" text-anchor="start" fill="#1b2550">沿用</text>
+<text x="729" y="338.5" font-size="13" text-anchor="start" fill="#1b2550">其余 30 层</text>
+<text x="560" y="395.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">远处历史</text>
+<text x="560" y="413.5" font-size="13" text-anchor="middle" fill="#48527a">编码器每 2 个 token 合 1 条</text>
+<text x="560" y="431.5" font-size="13" text-anchor="middle" fill="#48527a">解码器 1 个 token 1 条</text>
+<text x="560" y="491.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">索引器打分</text>
+<text x="560" y="509.5" font-size="13" text-anchor="middle" fill="#48527a">选出 Top-512 条</text>
+<text x="806" y="404.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">最近 128 个 token</text>
+<text x="806" y="422.5" font-size="13" text-anchor="middle" fill="#48527a">不压缩，全部可见</text>
+<text x="690" y="575.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">拼在一起做注意力</text>
+<text x="690" y="593.5" font-size="13" text-anchor="middle" fill="#48527a">64 个 Q 头 × 512，共用 1 组 KV（K、V 是同一个向量）</text>
+<text x="480" y="634" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">解码器的索引还分两级</text>
+<text x="480" y="657" font-size="14" text-anchor="start" fill="#1b2550">第 21 层先圈出 2048 个候选块（每块 8 条），后面的索引层</text>
+<text x="480" y="680" font-size="14" text-anchor="start" fill="#1b2550">只在这 16384 条候选里重新挑选。</text>
+<text x="478" y="784" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">3. 算一算：890 字节从哪来</text>
+<text x="485" y="816.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">每个 token 的全局缓存</text>
+<text x="735" y="816.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">数量</text>
+<text x="485" y="843.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">K/V 条数：编码器 3 组 × ½ ＋ 1 组</text>
+<text x="735" y="843.5" font-size="13" text-anchor="start" fill="#1b2550">2.5 条</text>
+<text x="485" y="870.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">K/V：2.5 × 512 维 × 4 位</text>
+<text x="735" y="870.5" font-size="13" text-anchor="start" fill="#1b2550">640 字节</text>
+<text x="485" y="897.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">索引键：2.5 × 128 维 × 4 位</text>
+<text x="735" y="897.5" font-size="13" text-anchor="start" fill="#1b2550">160 字节</text>
+<text x="485" y="924.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">量化用的缩放系数</text>
+<text x="735" y="924.5" font-size="13" text-anchor="start" fill="#1b2550">90 字节</text>
+<text x="485" y="951.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">合计</text>
+<text x="735" y="951.5" font-size="13" text-anchor="start" fill="#1b2550">890 字节</text>
+<text x="480" y="990" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">三招叠加：层间共享、相邻 token 合并、4 位量化。</text>
+<text x="480" y="1013" font-size="14" text-anchor="start" fill="#1b2550">模型卡称约为 V4-Flash 的 1/4。对比：Llama-3.1-8B 用</text>
+<text x="480" y="1036" font-size="14" text-anchor="start" fill="#1b2550">16 位存储时，每个 token 要 32 × 2048 × 2 ≈ 131000 字节。</text>
+<text x="968" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">4. Engram：按 N-gram 查表</text>
+<text x="1165" y="159.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">当前 token 结尾的 2、3、4-gram</text>
+<text x="1165" y="177.5" font-size="13" text-anchor="middle" fill="#48527a">先忽略大小写、重音等差别，再哈希</text>
+<text x="1165" y="225.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">取出 24 行 × 256 维</text>
+<text x="1165" y="243.5" font-size="13" text-anchor="middle" fill="#48527a">两张表，每张约 3.84 亿行</text>
+<text x="1070" y="301.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">key（每路一份）</text>
+<text x="1070" y="319.5" font-size="13" text-anchor="middle" fill="#48527a">与残差流算相似度</text>
+<text x="1265" y="301.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">value（共享）</text>
+<text x="1265" y="319.5" font-size="13" text-anchor="middle" fill="#48527a">5120 维</text>
+<text x="1070" y="373.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">sigmoid 门</text>
+<text x="1265" y="374" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">⊙</text>
+<text x="1165" y="414" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">加到 4 路残差流上</text>
+<text x="968" y="440" font-size="14" text-anchor="start" fill="#1b2550">记忆表共 1960 亿参数，独立于 5520 亿的骨干。</text>
+<text x="968" y="463" font-size="14" text-anchor="start" fill="#1b2550">思路与 Qwen4 的 N-gram 表相同，规模更大。</text>
+<text x="968" y="536" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">5. DSpark：一次起草 5 个 token</text>
+<text x="968" y="564" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">推测解码：小模型起草，大模型一次性检查</text>
+<text x="968" y="590" font-size="14" text-anchor="start" fill="#1b2550">① 3 层的草稿头读取主模型末段的隐藏状态</text>
+<text x="968" y="616" font-size="14" text-anchor="start" fill="#1b2550">② 一次并行给出 5 个候选 token</text>
+<text x="968" y="642" font-size="14" text-anchor="start" fill="#1b2550">③ 再按“前一个是什么”逐个微调（Markov 头）</text>
+<text x="968" y="668" font-size="14" text-anchor="start" fill="#1b2550">④ 置信度头估计可靠程度，决定送检几个</text>
+<text x="968" y="694" font-size="14" text-anchor="start" fill="#1b2550">检查时按主模型的概率决定取舍。</text>
+<text x="968" y="784" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">6. 关键参数</text>
+<text x="975" y="816.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1135" y="816.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="975" y="843.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">层数 / 隐藏维度</text>
+<text x="1135" y="843.5" font-size="13" text-anchor="start" fill="#1b2550">20 + 20 / 5120</text>
+<text x="975" y="870.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">专家</text>
+<text x="1135" y="870.5" font-size="13" text-anchor="start" fill="#1b2550">384 选 6 ＋ 1 个共享</text>
+<text x="975" y="897.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">专家中间维度</text>
+<text x="1135" y="897.5" font-size="13" text-anchor="start" fill="#1b2550">2304</text>
+<text x="975" y="924.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">骨干 / Engram</text>
+<text x="1135" y="924.5" font-size="13" text-anchor="start" fill="#1b2550">5520 亿 / 1960 亿</text>
+<text x="975" y="951.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">残差</text>
+<text x="1135" y="951.5" font-size="13" text-anchor="start" fill="#1b2550">4 路 mHC（Single-Pass）</text>
+<text x="975" y="978.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">视觉编码器</text>
+<text x="1135" y="978.5" font-size="13" text-anchor="start" fill="#1b2550">ViT，32 层，1024 维</text>
+<text x="975" y="1005.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>
+<text x="1135" y="1005.5" font-size="13" text-anchor="start" fill="#1b2550">1048576</text>
+<text x="968" y="1042" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">相对 V4-Flash：去掉了 HCA；新增 CED、</text>
+<text x="968" y="1065" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">Engram、跨层共享 K/V 与图片输入。</text>
+</svg>
