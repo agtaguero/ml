@@ -159,7 +159,7 @@
 <rect x="950" y="194" width="170" height="34" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
 <path d="M1120 211 L1262 242" fill="none" stroke="#e8590c" stroke-width="1.9" marker-end="url(#o)"/>
 <rect x="950" y="242" width="170" height="34" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M1120 259 L1262 242" fill="none" stroke="#e8590c" stroke-width="3.7" marker-end="url(#o)"/>
+<path d="M1120 259 L1262 242" fill="none" stroke="#e8590c" stroke-width="3.4000000000000004" marker-end="url(#o)"/>
 <rect x="950" y="338" width="170" height="34" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
 <path d="M1120 355 L1262 242" fill="none" stroke="#e8590c" stroke-width="2.8" marker-end="url(#o)"/>
 <rect x="1132" y="152" width="34" height="17" rx="3" fill="#fffaf5"/>
@@ -241,11 +241,11 @@
 <text x="1035" y="168.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">Embedding</text>
 <text x="1035" y="216.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">第 1～12 层之和</text>
 <text x="1035" y="264.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">第 13～24 层之和</text>
-<text x="1035" y="310" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">……</text>
+<text x="1035" y="310" font-size="13" text-anchor="middle" fill="#1b2550">……（其余各块共 0.05）</text>
 <text x="1035" y="360.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">当前块的累加和</text>
 <text x="1149" y="166" font-size="12.5" font-weight="700" text-anchor="middle" fill="#e8590c">0.10</text>
 <text x="1149" y="208" font-size="12.5" font-weight="700" text-anchor="middle" fill="#e8590c">0.15</text>
-<text x="1149" y="248" font-size="12.5" font-weight="700" text-anchor="middle" fill="#e8590c">0.45</text>
+<text x="1149" y="248" font-size="12.5" font-weight="700" text-anchor="middle" fill="#e8590c">0.40</text>
 <text x="1149" y="338" font-size="12.5" font-weight="700" text-anchor="middle" fill="#e8590c">0.30</text>
 <text x="1312" y="238.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">加权求和</text>
 <text x="1312" y="256.5" font-size="13" text-anchor="middle" fill="#48527a">权重之和 = 1</text>
