@@ -3,7 +3,7 @@
 <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
 <rect width="1400" height="876" fill="#ffffff"/>
 <rect x="20" y="96" width="400" height="756" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
-<rect x="80" y="142" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="90" y="142" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
 <rect x="38" y="212" width="364" height="436" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
 <rect x="120" y="246" width="240" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
 <rect x="120" y="303" width="240" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
@@ -25,11 +25,11 @@
 <path d="M120 269 L72 269 L72 416 L227 416" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
 <circle cx="120" cy="463" r="4" fill="#1c6ff0"/>
 <path d="M120 463 L72 463 L72 610 L227 610" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
-<rect x="80" y="670" width="300" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
-<rect x="80" y="719" width="300" height="32" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<path d="M230 702 L230 719" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="80" y="768" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M230 751 L230 768" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="90" y="670" width="300" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="90" y="719" width="300" height="32" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M240 702 L240 719" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="90" y="768" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M240 751 L240 768" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M240 623 L240 670" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="440" y="96" width="560" height="756" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
 <rect x="590" y="146" width="260" height="48" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
@@ -41,7 +41,7 @@
 <path d="M860 280 L860 302" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M860 336 L860 358" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M860 392 L860 414" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M720 212 L560 212 L560 500" fill="none" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M720 212 L557 212 L557 500" fill="none" stroke="#1b2550" stroke-width="1.8"/>
 <rect x="464" y="540" width="56" height="62" rx="8" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.5"/>
 <rect x="529" y="540" width="56" height="62" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
 <rect x="594" y="540" width="56" height="62" rx="8" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.5"/>
@@ -50,9 +50,9 @@
 <rect x="789" y="540" width="56" height="62" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
 <rect x="854" y="540" width="56" height="62" rx="8" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.5"/>
 <rect x="919" y="540" width="56" height="62" rx="8" fill="#f1f3f5" stroke="#ced4da" stroke-width="1.5"/>
-<path d="M560 500 L557 500 L557 540" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M560 500 L809 500 L809 540" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<circle cx="560" cy="500" r="4" fill="#1b2550"/>
+<path d="M557 500 L557 540" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M557 500 L809 500 L809 540" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="557" cy="500" r="4" fill="#1b2550"/>
 <path d="M745 375 L690 375 L690 520" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4"/>
 <path d="M690 520 L567 520 L567 540" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
 <path d="M690 520 L827 520 L827 540" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
@@ -79,8 +79,8 @@
 <text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Mixtral-8x7B 架构图</text>
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">最经典、最容易理解的混合专家（MoE）：把 Llama 式的一个 MLP 换成 8 个专家，每个 token 只用其中 2 个</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
-<text x="230" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Token Embedding</text>
-<text x="230" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">32000 → 4096</text>
+<text x="240" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Token Embedding</text>
+<text x="240" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">32000 → 4096</text>
 <text x="52" y="236" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 32</text>
 <text x="240" y="265.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
 <text x="240" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
@@ -94,9 +94,9 @@
 <text x="240" y="559.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">稀疏 MoE</text>
 <text x="240" y="577.5" font-size="13" text-anchor="middle" fill="#48527a">8 个专家选 2 个</text>
 <text x="240" y="616" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
-<text x="230" y="691.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm</text>
-<text x="230" y="740.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：4096 → 32000</text>
-<text x="230" y="789.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="240" y="691.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm</text>
+<text x="240" y="740.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：4096 → 32000</text>
+<text x="240" y="789.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
 <text x="458" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. MoE 层内部（以一个 token 为例）</text>
 <text x="720" y="166.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">z = RMSNorm②(h)</text>
 <text x="720" y="184.5" font-size="13" text-anchor="middle" fill="#48527a">一个 token：4096 维</text>

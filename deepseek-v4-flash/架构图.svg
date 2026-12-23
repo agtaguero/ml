@@ -72,13 +72,13 @@
 <rect x="150" y="836" width="13" height="13" rx="3" fill="#f3722c"/>
 <rect x="290" y="836" width="13" height="13" rx="3" fill="#5c7cfa"/>
 <rect x="440" y="96" width="500" height="900" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
-<rect x="540" y="142" width="300" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="550" y="142" width="300" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
 <rect x="452" y="228" width="156" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
 <rect x="616" y="228" width="168" height="64" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
 <rect x="792" y="228" width="140" height="64" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M690 188 L690 206 L530 206 L530 228" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M690 188 L690 206 L700 206 L700 228" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M690 188 L690 206 L862 206 L862 228" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 188 L700 206 L530 206 L530 228" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 188 L700 206 L700 206 L700 228" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M700 188 L700 206 L862 206 L862 228" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="616" y="336" width="168" height="64" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
 <path d="M700 292 L700 336" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M608 260 L612 260 L612 368 L616 368" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
@@ -151,19 +151,19 @@
 <text x="44" y="951" font-size="14" text-anchor="start" fill="#1b2550">　选专家（Hash 路由）；其余层用打分选专家</text>
 <text x="44" y="974" font-size="14" text-anchor="start" fill="#1b2550">• 打分函数 Sigmoid → √Softplus</text>
 <text x="458" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. CSA：压缩稀疏注意力（展开）</text>
-<text x="690" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">H = 归一化后的输入</text>
-<text x="690" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
+<text x="700" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">H = 归一化后的输入</text>
+<text x="700" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
 <text x="530" y="247.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Q 降维</text>
 <text x="530" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 1024</text>
 <text x="530" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">+ RMSNorm</text>
 <text x="700" y="247.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">KV 压缩</text>
-<text x="700" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">每 4 个 token 加权</text>
-<text x="700" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">合并成 1 条（512 维）</text>
+<text x="700" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">每 4 个 token 出 1 条</text>
+<text x="700" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">（连同前 4 个加权）</text>
 <text x="862" y="247.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">原始 KV</text>
 <text x="862" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 512</text>
 <text x="862" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">最近 128 个 token</text>
 <text x="700" y="355.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">稀疏索引器</text>
-<text x="700" y="373.5" font-size="13" text-anchor="middle" fill="#48527a">给每个压缩条目打分</text>
+<text x="700" y="373.5" font-size="13" text-anchor="middle" fill="#48527a">用单独的 128 维键打分</text>
 <text x="700" y="391.5" font-size="13" text-anchor="middle" fill="#48527a">选 Top-512</text>
 <text x="782" y="459.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">拼接：选中的压缩条目 + 滑窗</text>
 <text x="782" y="477.5" font-size="13" text-anchor="middle" fill="#48527a">每条同时充当 K 和 V</text>

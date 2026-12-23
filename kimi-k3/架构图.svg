@@ -3,30 +3,33 @@
 <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
 <rect width="1400" height="1100" fill="#ffffff"/>
 <rect x="20" y="96" width="400" height="980" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
-<rect x="65" y="142" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="75" y="142" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
 <rect x="38" y="212" width="364" height="448" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
-<rect x="95" y="248" width="270" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<rect x="95" y="306" width="270" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
-<path d="M230 294 L230 306" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="95" y="350" width="270" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
-<path d="M230 338 L230 350" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="95" y="408" width="270" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M230 396 L230 408" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="95" y="452" width="270" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M230 440 L230 452" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="95" y="510" width="270" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
-<path d="M230 498 L230 510" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="95" y="554" width="270" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
-<path d="M230 542 L230 554" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="95" y="612" width="270" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M230 600 L230 612" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M230 188 L230 248" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="65" y="680" width="310" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
-<rect x="65" y="729" width="310" height="32" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<path d="M220 712 L220 729" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="65" y="778" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M220 761 L220 778" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M230 644 L230 680" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="256" width="270" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<rect x="95" y="313" width="270" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M230 302 L230 313" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="356" width="270" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M230 345 L230 356" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="413" width="270" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M230 402 L230 413" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="456" width="270" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M230 445 L230 456" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="513" width="270" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M230 502 L230 513" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="556" width="270" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M230 545 L230 556" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="613" width="270" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M230 602 L230 613" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M230 188 L230 256" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="230" cy="246" r="4" fill="#1c6ff0"/>
+<path d="M230 246 L66 246 L66 429 L95 429" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<path d="M66 429 L66 629 L95 629" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="75" y="680" width="310" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="75" y="729" width="310" height="32" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M230 712 L230 729" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="75" y="778" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M230 761 L230 778" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M230 645 L230 680" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="38.00" y="858" width="2.51" height="30" rx="1.5" fill="#74c69d"/>
 <rect x="41.91" y="858" width="2.51" height="30" rx="1.5" fill="#74c69d"/>
 <rect x="45.83" y="858" width="2.51" height="30" rx="1.5" fill="#74c69d"/>
@@ -177,24 +180,24 @@
 <text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Kimi-K3 架构图</text>
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">2.8 万亿参数的开放权重模型：线性注意力 KDA 为主，深层可以“回头挑选”浅层的结果（Attention Residuals），MoE 在低维空间进行</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
-<text x="220" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
-<text x="220" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">163840 → 7168（无位置编码）</text>
+<text x="230" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="230" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">163840 → 7168（无位置编码）</text>
 <text x="52" y="236" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 93</text>
-<text x="230" y="267.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 ①</text>
-<text x="230" y="285.5" font-size="13" text-anchor="middle" fill="#48527a">对各块摘要加权求和（第 3 栏）</text>
-<text x="230" y="327.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
-<text x="230" y="369.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Token 混合器</text>
-<text x="230" y="387.5" font-size="13" text-anchor="middle" fill="#48527a">KDA 或 门控 MLA</text>
-<text x="230" y="429.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">＋ 块内累加和</text>
-<text x="230" y="471.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 ②</text>
-<text x="230" y="489.5" font-size="13" text-anchor="middle" fill="#48527a">同 ①，权重另学一组</text>
-<text x="230" y="531.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
-<text x="230" y="573.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Stable LatentMoE</text>
-<text x="230" y="591.5" font-size="13" text-anchor="middle" fill="#48527a">896 选 16（第 1 层为稠密 FFN）</text>
-<text x="230" y="633.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">＋ 块内累加和</text>
-<text x="220" y="701.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 → RMSNorm</text>
-<text x="220" y="750.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：7168 → 163840</text>
-<text x="220" y="799.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="230" y="275.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 ①</text>
+<text x="230" y="293.5" font-size="13" text-anchor="middle" fill="#48527a">对各块摘要加权求和（第 3 栏）</text>
+<text x="230" y="334.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="230" y="375.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Token 混合器</text>
+<text x="230" y="393.5" font-size="13" text-anchor="middle" fill="#48527a">KDA 或 门控 MLA</text>
+<text x="230" y="434.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">＋ 块内累加和</text>
+<text x="230" y="475.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 ②</text>
+<text x="230" y="493.5" font-size="13" text-anchor="middle" fill="#48527a">同 ①，权重另学一组</text>
+<text x="230" y="534.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="230" y="575.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Stable LatentMoE</text>
+<text x="230" y="593.5" font-size="13" text-anchor="middle" fill="#48527a">896 选 16（第 1 层为稠密 FFN）</text>
+<text x="230" y="634.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">＋ 块内累加和</text>
+<text x="230" y="701.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 → RMSNorm</text>
+<text x="230" y="750.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：7168 → 163840</text>
+<text x="230" y="799.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
 <text x="220" y="846" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">93 层的注意力类型</text>
 <text x="80" y="910" font-size="12.5" text-anchor="start" fill="#1b2550">KDA（69 层）</text>
 <text x="244" y="910" font-size="12.5" text-anchor="start" fill="#1b2550">门控 MLA（24 层）</text>
@@ -225,8 +228,8 @@
 <text x="458" y="704" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">4. Stable LatentMoE</text>
 <text x="675" y="739.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm(x)：7168 维</text>
 <text x="580" y="806.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">降维：7168 → 3584</text>
-<text x="815" y="803.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">共享专家</text>
-<text x="815" y="821.5" font-size="13" text-anchor="middle" fill="#48527a">7168 → 6144 → 7168</text>
+<text x="815" y="803.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">2 个共享专家</text>
+<text x="815" y="821.5" font-size="13" text-anchor="middle" fill="#48527a">7168 → 2×3072 → 7168</text>
 <text x="580" y="861.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">16 / 896 个专家，加权求和</text>
 <text x="580" y="879.5" font-size="13" text-anchor="middle" fill="#48527a">3584 → 3072 → 3584</text>
 <text x="580" y="934.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm → 升维到 7168</text>
@@ -247,15 +250,15 @@
 <text x="1312" y="238.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">加权求和</text>
 <text x="1312" y="256.5" font-size="13" text-anchor="middle" fill="#48527a">权重之和 = 1</text>
 <text x="1312" y="334" font-size="12.5" text-anchor="middle" fill="#48527a">当前子层的输入</text>
-<text x="950" y="410" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">权重 = softmax（可学习的 query · 归一化后的各块）</text>
-<text x="950" y="433" font-size="14" text-anchor="start" fill="#1b2550">每个子层都有自己的 query。图中数字只是示意。</text>
-<text x="950" y="456" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">普通残差的问题</text>
-<text x="950" y="479" font-size="14" text-anchor="start" fill="#1b2550">所有层的输出被加成一个和，深层无法区分“谁写了什么”，</text>
-<text x="950" y="502" font-size="14" text-anchor="start" fill="#1b2550">93 层叠下来，早期信息容易被冲淡。</text>
-<text x="950" y="525" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">这里的做法</text>
-<text x="950" y="548" font-size="14" text-anchor="start" fill="#1b2550">每 12 层存一份“块摘要”，块内仍是普通累加。之后任何</text>
-<text x="950" y="571" font-size="14" text-anchor="start" fill="#1b2550">子层都可以按需要重新取用早期的某一块，相当于把</text>
-<text x="950" y="594" font-size="14" text-anchor="start" fill="#1b2550">“在 token 间做注意力”的思路用到了“层”这个方向上。</text>
+<text x="950" y="406" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">权重 = softmax（可学习的 query · 归一化后的各块）</text>
+<text x="950" y="429" font-size="14" text-anchor="start" fill="#1b2550">每个子层都有自己的 query。图中数字只是示意。</text>
+<text x="950" y="452" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">普通残差的问题</text>
+<text x="950" y="475" font-size="14" text-anchor="start" fill="#1b2550">所有层的输出被加成一个和，深层无法区分“谁写了什么”，</text>
+<text x="950" y="498" font-size="14" text-anchor="start" fill="#1b2550">93 层叠下来，早期信息容易被冲淡。</text>
+<text x="950" y="521" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">这里的做法</text>
+<text x="950" y="544" font-size="14" text-anchor="start" fill="#1b2550">蓝线仍是普通累加；每 12 层把累加和存成一份“块摘要”，</text>
+<text x="950" y="567" font-size="14" text-anchor="start" fill="#1b2550">然后从零重新累加。后面的子层可以按需取用早期的某一块，</text>
+<text x="950" y="590" font-size="14" text-anchor="start" fill="#1b2550">相当于把“注意力”从 token 方向用到了“层”的方向上。</text>
 <text x="948" y="704" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">5. 关键参数</text>
 <text x="955" y="736.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
 <text x="1131" y="736.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
@@ -266,7 +269,7 @@
 <text x="955" y="817.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">门控 MLA</text>
 <text x="1131" y="817.5" font-size="13" text-anchor="start" fill="#1b2550">K/V 压缩到 512；QK 192，V 128</text>
 <text x="955" y="844.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">专家</text>
-<text x="1131" y="844.5" font-size="13" text-anchor="start" fill="#1b2550">896 选 16 ＋ 1 个共享</text>
+<text x="1131" y="844.5" font-size="13" text-anchor="start" fill="#1b2550">896 选 16 ＋ 2 个共享</text>
 <text x="955" y="871.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">总参数 / 激活参数</text>
 <text x="1131" y="871.5" font-size="13" text-anchor="start" fill="#1b2550">2.8 万亿 / 1040 亿</text>
 <text x="955" y="898.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>

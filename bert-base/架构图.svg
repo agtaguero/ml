@@ -177,7 +177,6 @@
 <text x="790" y="637" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
 <text x="760" y="767.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm</text>
 <text x="760" y="785.5" font-size="13" text-anchor="middle" fill="#48527a">再接 Dropout</text>
-<text x="858" y="690" font-size="13" text-anchor="start" fill="#48527a">相加</text>
 <text x="760" y="839.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">进入第 1 层编码器</text>
 <text x="760" y="857.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 768]</text>
 <text x="948" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">4. 预训练的两个任务</text>

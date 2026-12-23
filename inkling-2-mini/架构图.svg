@@ -3,45 +3,49 @@
 <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
 <rect width="1400" height="1020" fill="#ffffff"/>
 <rect x="20" y="96" width="420" height="900" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
-<rect x="70" y="142" width="320" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<rect x="70" y="206" width="320" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M230 188 L230 206" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="70" y="270" width="320" height="34" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M230 252 L230 270" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="80" y="142" width="320" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="80" y="206" width="320" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M240 188 L240 206" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="80" y="270" width="320" height="34" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M240 252 L240 270" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="40" y="324" width="380" height="296" rx="10" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5" stroke-dasharray="6 4"/>
-<rect x="120" y="364" width="270" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
-<rect x="120" y="452" width="270" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
-<rect x="120" y="540" width="270" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
-<path d="M230 304 L230 364" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M255 410 L255 452" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
-<path d="M255 498 L255 540" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
-<circle cx="70" cy="287" r="4" fill="#1c6ff0"/>
-<path d="M70 287 L60 287 L60 563 L120 563" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
-<path d="M60 475 L120 475" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
-<rect x="70" y="644" width="320" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M255 586 L255 644" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="70" y="710" width="320" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<rect x="70" y="773" width="320" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M230 756 L230 773" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M230 690 L230 710" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="100" y="364" width="280" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="100" y="452" width="280" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="100" y="540" width="280" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M240 304 L240 364" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M240 410 L240 452" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<path d="M240 498 L240 540" fill="none" stroke="#e8590c" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#o)"/>
+<circle cx="80" cy="287" r="4" fill="#1c6ff0"/>
+<path d="M80 287 L60 287 L60 563 L100 563" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<path d="M60 475 L100 475" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="80" y="644" width="320" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M240 586 L240 644" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="80" y="710" width="320" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="80" y="773" width="320" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M240 756 L240 773" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M240 690 L240 710" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="460" y="96" width="460" height="560" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
-<rect x="520" y="140" width="340" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<rect x="520" y="198" width="340" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
-<path d="M690 186 L690 198" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="520" y="256" width="340" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
-<path d="M690 244 L690 256" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="520" y="300" width="340" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
-<path d="M690 288 L690 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="520" y="358" width="340" height="32" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
-<path d="M690 346 L690 358" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="520" y="402" width="340" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M690 390 L690 402" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="520" y="446" width="340" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
-<path d="M690 434 L690 446" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="520" y="490" width="340" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
-<path d="M690 478 L690 490" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="520" y="548" width="340" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<path d="M690 536 L690 548" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="158" width="340" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<rect x="520" y="215" width="340" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M690 204 L690 215" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="272" width="340" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M690 261 L690 272" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="315" width="340" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M690 304 L690 315" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="372" width="340" height="32" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M690 361 L690 372" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="415" width="340" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M690 404 L690 415" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="458" width="340" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M690 447 L690 458" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="501" width="340" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M690 490 L690 501" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="520" y="558" width="340" height="32" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M690 547 L690 558" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M690 134 L690 158" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="690" cy="145" r="4" fill="#1c6ff0"/>
+<path d="M690 145 L490 145 L490 431 L520 431" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<path d="M490 431 L490 574 L520 574" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
 <rect x="460" y="674" width="460" height="322" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
 <rect x="480.00" y="722" width="16.10" height="34" rx="1.5" fill="#74c0fc"/>
 <rect x="497.50" y="722" width="16.10" height="34" rx="1.5" fill="#74c0fc"/>
@@ -90,46 +94,46 @@
 <text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Inkling-2-Mini 架构图</text>
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">循环 Transformer：中间 12 层用同一套权重跑 3 遍，用 24 层的参数得到 48 层的深度；整个模型只有约 20 GB，可在本地运行</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程：循环 3 遍</text>
-<text x="230" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
-<text x="230" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">200058 → 2304（不加位置编码）</text>
-<text x="230" y="225.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 1～6 层</text>
-<text x="230" y="243.5" font-size="13" text-anchor="middle" fill="#48527a">各跑 1 遍</text>
-<text x="230" y="292.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">起点状态 s</text>
-<text x="408" y="348" font-size="15" font-weight="700" text-anchor="end" fill="#e8590c">同一套权重：第 7～18 层</text>
-<text x="255" y="383.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 1 遍</text>
-<text x="255" y="401.5" font-size="13" text-anchor="middle" fill="#48527a">从 s 出发，没有上一遍的消息</text>
-<text x="255" y="471.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 2 遍</text>
-<text x="255" y="489.5" font-size="13" text-anchor="middle" fill="#48527a">从 s 出发，读取第 1 遍的消息</text>
-<text x="255" y="559.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 3 遍</text>
-<text x="255" y="577.5" font-size="13" text-anchor="middle" fill="#48527a">从 s 出发，读取第 2 遍的消息</text>
-<text x="268" y="436" font-size="12.5" text-anchor="start" fill="#e8590c">消息：上一遍的结果</text>
-<text x="268" y="524" font-size="12.5" text-anchor="start" fill="#e8590c">消息：上一遍的结果</text>
-<text x="230" y="663.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 19～24 层</text>
-<text x="230" y="681.5" font-size="13" text-anchor="middle" fill="#48527a">各跑 1 遍</text>
-<text x="230" y="729.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 → RMSNorm → LM Head</text>
-<text x="230" y="747.5" font-size="13" text-anchor="middle" fill="#48527a">2304 → 200058，限幅 30</text>
-<text x="230" y="794.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="240" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="240" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">201024 → 2304，再 RMSNorm（无位置编码）</text>
+<text x="240" y="225.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 1～6 层</text>
+<text x="240" y="243.5" font-size="13" text-anchor="middle" fill="#48527a">各跑 1 遍</text>
+<text x="240" y="292.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">起点状态 s</text>
+<text x="78" y="347" font-size="15" font-weight="700" text-anchor="start" fill="#e8590c">第 7～18 层</text>
+<text x="408" y="347" font-size="14" font-weight="700" text-anchor="end" fill="#e8590c">3 遍共用同一套权重</text>
+<text x="240" y="383.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 1 遍</text>
+<text x="240" y="401.5" font-size="13" text-anchor="middle" fill="#48527a">从 s 出发，没有上一遍的消息</text>
+<text x="240" y="471.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 2 遍</text>
+<text x="240" y="489.5" font-size="13" text-anchor="middle" fill="#48527a">从 s 出发，读取第 1 遍的消息</text>
+<text x="240" y="559.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 3 遍</text>
+<text x="240" y="577.5" font-size="13" text-anchor="middle" fill="#48527a">从 s 出发，读取第 2 遍的消息</text>
+<text x="253" y="436" font-size="12.5" text-anchor="start" fill="#e8590c">消息：上一遍的结果</text>
+<text x="253" y="524" font-size="12.5" text-anchor="start" fill="#e8590c">消息：上一遍的结果</text>
+<text x="240" y="663.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 19～24 层</text>
+<text x="240" y="681.5" font-size="13" text-anchor="middle" fill="#48527a">各跑 1 遍</text>
+<text x="240" y="729.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 → RMSNorm → LM Head</text>
+<text x="240" y="747.5" font-size="13" text-anchor="middle" fill="#48527a">2304 → 200058（去掉填充行），限幅 30</text>
+<text x="240" y="794.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
 <text x="44" y="836" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">直觉：同一个人把草稿重读三遍，每遍都带着上一遍的</text>
 <text x="44" y="859" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">笔记，而不是换三个人各读一遍。</text>
 <text x="44" y="882" font-size="14" text-anchor="start" fill="#1b2550">执行层数 = 6 + 12 × 3 + 6 = 48</text>
 <text x="44" y="905" font-size="14" text-anchor="start" fill="#1b2550">参数不变，但计算量增加：每 token 有效激活从 34 亿</text>
 <text x="44" y="928" font-size="14" text-anchor="start" fill="#1b2550">升到 54 亿。KV 缓存每一遍各存一份，也不能省。</text>
 <text x="478" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">2. 一层内部</text>
-<text x="690" y="159.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入</text>
-<text x="690" y="177.5" font-size="13" text-anchor="middle" fill="#48527a">同 Kimi K3 的 Attention Residuals</text>
-<text x="690" y="217.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">消息门（仅第 2、3 遍）</text>
-<text x="690" y="235.5" font-size="13" text-anchor="middle" fill="#48527a">见第 3 栏</text>
-<text x="690" y="277.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
-<text x="690" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">GQA 注意力 + 相对位置偏置</text>
-<text x="690" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">24 Q 头 / 8 KV 头 × 128，见第 4 栏</text>
-<text x="690" y="379.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">⊙ sigmoid 门 → 短卷积（核 4）</text>
-<text x="690" y="423.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">＋ 块内累加和（每块 6 层）</text>
-<text x="690" y="467.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 → 消息门 → RMSNorm</text>
-<text x="690" y="509.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MoE：128 选 8，无共享专家</text>
-<text x="690" y="527.5" font-size="13" text-anchor="middle" fill="#48527a">2304 → 1152 → 2304，两路都有上限</text>
-<text x="690" y="569.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">短卷积 → ＋ 块内累加和</text>
-<text x="480" y="618" font-size="14" text-anchor="start" fill="#1b2550">K、V 在注意力之前也各做一次短卷积；全局层的卷积核会</text>
-<text x="480" y="641" font-size="14" text-anchor="start" fill="#1b2550">随内容变化。</text>
+<text x="690" y="177.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入</text>
+<text x="690" y="195.5" font-size="13" text-anchor="middle" fill="#48527a">同 Kimi K3 的 Attention Residuals</text>
+<text x="690" y="234.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">消息门（仅第 2、3 遍）</text>
+<text x="690" y="252.5" font-size="13" text-anchor="middle" fill="#48527a">见第 3 栏</text>
+<text x="690" y="293.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="690" y="334.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">GQA 注意力 + 相对位置偏置</text>
+<text x="690" y="352.5" font-size="13" text-anchor="middle" fill="#48527a">24 Q 头 / 8 KV 头 × 128，见第 4 栏</text>
+<text x="690" y="393.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">⊙ sigmoid 门 → 短卷积（核 4）</text>
+<text x="690" y="436.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">＋ 块内累加和（每块 6 层）</text>
+<text x="690" y="479.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 → 消息门 → RMSNorm</text>
+<text x="690" y="520.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MoE：128 选 8，无共享专家</text>
+<text x="690" y="538.5" font-size="13" text-anchor="middle" fill="#48527a">2304 → 1152 → 2304，两路都有上限</text>
+<text x="690" y="579.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">短卷积 → ＋ 块内累加和</text>
+<text x="480" y="638" font-size="13.5" text-anchor="start" fill="#1b2550">K、V 进注意力前也各做一次短卷积（全局层的卷积核随内容变化）</text>
 <text x="478" y="704" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">5. 局部与全局</text>
 <text x="690" y="784" font-size="13" font-weight="700" text-anchor="middle" fill="#e8590c">第 7～18 层循环 3 遍</text>
 <text x="518" y="818" font-size="12.5" text-anchor="start" fill="#1b2550">局部：最近 1024 个（20 层）</text>

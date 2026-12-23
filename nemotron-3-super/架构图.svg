@@ -3,7 +3,7 @@
 <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
 <rect width="1400" height="1020" fill="#ffffff"/>
 <rect x="20" y="96" width="380" height="900" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
-<rect x="60" y="142" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="70" y="142" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
 <rect x="38" y="216" width="344" height="292" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
 <rect x="100" y="256" width="240" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
 <rect x="100" y="322" width="240" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
@@ -15,9 +15,9 @@
 <path d="M220 188 L220 256" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <circle cx="100" cy="279" r="4" fill="#1c6ff0"/>
 <path d="M100 279 L58 279 L58 453 L207 453" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
-<rect x="60" y="532" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<rect x="60" y="595" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M210 578 L210 595" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="70" y="532" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="70" y="595" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 578 L220 595" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M220 466 L220 532" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="46" y="678" width="13" height="22" rx="2" fill="#74c69d"/>
 <rect x="61" y="678" width="13" height="22" rx="2" fill="#f783ac"/>
@@ -114,18 +114,18 @@
 <rect x="500" y="142" width="280" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
 <rect x="480" y="212" width="320" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
 <path d="M640 188 L640 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="441" y="300" width="130" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
-<rect x="585" y="300" width="140" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
-<rect x="735" y="300" width="110" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
-<path d="M640 258 L640 278 L506 278 L506 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M640 258 L640 278 L655 278 L655 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M640 258 L640 278 L790 278 L790 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="440" y="300" width="120" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<rect x="573" y="300" width="134" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<rect x="727" y="300" width="116" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M640 258 L640 278 L500 278 L500 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M640 258 L640 278 L640 278 L640 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M640 258 L640 278 L785 278 L785 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="555" y="386" width="290" height="84" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M655 346 L655 386" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M790 346 L790 386" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M640 346 L640 386" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M785 346 L785 386" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="555" y="500" width="290" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
 <path d="M700 470 L700 500" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M506 346 L506 523 L555 523" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M500 346 L500 523 L555 523" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="555" y="576" width="290" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
 <path d="M700 546 L700 576" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="880" y="96" width="500" height="500" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
@@ -159,8 +159,8 @@
 <text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Nemotron-3-Super-120B-A12B 架构图</text>
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">以 Mamba-2 为主、注意力为辅的混合架构：88 个小块里只有 8 个注意力；MoE 改在压缩后的低维空间里进行（LatentMoE）</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
-<text x="210" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
-<text x="210" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">131072 → 4096（无位置编码）</text>
+<text x="220" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="220" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">131072 → 4096（无位置编码）</text>
 <text x="52" y="240" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">小块 × 88</text>
 <text x="220" y="275.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
 <text x="220" y="293.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
@@ -168,9 +168,9 @@
 <text x="220" y="393.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">一个 Mixer</text>
 <text x="220" y="411.5" font-size="13" text-anchor="middle" fill="#48527a">Mamba-2 / 注意力 / MoE 三选一</text>
 <text x="220" y="459" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
-<text x="210" y="551.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
-<text x="210" y="569.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 131072</text>
-<text x="210" y="616.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="220" y="551.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
+<text x="220" y="569.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 131072</text>
+<text x="220" y="616.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
 <text x="210" y="664" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">88 个小块的排列（逐行从左到右）</text>
 <text x="64" y="806" font-size="12.5" text-anchor="start" fill="#1b2550">Mamba-2（40）</text>
 <text x="180" y="806" font-size="12.5" text-anchor="start" fill="#1b2550">注意力（8）</text>
@@ -185,17 +185,18 @@
 <text x="640" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
 <text x="640" y="231.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">in_proj，切成三份</text>
 <text x="640" y="249.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 8192 + 10240 + 128</text>
-<text x="506" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门控 z</text>
-<text x="506" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">8192</text>
-<text x="655" y="319.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">因果卷积+SiLU</text>
-<text x="655" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">x′、B、C；核 4</text>
-<text x="790" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">步长 Δ</text>
-<text x="790" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">每头 1 个</text>
+<text x="500" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门控 z</text>
+<text x="500" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">8192</text>
+<text x="640" y="319.5" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">因果卷积+SiLU</text>
+<text x="640" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">x′、B、C；核 4</text>
+<text x="785" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">步长 Δ</text>
+<text x="785" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">每头 1 个</text>
 <text x="700" y="406.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">状态空间扫描</text>
 <text x="700" y="424.5" font-size="13" text-anchor="middle" fill="#48527a">128 个头，每头 64 维</text>
 <text x="700" y="442.5" font-size="13" text-anchor="middle" fill="#48527a">状态 h：每头 64 × 128</text>
 <text x="700" y="460.5" font-size="13" text-anchor="middle" fill="#48527a">h ← 衰减 · h ＋ Δ · B · x′</text>
-<text x="700" y="528.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y = C · h，再 RMSNorm(y ⊙ SiLU(z))</text>
+<text x="700" y="519.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y = C · h ＋ D · x′</text>
+<text x="700" y="537.5" font-size="13" text-anchor="middle" fill="#48527a">再 RMSNorm(y ⊙ SiLU(z))</text>
 <text x="700" y="595.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">out_proj</text>
 <text x="700" y="613.5" font-size="13" text-anchor="middle" fill="#48527a">8192 → 4096</text>
 <text x="440" y="660" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">Mamba-2 比 Mamba 改了什么？</text>

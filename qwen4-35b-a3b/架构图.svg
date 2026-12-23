@@ -154,11 +154,11 @@
 <text x="220" y="786" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">40 层 = 10 组 ×（3 层 GDN + 1 层 QSA）</text>
 <text x="80" y="850" font-size="12.5" text-anchor="start" fill="#1b2550">GDN（30 层）</text>
 <text x="244" y="850" font-size="12.5" text-anchor="start" fill="#1b2550">QSA（10 层）</text>
-<text x="44" y="884" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">GDN 与 Qwen3-Next 相同</text>
-<text x="44" y="907" font-size="14" text-anchor="start" fill="#1b2550">固定大小的状态 + 遗忘门 + 纠错写入，</text>
-<text x="44" y="930" font-size="14" text-anchor="start" fill="#1b2550">细节见 Qwen3-Next 那张图。</text>
+<text x="44" y="884" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">GDN 与 Qwen3-Next 基本相同</text>
+<text x="44" y="907" font-size="14" text-anchor="start" fill="#1b2550">固定大小的状态 + 遗忘门 + 纠错写入，见那张图；</text>
+<text x="44" y="930" font-size="14" text-anchor="start" fill="#1b2550">只有输出门不同：SiLU 换成了 sigmoid。</text>
 <text x="44" y="953" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">N-gram 记忆只在第 2 层注入一次（见第 4 栏）</text>
-<text x="44" y="976" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">另有视觉编码器（27 层），图片用法同 Qwen3-VL</text>
+<text x="44" y="976" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">另有 27 层视觉编码器，同 Qwen3-VL 但无 DeepStack</text>
 <text x="458" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">2. 门控残差：4 路并行的主干</text>
 <text x="500" y="168.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">第 1 路</text>
 <text x="592" y="168.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">第 2 路</text>
@@ -168,13 +168,15 @@
 <text x="638" y="249.5" font-size="13" text-anchor="middle" fill="#48527a">各路先 RMSNorm；权重 = sigmoid(低秩投影)</text>
 <text x="638" y="267.5" font-size="13" text-anchor="middle" fill="#48527a">4 × 2048 → 256 → 4 × 2048</text>
 <text x="638" y="326.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">子层：注意力 或 MoE（2048 维）</text>
-<text x="638" y="386.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">× 每路一个门：2·sigmoid(·)</text>
+<text x="638" y="386.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">× 每路一个门 2·sigmoid(·)，由 4 路输入算出</text>
 <text x="500" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
 <text x="592" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
 <text x="684" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
 <text x="776" y="436" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
 <text x="858" y="300" font-size="12.5" text-anchor="start" fill="#1c6ff0">原流</text>
 <text x="858" y="318" font-size="12.5" text-anchor="start" fill="#1c6ff0">不变</text>
+<text x="858" y="342" font-size="12.5" text-anchor="start" fill="#1c6ff0">4 路</text>
+<text x="858" y="360" font-size="12.5" text-anchor="start" fill="#1c6ff0">同理</text>
 <text x="460" y="486" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">与 mHC 的区别</text>
 <text x="460" y="509" font-size="14" text-anchor="start" fill="#1b2550">mHC 会让 4 路互相混合，需要约束矩阵保持稳定；这里各路</text>
 <text x="460" y="532" font-size="14" text-anchor="start" fill="#1b2550">自己直接相加、互不混合，只在读取和写入时用门控调节。</text>
