@@ -157,13 +157,13 @@
 <text x="530" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 1024</text>
 <text x="530" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">+ RMSNorm</text>
 <text x="700" y="247.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">KV 压缩</text>
-<text x="700" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">每 4 个 token 加权</text>
-<text x="700" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">合并成 1 条（512 维）</text>
+<text x="700" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">每 4 个 token 出 1 条</text>
+<text x="700" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">（连同前 4 个加权）</text>
 <text x="862" y="247.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">原始 KV</text>
 <text x="862" y="265.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 512</text>
 <text x="862" y="283.5" font-size="13" text-anchor="middle" fill="#48527a">最近 128 个 token</text>
 <text x="700" y="355.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">稀疏索引器</text>
-<text x="700" y="373.5" font-size="13" text-anchor="middle" fill="#48527a">给每个压缩条目打分</text>
+<text x="700" y="373.5" font-size="13" text-anchor="middle" fill="#48527a">用单独的 128 维键打分</text>
 <text x="700" y="391.5" font-size="13" text-anchor="middle" fill="#48527a">选 Top-512</text>
 <text x="782" y="459.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">拼接：选中的压缩条目 + 滑窗</text>
 <text x="782" y="477.5" font-size="13" text-anchor="middle" fill="#48527a">每条同时充当 K 和 V</text>

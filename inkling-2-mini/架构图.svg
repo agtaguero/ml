@@ -95,7 +95,7 @@
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">循环 Transformer：中间 12 层用同一套权重跑 3 遍，用 24 层的参数得到 48 层的深度；整个模型只有约 20 GB，可在本地运行</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程：循环 3 遍</text>
 <text x="240" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
-<text x="240" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">200058 → 2304（不加位置编码）</text>
+<text x="240" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">201024 → 2304，再 RMSNorm（无位置编码）</text>
 <text x="240" y="225.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 1～6 层</text>
 <text x="240" y="243.5" font-size="13" text-anchor="middle" fill="#48527a">各跑 1 遍</text>
 <text x="240" y="292.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">起点状态 s</text>
@@ -112,7 +112,7 @@
 <text x="240" y="663.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">第 19～24 层</text>
 <text x="240" y="681.5" font-size="13" text-anchor="middle" fill="#48527a">各跑 1 遍</text>
 <text x="240" y="729.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">挑选输入 → RMSNorm → LM Head</text>
-<text x="240" y="747.5" font-size="13" text-anchor="middle" fill="#48527a">2304 → 200058，限幅 30</text>
+<text x="240" y="747.5" font-size="13" text-anchor="middle" fill="#48527a">2304 → 200058（去掉填充行），限幅 30</text>
 <text x="240" y="794.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
 <text x="44" y="836" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">直觉：同一个人把草稿重读三遍，每遍都带着上一遍的</text>
 <text x="44" y="859" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">笔记，而不是换三个人各读一遍。</text>

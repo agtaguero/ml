@@ -228,8 +228,8 @@
 <text x="458" y="704" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">4. Stable LatentMoE</text>
 <text x="675" y="739.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm(x)：7168 维</text>
 <text x="580" y="806.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">降维：7168 → 3584</text>
-<text x="815" y="803.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">共享专家</text>
-<text x="815" y="821.5" font-size="13" text-anchor="middle" fill="#48527a">7168 → 6144 → 7168</text>
+<text x="815" y="803.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">2 个共享专家</text>
+<text x="815" y="821.5" font-size="13" text-anchor="middle" fill="#48527a">7168 → 2×3072 → 7168</text>
 <text x="580" y="861.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">16 / 896 个专家，加权求和</text>
 <text x="580" y="879.5" font-size="13" text-anchor="middle" fill="#48527a">3584 → 3072 → 3584</text>
 <text x="580" y="934.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm → 升维到 7168</text>
@@ -269,7 +269,7 @@
 <text x="955" y="817.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">门控 MLA</text>
 <text x="1131" y="817.5" font-size="13" text-anchor="start" fill="#1b2550">K/V 压缩到 512；QK 192，V 128</text>
 <text x="955" y="844.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">专家</text>
-<text x="1131" y="844.5" font-size="13" text-anchor="start" fill="#1b2550">896 选 16 ＋ 1 个共享</text>
+<text x="1131" y="844.5" font-size="13" text-anchor="start" fill="#1b2550">896 选 16 ＋ 2 个共享</text>
 <text x="955" y="871.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">总参数 / 激活参数</text>
 <text x="1131" y="871.5" font-size="13" text-anchor="start" fill="#1b2550">2.8 万亿 / 1040 亿</text>
 <text x="955" y="898.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>

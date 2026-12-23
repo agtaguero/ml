@@ -195,7 +195,8 @@
 <text x="700" y="424.5" font-size="13" text-anchor="middle" fill="#48527a">128 个头，每头 64 维</text>
 <text x="700" y="442.5" font-size="13" text-anchor="middle" fill="#48527a">状态 h：每头 64 × 128</text>
 <text x="700" y="460.5" font-size="13" text-anchor="middle" fill="#48527a">h ← 衰减 · h ＋ Δ · B · x′</text>
-<text x="700" y="528.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y = C · h，再 RMSNorm(y ⊙ SiLU(z))</text>
+<text x="700" y="519.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">y = C · h ＋ D · x′</text>
+<text x="700" y="537.5" font-size="13" text-anchor="middle" fill="#48527a">再 RMSNorm(y ⊙ SiLU(z))</text>
 <text x="700" y="595.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">out_proj</text>
 <text x="700" y="613.5" font-size="13" text-anchor="middle" fill="#48527a">8192 → 4096</text>
 <text x="440" y="660" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">Mamba-2 比 Mamba 改了什么？</text>
