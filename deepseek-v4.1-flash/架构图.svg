@@ -198,9 +198,11 @@
 <text x="735" y="924.5" font-size="13" text-anchor="start" fill="#1b2550">90 字节</text>
 <text x="485" y="951.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">合计</text>
 <text x="735" y="951.5" font-size="13" text-anchor="start" fill="#1b2550">890 字节</text>
-<text x="480" y="990" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">三招叠加：层间共享、相邻 token 合并、4 位量化。</text>
-<text x="480" y="1013" font-size="14" text-anchor="start" fill="#1b2550">模型卡称约为 V4-Flash 的 1/4。对比：Llama-3.1-8B 用</text>
-<text x="480" y="1036" font-size="14" text-anchor="start" fill="#1b2550">16 位存储时，每个 token 要 32 × 2048 × 2 ≈ 131000 字节。</text>
+<text x="480" y="990" font-size="14" text-anchor="start" fill="#1b2550">缩放系数各占 1 字节：K/V 每 16 个数配 1 个，共 80 字节；</text>
+<text x="480" y="1013" font-size="14" text-anchor="start" fill="#1b2550">索引键每 32 个数配 1 个，共 10 字节。</text>
+<text x="480" y="1036" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">三招叠加：层间共享、相邻 token 合并、4 位量化。</text>
+<text x="480" y="1059" font-size="14" text-anchor="start" fill="#1b2550">模型卡称约为 V4-Flash 的 1/4。对比：Llama-3.1-8B 用</text>
+<text x="480" y="1082" font-size="14" text-anchor="start" fill="#1b2550">16 位存储时，每个 token 要 32 × 2048 × 2 ≈ 131000 字节。</text>
 <text x="968" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">4. Engram：按 N-gram 查表</text>
 <text x="1165" y="159.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">当前 token 结尾的 2、3、4-gram</text>
 <text x="1165" y="177.5" font-size="13" text-anchor="middle" fill="#48527a">先忽略大小写、重音等差别，再哈希</text>
