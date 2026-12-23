@@ -3,9 +3,9 @@
 <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
 <rect width="1400" height="970" fill="#ffffff"/>
 <rect x="20" y="96" width="420" height="850" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
-<rect x="85" y="142" width="310" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
-<rect x="85" y="205" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<path d="M240 188 L240 205" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="142" width="310" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="95" y="205" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M250 188 L250 205" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="38" y="264" width="384" height="452" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
 <rect x="125" y="300" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
 <rect x="125" y="359" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
@@ -27,11 +27,11 @@
 <path d="M125 323 L75 323 L75 476 L237 476" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
 <circle cx="125" cy="525" r="4" fill="#1c6ff0"/>
 <path d="M125 525 L75 525 L75 678 L237 678" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
-<rect x="85" y="738" width="310" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
-<rect x="85" y="787" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<path d="M240 770 L240 787" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="85" y="850" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M240 833 L240 850" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="738" width="310" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="95" y="787" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M250 770 L250 787" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="850" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M250 833 L250 850" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M250 691 L250 738" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="460" y="96" width="480" height="850" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
 <rect x="560" y="146" width="280" height="48" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
@@ -92,10 +92,10 @@
 <text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Llama-3.1-8B 架构图</text>
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">现代稠密大模型的“标准配方”：Pre-Norm + RMSNorm + RoPE + GQA + SwiGLU，读懂它就读懂了大半开源模型</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
-<text x="240" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids</text>
-<text x="240" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T]</text>
-<text x="240" y="224.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Token Embedding</text>
-<text x="240" y="242.5" font-size="13" text-anchor="middle" fill="#48527a">128256 → 4096（这里不加位置向量）</text>
+<text x="250" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids</text>
+<text x="250" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T]</text>
+<text x="250" y="224.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Token Embedding</text>
+<text x="250" y="242.5" font-size="13" text-anchor="middle" fill="#48527a">128256 → 4096（这里不加位置向量）</text>
 <text x="52" y="288" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 32</text>
 <text x="250" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
 <text x="250" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>
@@ -109,10 +109,10 @@
 <text x="250" y="625.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">MLP（SwiGLU）</text>
 <text x="250" y="643.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 14336 → 4096</text>
 <text x="250" y="684" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
-<text x="240" y="759.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm</text>
-<text x="240" y="806.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：4096 → 128256</text>
-<text x="240" y="824.5" font-size="13" text-anchor="middle" fill="#48527a">不与 Embedding 共享权重</text>
-<text x="240" y="871.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 采样 → 下一个 token</text>
+<text x="250" y="759.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm</text>
+<text x="250" y="806.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head：4096 → 128256</text>
+<text x="250" y="824.5" font-size="13" text-anchor="middle" fill="#48527a">不与 Embedding 共享权重</text>
+<text x="250" y="871.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 采样 → 下一个 token</text>
 <text x="478" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. GQA 注意力（展开）</text>
 <text x="700" y="166.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">u = RMSNorm①(x)</text>
 <text x="700" y="184.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 4096]</text>

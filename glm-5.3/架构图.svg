@@ -3,7 +3,7 @@
 <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
 <rect width="1400" height="1020" fill="#ffffff"/>
 <rect x="20" y="96" width="390" height="900" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
-<rect x="60" y="142" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="70" y="142" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
 <rect x="38" y="212" width="354" height="400" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
 <rect x="100" y="248" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
 <rect x="100" y="303" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
@@ -25,9 +25,9 @@
 <path d="M100 271 L52 271 L52 412 L212 412" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
 <circle cx="100" cy="457" r="4" fill="#1c6ff0"/>
 <path d="M100 457 L52 457 L52 598 L212 598" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
-<rect x="60" y="634" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<rect x="60" y="697" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M215 680 L215 697" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="70" y="634" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="70" y="697" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M225 680 L225 697" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M225 611 L225 634" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="38.00" y="780" width="3.14" height="30" rx="1.5" fill="#f3722c"/>
 <rect x="42.54" y="780" width="3.14" height="30" rx="1.5" fill="#f3722c"/>
@@ -281,8 +281,8 @@
 <text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">GLM-5.3 架构图</text>
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">稀疏注意力的入门范例：DeepSeek-V3 的 MLA + MoE 骨架，加上 DSA（先挑出最相关的 2048 个 token，再做注意力），并让相邻层共用挑选结果</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
-<text x="215" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
-<text x="215" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">154880 → 6144</text>
+<text x="225" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="225" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">154880 → 6144</text>
 <text x="52" y="236" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 78</text>
 <text x="225" y="267.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
 <text x="225" y="285.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 6144]</text>
@@ -296,9 +296,9 @@
 <text x="225" y="549.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">前馈网络</text>
 <text x="225" y="567.5" font-size="13" text-anchor="middle" fill="#48527a">前 3 层稠密，其余 75 层 MoE</text>
 <text x="225" y="604" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
-<text x="215" y="653.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
-<text x="215" y="671.5" font-size="13" text-anchor="middle" fill="#48527a">6144 → 154880</text>
-<text x="215" y="718.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="225" y="653.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
+<text x="225" y="671.5" font-size="13" text-anchor="middle" fill="#48527a">6144 → 154880</text>
+<text x="225" y="718.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
 <text x="215" y="768" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">78 层里，谁自己挑选、谁沿用上一次的结果</text>
 <text x="78" y="832" font-size="12.5" text-anchor="start" fill="#1b2550">自带索引器（21 层）</text>
 <text x="244" y="832" font-size="12.5" text-anchor="start" fill="#1b2550">沿用结果（57 层）</text>

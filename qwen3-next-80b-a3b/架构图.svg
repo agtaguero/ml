@@ -3,7 +3,7 @@
 <defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
 <rect width="1400" height="990" fill="#ffffff"/>
 <rect x="20" y="96" width="400" height="870" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
-<rect x="70" y="142" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="80" y="142" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
 <rect x="38" y="212" width="364" height="404" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
 <rect x="110" y="248" width="240" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
 <rect x="110" y="301" width="240" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
@@ -25,9 +25,9 @@
 <path d="M110 271 L64 271 L64 406 L217 406" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
 <circle cx="110" cy="449" r="4" fill="#1c6ff0"/>
 <path d="M110 449 L64 449 L64 584 L217 584" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
-<rect x="70" y="636" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
-<rect x="70" y="699" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M220 682 L220 699" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="80" y="636" width="300" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="80" y="699" width="300" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M230 682 L230 699" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M230 597 L230 636" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="44" y="786" width="5.4" height="34" rx="1.5" fill="#74c69d"/>
 <rect x="50.6" y="786" width="5.4" height="34" rx="1.5" fill="#74c69d"/>
@@ -84,20 +84,20 @@
 <rect x="740" y="222" width="176" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
 <path d="M685 188 L685 204 L590 204 L590 222" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <path d="M685 204 L828 204 L828 222" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="460" y="300" width="180" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
-<path d="M550 268 L550 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="562" y="300" width="162" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M643 268 L643 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="740" y="300" width="176" height="64" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
 <path d="M828 268 L828 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="652" y="300" width="76" height="64" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
-<path d="M690 268 L690 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="460" y="414" width="280" height="104" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
-<path d="M550 364 L550 414" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M828 364 L828 466 L740 466" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="460" y="548" width="280" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
-<path d="M600 518 L600 548" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<path d="M728 340 L733 340 L733 392 L905 392 L905 571 L740 571" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
-<rect x="460" y="624" width="280" height="34" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
-<path d="M600 594 L600 624" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="462" y="300" width="84" height="64" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M504 268 L504 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="525" y="414" width="260" height="104" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M643 364 L643 414" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M828 364 L828 466 L785 466" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="525" y="548" width="260" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M655 518 L655 548" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M504 364 L504 571 L525 571" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="525" y="624" width="260" height="34" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M655 594 L655 624" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
 <rect x="950" y="96" width="430" height="430" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
 <rect x="1040" y="140" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
 <rect x="968" y="200" width="184" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
@@ -126,8 +126,8 @@
 <text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Qwen3-Next-80B-A3B 架构图</text>
 <text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">混合注意力：每 4 层里 3 层用线性注意力（Gated DeltaNet），1 层用标准注意力；Qwen3.5 / Qwen3.8 沿用这一骨架</text>
 <text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
-<text x="220" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
-<text x="220" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">151936 → 2048</text>
+<text x="230" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="230" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">151936 → 2048</text>
 <text x="52" y="236" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 48</text>
 <text x="230" y="267.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
 <text x="230" y="285.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 2048]</text>
@@ -141,9 +141,9 @@
 <text x="230" y="537.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">超稀疏 MoE</text>
 <text x="230" y="555.5" font-size="13" text-anchor="middle" fill="#48527a">512 选 10 ＋ 1 个共享专家</text>
 <text x="230" y="590" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
-<text x="220" y="655.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
-<text x="220" y="673.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → 151936</text>
-<text x="220" y="720.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="230" y="655.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Final RMSNorm → LM Head</text>
+<text x="230" y="673.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → 151936</text>
+<text x="230" y="720.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
 <text x="220" y="772" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">48 层 = 12 组 ×（3 层线性 + 1 层标准）</text>
 <text x="80" y="848" font-size="13" text-anchor="start" fill="#1b2550">Gated DeltaNet（36）</text>
 <text x="256" y="848" font-size="13" text-anchor="start" fill="#1b2550">门控注意力（12）</text>
@@ -156,22 +156,22 @@
 <text x="590" y="259.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → Q、K、V、Z</text>
 <text x="828" y="241.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">in_proj_ba</text>
 <text x="828" y="259.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → β、α</text>
-<text x="550" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">因果卷积 + SiLU</text>
-<text x="550" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">核大小 4</text>
-<text x="550" y="355.5" font-size="13" text-anchor="middle" fill="#48527a">只作用于 Q、K、V</text>
+<text x="643" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">因果卷积 + SiLU</text>
+<text x="643" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">核大小 4</text>
+<text x="643" y="355.5" font-size="13" text-anchor="middle" fill="#48527a">只作用于 Q、K、V</text>
 <text x="828" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">两个标量门（每头）</text>
 <text x="828" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">写入门 β = sigmoid</text>
 <text x="828" y="355.5" font-size="13" text-anchor="middle" fill="#48527a">遗忘门 α = exp(−…)</text>
-<text x="690" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Z</text>
-<text x="690" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">输出门</text>
-<text x="690" y="355.5" font-size="13" text-anchor="middle" fill="#48527a">4096 维</text>
-<text x="600" y="444.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">状态 S（每头 128 × 128）</text>
-<text x="600" y="462.5" font-size="13" text-anchor="middle" fill="#48527a">① 遗忘：S ← α · S</text>
-<text x="600" y="480.5" font-size="13" text-anchor="middle" fill="#48527a">② 纠错写入：S ← S + β · k (v − Sᵀk)ᵀ</text>
-<text x="600" y="498.5" font-size="13" text-anchor="middle" fill="#48527a">③ 读取：o = Sᵀ q</text>
-<text x="600" y="567.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm，再 ⊙ SiLU(Z)</text>
-<text x="600" y="585.5" font-size="13" text-anchor="middle" fill="#48527a">32 头 × 128 = 4096 维</text>
-<text x="600" y="646.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">out_proj：4096 → 2048</text>
+<text x="504" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Z</text>
+<text x="504" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">输出门</text>
+<text x="504" y="355.5" font-size="13" text-anchor="middle" fill="#48527a">4096 维</text>
+<text x="655" y="444.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">状态 S（每头 128 × 128）</text>
+<text x="655" y="462.5" font-size="13" text-anchor="middle" fill="#48527a">① 遗忘：S ← α · S</text>
+<text x="655" y="480.5" font-size="13" text-anchor="middle" fill="#48527a">② 纠错写入：S ← S + β · k (v − Sᵀk)ᵀ</text>
+<text x="655" y="498.5" font-size="13" text-anchor="middle" fill="#48527a">③ 读取：o = Sᵀ q</text>
+<text x="655" y="567.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm，再 ⊙ SiLU(Z)</text>
+<text x="655" y="585.5" font-size="13" text-anchor="middle" fill="#48527a">32 头 × 128 = 4096 维</text>
+<text x="655" y="646.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">out_proj：4096 → 2048</text>
 <text x="462" y="694" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">怎样理解“Delta”</text>
 <text x="462" y="719" font-size="14" text-anchor="start" fill="#1b2550">S 像一张“键 → 值”的小表。写入前先用 k 查出旧值 Sᵀk，</text>
 <text x="462" y="744" font-size="14" text-anchor="start" fill="#1b2550">只写入差值 v − Sᵀk：同一个键再次出现时是“更新”，</text>
