@@ -1,0 +1,24 @@
+# 本地开发环境
+.vscode/
+.idea/
+.DS_Store
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python 和 Jupyter 缓存
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# 模型权重和训练产物
+checkpoints/
+wandb/
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
