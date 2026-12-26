@@ -1,0 +1,416 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1128" width="1400" height="1128" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>LFM3-1.7B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="1128" fill="#ffffff"/>
+<rect x="20" y="96" width="400" height="1008" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="75" y="142" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="38" y="208" width="364" height="496" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="105" y="242" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="105" y="298" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M230 288 L230 298" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="340" width="250" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M230 330 L230 340" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="396" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M230 386 L230 396" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="230" cy="451" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M230 428 L230 438" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="474" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M230 464 L230 474" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="530" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M230 520 L230 530" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="572" width="250" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M230 562 L230 572" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="105" y="628" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M230 618 L230 628" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="230" cy="683" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M230 660 L230 670" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M230 188 L230 242" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="105" cy="265" r="4" fill="#1c6ff0"/>
+<path d="M105 265 L57 265 L57 451 L217 451" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<circle cx="105" cy="497" r="4" fill="#1c6ff0"/>
+<path d="M105 497 L57 497 L57 683 L217 683" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="75" y="718" width="310" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="75" y="781" width="310" height="32" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M230 764 L230 781" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M230 696 L230 718" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38.00" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="53.17" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="68.33" y="858" width="13.77" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="83.50" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="98.67" y="858" width="13.77" height="30" rx="1.5" fill="#74c0fc"/>
+<rect x="113.83" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="129.00" y="858" width="13.77" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="144.17" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="159.33" y="858" width="13.77" height="30" rx="1.5" fill="#74c0fc"/>
+<rect x="174.50" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="189.67" y="858" width="13.77" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="204.83" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="220.00" y="858" width="13.77" height="30" rx="1.5" fill="#74c0fc"/>
+<rect x="235.17" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="250.33" y="858" width="13.77" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="265.50" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="280.67" y="858" width="13.77" height="30" rx="1.5" fill="#74c0fc"/>
+<rect x="295.83" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="311.00" y="858" width="13.77" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="326.17" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="341.33" y="858" width="13.77" height="30" rx="1.5" fill="#74c0fc"/>
+<rect x="356.50" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="371.67" y="858" width="13.77" height="30" rx="1.5" fill="#f3722c"/>
+<rect x="386.83" y="858" width="13.77" height="30" rx="1.5" fill="#63c8a0"/>
+<rect x="44" y="901" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="162" y="901" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="286" y="901" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="440" y="96" width="480" height="640" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<rect x="560" y="142" width="240" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="560" y="212" width="240" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M680 188 L680 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="475" y="300" width="130" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<rect x="620" y="300" width="120" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="790" y="300" width="110" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M680 258 L680 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M680 279 L540 279 L540 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M680 279 L845 279 L845 300" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="680" cy="386" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M680 346 L680 373" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M540 346 L540 386 L667 386" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="535" y="424" width="290" height="64" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M680 399 L680 424" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="680" cy="524" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M680 488 L680 511" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M845 346 L845 524 L693 524" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="560" y="562" width="240" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M680 537 L680 562" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="440" y="756" width="480" height="348" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="456" y="800" width="448" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="827" width="448" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="854" width="448" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="881" width="448" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="940" y="96" width="440" height="330" rx="12" fill="#fafffb" stroke="#2f9e58" stroke-width="1.6"/>
+<rect x="960" y="168" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="975" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="990" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1005" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1020" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1035" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1050" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1065" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="960" y="183" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="975" y="183" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="990" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1005" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1020" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1035" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1050" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1065" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="960" y="198" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="975" y="198" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="990" y="198" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1005" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1020" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1035" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1050" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1065" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="960" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="975" y="213" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="990" y="213" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1005" y="213" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1020" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1035" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1050" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1065" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="960" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="975" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="990" y="228" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1005" y="228" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1020" y="228" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1035" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1050" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1065" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="960" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="975" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="990" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1005" y="243" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1020" y="243" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1035" y="243" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1050" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1065" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="960" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="975" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="990" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1005" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1020" y="258" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1035" y="258" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1050" y="258" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1065" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="960" y="273" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="975" y="273" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="990" y="273" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1005" y="273" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1020" y="273" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1035" y="273" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1050" y="273" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1065" y="273" width="13" height="13" rx="3" fill="#63c8a0"/>
+<rect x="1100" y="168" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1115" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1130" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1145" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1160" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1175" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1190" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1205" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1100" y="183" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1115" y="183" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1130" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1145" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1160" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1175" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1190" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1205" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1100" y="198" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1115" y="198" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1130" y="198" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1145" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1160" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1175" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1190" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1205" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1100" y="213" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1115" y="213" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1130" y="213" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1145" y="213" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1160" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1175" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1190" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1205" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1100" y="228" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1115" y="228" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1130" y="228" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1145" y="228" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1160" y="228" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1175" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1190" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1205" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1100" y="243" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1115" y="243" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1130" y="243" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1145" y="243" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1160" y="243" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1175" y="243" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1190" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1205" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1100" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1115" y="258" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1130" y="258" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1145" y="258" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1160" y="258" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1175" y="258" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1190" y="258" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1205" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1100" y="273" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1115" y="273" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1130" y="273" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1145" y="273" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1160" y="273" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1175" y="273" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1190" y="273" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1205" y="273" width="13" height="13" rx="3" fill="#74c0fc"/>
+<rect x="1240" y="168" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1270" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1285" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1300" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1315" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1330" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1345" y="168" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1240" y="183" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="183" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1270" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1285" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1300" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1315" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1330" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1345" y="183" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1240" y="198" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="198" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1270" y="198" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1285" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1300" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1315" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1330" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1345" y="198" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1240" y="213" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="213" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1270" y="213" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1285" y="213" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1300" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1315" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1330" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1345" y="213" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1240" y="228" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="228" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1270" y="228" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1285" y="228" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1300" y="228" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1315" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1330" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1345" y="228" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1240" y="243" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="243" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1270" y="243" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1285" y="243" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1300" y="243" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1315" y="243" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1330" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1345" y="243" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1240" y="258" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="258" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1270" y="258" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1285" y="258" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1300" y="258" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1315" y="258" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1330" y="258" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1345" y="258" width="13" height="13" rx="3" fill="#edf0f5"/>
+<rect x="1240" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1255" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1270" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1285" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1300" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1315" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1330" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="1345" y="273" width="13" height="13" rx="3" fill="#f3722c"/>
+<rect x="940" y="446" width="440" height="266" rx="12" fill="#fffafc" stroke="#d6336c" stroke-width="1.6"/>
+<rect x="960" y="492" width="190" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="1170" y="492" width="190" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="960" y="564" width="400" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M1055 538 L1055 564" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M1265 538 L1265 564" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="940" y="732" width="440" height="372" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="956" y="776" width="408" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="803" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="830" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="857" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="884" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="911" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="938" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="965" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">LFM3-1.7B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">为手机、笔记本设计的三混合架构：24 层里 13 层用“带门的短卷积”，只看最近 7 个 token；其余 11 层才是注意力</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程</text>
+<text x="230" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">input_ids → Embedding</text>
+<text x="230" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">128000 → 2048</text>
+<text x="52" y="232" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 24</text>
+<text x="230" y="261.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
+<text x="230" y="279.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 2048]</text>
+<text x="230" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="230" y="359.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">序列算子（三选一）</text>
+<text x="230" y="377.5" font-size="13" text-anchor="middle" fill="#48527a">短卷积 / 滑窗注意力 / 全局注意力</text>
+<text x="230" y="417.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="230" y="457" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="230" y="493.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="230" y="511.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 2048]</text>
+<text x="230" y="551.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="230" y="591.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">SwiGLU</text>
+<text x="230" y="609.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → 7680 → 2048</text>
+<text x="230" y="649.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="230" y="689" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="230" y="737.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm → LM Head</text>
+<text x="230" y="755.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → 128000，与 Embedding 共享权重</text>
+<text x="230" y="802.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">logits → 下一个 token</text>
+<text x="220" y="846" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">24 层的排列：注意力从不相邻</text>
+<text x="62" y="912" font-size="12.5" text-anchor="start" fill="#1b2550">短卷积（13）</text>
+<text x="180" y="912" font-size="12.5" text-anchor="start" fill="#1b2550">滑窗 256（5）</text>
+<text x="304" y="912" font-size="12.5" text-anchor="start" fill="#1b2550">全局（6）</text>
+<text x="40" y="948" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">直觉</text>
+<text x="40" y="973" font-size="14" text-anchor="start" fill="#1b2550">相邻几个字的搭配很常见，用便宜的卷积处理就够了；</text>
+<text x="40" y="998" font-size="14" text-anchor="start" fill="#1b2550">需要回头找远处内容时，才用注意力。</text>
+<text x="40" y="1023" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">这个排列不是人想出来的</text>
+<text x="40" y="1048" font-size="14" text-anchor="start" fill="#1b2550">先在手机、电脑等 14 种设备组合上实测速度和内存，</text>
+<text x="40" y="1073" font-size="14" text-anchor="start" fill="#1b2550">超标的淘汰，其余的训练小模型比质量，反复筛选。</text>
+<text x="458" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">2. 带门的短卷积（13 层）</text>
+<text x="680" y="161.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm(x)</text>
+<text x="680" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">[B, T, 2048]</text>
+<text x="680" y="231.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">in_proj</text>
+<text x="680" y="249.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → 3 × 2048，切成三份</text>
+<text x="540" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门 B</text>
+<text x="540" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">2048</text>
+<text x="680" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">内容 h̃</text>
+<text x="680" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">2048</text>
+<text x="845" y="319.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">门 C</text>
+<text x="845" y="337.5" font-size="13" text-anchor="middle" fill="#48527a">2048</text>
+<text x="680" y="392" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">⊙</text>
+<text x="680" y="443.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">因果卷积，核长 7</text>
+<text x="680" y="461.5" font-size="13" text-anchor="middle" fill="#48527a">当前和前 6 个 token 加权求和</text>
+<text x="680" y="479.5" font-size="13" text-anchor="middle" fill="#48527a">每个通道各有 7 个权重，学好后固定</text>
+<text x="680" y="530" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">⊙</text>
+<text x="680" y="581.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">out_proj</text>
+<text x="680" y="599.5" font-size="13" text-anchor="middle" fill="#48527a">2048 → 2048</text>
+<text x="476" y="452" font-size="12.5" font-weight="700" text-anchor="middle" fill="#2b8a57">★ 只存</text>
+<text x="476" y="470" font-size="12.5" font-weight="700" text-anchor="middle" fill="#2b8a57">最近 6 个</text>
+<text x="460" y="640" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">两个门的作用</text>
+<text x="460" y="665" font-size="14" text-anchor="start" fill="#1b2550">卷积的 7 个权重对任何句子都一样，不会“看情况”。门 B、C</text>
+<text x="460" y="690" font-size="14" text-anchor="start" fill="#1b2550">由输入算出，分别调节“哪些进卷积”和“哪些结果留下”。</text>
+<text x="460" y="715" font-size="14" text-anchor="start" fill="#1b2550">它们只是逐个数相乘，没有 sigmoid，所以也能放大或变号。</text>
+<text x="458" y="786" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">3. 三种算子的代价</text>
+<text x="465" y="818.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">算子</text>
+<text x="565" y="818.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">层数</text>
+<text x="619" y="818.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">看多远</text>
+<text x="749" y="818.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">每层要存（数值个数）</text>
+<text x="465" y="845.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">短卷积</text>
+<text x="565" y="845.5" font-size="13" text-anchor="start" fill="#1b2550">13</text>
+<text x="619" y="845.5" font-size="13" text-anchor="start" fill="#1b2550">7 个</text>
+<text x="749" y="845.5" font-size="13" text-anchor="start" fill="#1b2550">6 × 2048，固定</text>
+<text x="465" y="872.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">滑窗注意力</text>
+<text x="565" y="872.5" font-size="13" text-anchor="start" fill="#1b2550">5</text>
+<text x="619" y="872.5" font-size="13" text-anchor="start" fill="#1b2550">256 个</text>
+<text x="749" y="872.5" font-size="13" text-anchor="start" fill="#1b2550">最多 256 × 1024</text>
+<text x="465" y="899.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">全局注意力</text>
+<text x="565" y="899.5" font-size="13" text-anchor="start" fill="#1b2550">6</text>
+<text x="619" y="899.5" font-size="13" text-anchor="start" fill="#1b2550">全部历史</text>
+<text x="749" y="899.5" font-size="13" text-anchor="start" fill="#1b2550">T × 1024，随长度增长</text>
+<text x="458" y="940" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">只有 6 层的缓存会随上下文变长</text>
+<text x="458" y="966" font-size="14" text-anchor="start" fill="#1b2550">每个 token 6 × 1024 个数，16 位精度下是 12 KiB。</text>
+<text x="458" y="992" font-size="14" text-anchor="start" fill="#1b2550">上下文 12.8 万时约 1.6 GB；若 24 层全用全局注意力，</text>
+<text x="458" y="1018" font-size="14" text-anchor="start" fill="#1b2550">则要 6.4 GB，手机很难放下。</text>
+<text x="458" y="1044" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">代价</text>
+<text x="458" y="1070" font-size="14" text-anchor="start" fill="#1b2550">256 个 token 以外的内容，只有 6 层全局注意力能直接看到。</text>
+<text x="958" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#2f9e58">4. 三种算子各能看到什么（示意）</text>
+<text x="1019" y="154" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">短卷积</text>
+<text x="1019" y="306" font-size="12.5" text-anchor="middle" fill="#48527a">最近 k 个</text>
+<text x="1159" y="154" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">滑窗注意力</text>
+<text x="1159" y="306" font-size="12.5" text-anchor="middle" fill="#48527a">最近 W 个</text>
+<text x="1299" y="154" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1b2550">全局注意力</text>
+<text x="1299" y="306" font-size="12.5" text-anchor="middle" fill="#48527a">全部历史</text>
+<text x="958" y="340" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">形状像小号滑窗，但机制不同</text>
+<text x="958" y="365" font-size="14" text-anchor="start" fill="#1b2550">滑窗注意力：看谁多一点，由 Q、K 当场算出。</text>
+<text x="958" y="390" font-size="14" text-anchor="start" fill="#1b2550">短卷积：第几个位置占多少，训练好后就固定。</text>
+<text x="958" y="476" font-size="18" font-weight="700" text-anchor="start" fill="#d6336c">5. 注意力层（11 层）</text>
+<text x="1055" y="511.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">Q：16 头 × 128</text>
+<text x="1055" y="529.5" font-size="13" text-anchor="middle" fill="#48527a">QK-Norm + RoPE</text>
+<text x="1265" y="511.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">K、V：4 头 × 128</text>
+<text x="1265" y="529.5" font-size="13" text-anchor="middle" fill="#48527a">GQA，K 也做 QK-Norm</text>
+<text x="1160" y="583.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">注意力 → ⊙ 每个头 1 个 sigmoid 门 → o_proj</text>
+<text x="1160" y="601.5" font-size="13" text-anchor="middle" fill="#48527a">没用的头可以把自己关掉</text>
+<text x="958" y="640" font-size="14" text-anchor="start" fill="#1b2550">滑窗层：完整 RoPE，θ = 1 万。</text>
+<text x="958" y="664" font-size="14" text-anchor="start" fill="#1b2550">全局层：θ = 100 万，每个头只有一半维度参与旋转，</text>
+<text x="958" y="688" font-size="14" text-anchor="start" fill="#1b2550">另一半只比内容，不管距离。</text>
+<text x="958" y="762" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">6. 关键参数</text>
+<text x="965" y="794.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1107" y="794.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="965" y="821.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">层数 / 隐藏维度</text>
+<text x="1107" y="821.5" font-size="13" text-anchor="start" fill="#1b2550">24 / 2048</text>
+<text x="965" y="848.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">参数量</text>
+<text x="1107" y="848.5" font-size="13" text-anchor="start" fill="#1b2550">17.3 亿</text>
+<text x="965" y="875.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">前馈中间维度</text>
+<text x="1107" y="875.5" font-size="13" text-anchor="start" fill="#1b2550">7680</text>
+<text x="965" y="902.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">归一化</text>
+<text x="1107" y="902.5" font-size="13" text-anchor="start" fill="#1b2550">RMSNorm，每个子层前后都有</text>
+<text x="965" y="929.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">上下文</text>
+<text x="1107" y="929.5" font-size="13" text-anchor="start" fill="#1b2550">262144</text>
+<text x="965" y="956.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">前一代 LFM2</text>
+<text x="1107" y="956.5" font-size="13" text-anchor="start" fill="#1b2550">核长 3，没有滑窗层</text>
+<text x="965" y="983.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">许可证</text>
+<text x="1107" y="983.5" font-size="13" text-anchor="start" fill="#1b2550">LFM Open License v1.0</text>
+<text x="958" y="1020" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">同一主干还能看、听、说</text>
+<text x="958" y="1043" font-size="13.5" text-anchor="start" fill="#1b2550">VL、Audio、Omni 版都用它作语言部分；</text>
+<text x="958" y="1066" font-size="13.5" text-anchor="start" fill="#1b2550">新配的视觉和音频编码器，也以短卷积为主。</text>
+</svg>
