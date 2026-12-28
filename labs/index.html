@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大模型架构实验室</title>
+<style>
+:root {
+  --ink:#172e31; --muted:#546769; --line:#dce4e1; --bg:#f5f7f5;
+  --teal:#006d61; --mint:#e2f3ed; --orange:#b74e1e; --paper:#fff;
+  --mono:ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing:border-box }
+[hidden] { display:none !important }
+body {
+  margin:0; background:var(--bg); color:var(--ink); font:15px/1.65 system-ui,
+    "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(25px,3vw,34px); line-height:1.3; letter-spacing:-.03em; text-wrap:balance }
+h2 { font-size:18px; line-height:1.5 }
+small,.note { color:var(--muted); font-size:13px }
+a { text-decoration:none; color:var(--teal) }
+button,select,input { font:inherit; color:inherit; accent-color:var(--teal); cursor:pointer }
+button,select {
+  padding:7px 13px; background:white; border:1px solid #cbd8d4; border-radius:9px;
+  font-weight:550; font-size:14px; min-height:38px;
+}
+button:hover,select:hover { border-color:var(--teal) }
+button:disabled { opacity:.42; cursor:default }
+button.primary { background:var(--teal); color:white; border-color:var(--teal) }
+button.primary:hover { background:#00564e }
+:focus-visible { outline:3px solid #1164b2; outline-offset:3px }
+.wrap { max-width:1144px; padding:0 28px; margin:auto }
+header { background:var(--paper); border-bottom:1px solid var(--line) }
+header .wrap, .row, .pair, .actions { display:flex; align-items:center; gap:12px }
+header .wrap,.row { justify-content:space-between }
+.brand { display:flex; align-items:center; gap:10px; font-weight:750; font-size:18px }
+nav { display:flex; gap:24px }
+nav a {
+  position:relative; padding:21px 0; color:var(--muted); font-size:14px;
+  white-space:nowrap; font-weight:550;
+}
+nav a span { font:12px var(--mono); margin-right:5px }
+nav a[aria-current],nav a:hover { color:var(--teal) }
+nav a[aria-current]:after {
+  content:""; height:3px; position:absolute; left:0; right:0; bottom:-1px;
+  background:var(--teal); border-radius:2px;
+}
+#reset { display:flex; align-items:center; gap:6px }
+.intro { padding:31px 0 22px }
+.intro p { margin-top:7px; color:var(--muted) }
+.panels { display:grid; grid-template-columns:1.22fr 1fr; gap:20px; align-items:stretch }
+.panel {
+  background:var(--paper); padding:23px 25px; min-width:0; border:1px solid var(--line);
+  border-radius:16px; box-shadow:0 3px 6px #163a3504;
+}
+.panel > .row:first-child { margin-bottom:16px }
+.tag { font-size:13px; color:var(--teal); background:var(--mint); border-radius:6px; padding:3px 9px }
+.tag.warn { color:#913d18; background:#ffebdf }
+.segment {
+  display:flex; background:#edf1ef; border:4px solid #edf1ef; border-radius:10px; gap:2px;
+}
+.segment button {
+  flex:1; padding:4px 2px; min-height:34px; font-size:14px; font-weight:500;
+  color:var(--muted); background:transparent; border:0; border-radius:7px;
+}
+.segment button:hover { color:var(--teal) }
+.segment button[aria-pressed=true] {
+  color:var(--teal); background:white; font-weight:700; box-shadow:0 1px 4px #233b3821;
+}
+.number { color:var(--teal); font:600 14px var(--mono) }
+.big { color:var(--teal); font:600 34px/1.4 var(--mono); letter-spacing:-.05em }
+.readout { margin:16px 0; background:#eff7f4; padding:15px 18px; border-radius:11px }
+.readout p { margin-top:5px; font-size:14px }
+.math { font:14px/1.7 var(--mono); overflow-wrap:anywhere }
+.explain { color:var(--muted); font-size:14px; margin-top:14px }
+.rule { border-top:1px solid var(--line); padding-top:14px; margin-top:16px }
+.control { display:grid; gap:6px; margin:15px 0 }
+input[type=range] { display:block; width:100%; min-width:0; margin:0; height:26px }
+.actions { gap:8px; flex-wrap:wrap }
+table { border-collapse:collapse; width:100%; font-size:14px; text-align:right }
+th,td { padding:7px 3px; border-bottom:1px solid var(--line) }
+th { color:var(--muted); font-weight:500; font-size:13px }
+th:first-child,td:first-child { text-align:left }
+tr:last-child td { border-bottom:none }
+aside { display:flex; align-items:baseline; justify-content:space-between; gap:24px; margin:20px 0 30px }
+details {
+  flex:1; border-left:3px solid #dc763d; background:#fff8ee; padding:13px 18px;
+  border-radius:0 10px 10px 0; font-size:14px;
+}
+summary { cursor:pointer }
+summary b { color:#964114; margin-right:12px }
+details p { padding:9px 0 1px; color:#564a40 }
+aside a { white-space:nowrap; font-weight:600; font-size:14px }
+aside a:hover { text-decoration:underline }
+#mask-grid {
+  display:grid; grid-template-columns:30px repeat(6,minmax(0,1fr)); gap:5px;
+  align-items:center; max-width:462px; margin:15px auto 16px; text-align:center;
+}
+#mask-grid span { font-size:14px; font-weight:600 }
+#mask-grid small { font:12px var(--mono) }
+#mask-grid button {
+  padding:0; min-height:0; height:clamp(40px,5.8vh,54px);
+  border:0; font:600 13px var(--mono); border-radius:7px;
+}
+#mask-grid button.blocked { background:#eef1f0; color:#536560; font-size:17px }
+#mask-grid button[aria-pressed=true] { box-shadow:inset 0 0 0 2.5px #d95817, inset 0 0 0 4px #fff }
+#mask-grid button:hover { outline:2px solid #b74e1e; outline-offset:0 }
+#mask-grid span.active { color:var(--orange) }
+#relation { font-size:27px; line-height:1.5; font-weight:700 }
+#mask-why { min-height:3.3em }
+#row-sum span { white-space:nowrap }
+#dial { display:block; width:min(100%,345px); margin:4px auto 16px }
+#dial text { font:13px var(--mono); fill:var(--muted) }
+.key { display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--teal); margin-right:5px }
+.key.k { background:var(--orange) }
+#cache-bars { margin-top:14px }
+.cache-bar { display:block; width:100%; border:1px solid transparent; padding:7px 10px; font-size:14px }
+.cache-bar[aria-pressed=true] { border-color:var(--teal); background:#eff8f5 }
+.track { display:block; height:8px; border-radius:4px; background:#e6eeeb; overflow:hidden }
+.track i { display:block; height:100%; background:#86bcb1; border-radius:4px }
+.cache-bar .track { margin-top:6px }
+.cache-bar[aria-pressed=true] i { background:var(--teal) }
+#router td:nth-child(2) { width:43%; padding-left:10px }
+#router label { display:flex; align-items:center; gap:8px }
+#router output { min-width:3em; font:14px var(--mono) }
+#router tr.chosen { color:var(--teal); font-weight:700; background:#eff8f5 }
+#router td { padding:8px }
+#distribution td { padding:11px 3px }
+#distribution td:nth-child(3) { width:35% }
+#distribution .track { margin-top:4px }
+#distribution i { background:var(--teal) }
+#distribution .observed { background:#c76430 }
+#drawn { color:var(--teal) }
+#draws { margin-top:12px; font-size:14px; color:var(--muted); min-height:1.65em }
+#card-question { font-size:20px; line-height:1.65; margin:22px 0 }
+#card-answer { margin-top:8px }
+#cards { display:grid; grid-template-columns:repeat(6,1fr); gap:8px; margin:20px 0 }
+#cards button { position:relative; min-width:0; padding:6px 0; font:600 15px var(--mono) }
+#cards button:after { position:absolute; top:0; right:2px; font:700 10px system-ui }
+#cards [data-mark="known"] { color:#005f51; background:var(--mint); border-color:var(--mint) }
+#cards [data-mark="retry"] { color:#913d18; background:#ffebdf; border-color:#ffebdf }
+#cards [data-mark="known"]:after { content:"✓" }
+#cards [data-mark="retry"]:after { content:"↻" }
+#cards [aria-pressed=true] { outline:2px solid var(--teal); outline-offset:1px }
+#cards [aria-pressed=true]:focus-visible { outline-color:#1164b2 }
+#card-progress { display:flex; flex-wrap:wrap; gap:12px; align-items:center }
+#card-progress .note { margin-left:auto }
+#card-feedback { margin-top:16px; color:var(--teal) }
+@media (max-width:990px) {
+  nav { gap:15px }
+  nav a span { display:none }
+  .panel { padding:18px }
+  .panels { gap:14px; grid-template-columns:1.1fr 1fr }
+}
+@media (max-width:800px) {
+  .wrap { padding:0 18px; max-width:670px }
+  header .wrap { flex-wrap:wrap; gap:0; padding-top:10px }
+  nav { order:3; width:100%; justify-content:space-between; gap:6px }
+  nav a { padding:12px 0; font-size:14px }
+  .panels { grid-template-columns:1fr }
+  .intro { padding:20px 0 16px }
+  .intro p { font-size:14px }
+  #mask-why { min-height:auto }
+  aside { flex-direction:column; gap:16px; margin-top:14px }
+  aside a { align-self:flex-end }
+  details { width:100% }
+}
+@media (max-width:480px) {
+  .wrap { padding:0 12px }
+  .panel { padding:16px 13px; border-radius:13px }
+  .panel h2 { font-size:16px }
+  .brand { font-size:16px }
+  nav a { font-size:13px }
+  .row,.pair { gap:6px }
+  .segment button { font-size:13px }
+  #mask-grid { gap:3px; grid-template-columns:24px repeat(6,minmax(0,1fr)) }
+  #mask-grid button { font-size:12px; height:clamp(35px,11vw,48px) }
+  .cache-bar,.cache-bar .number { font-size:12px }
+  .cache-bar { padding:8px 5px }
+  #router td { padding:6px 3px }
+  #distribution td:nth-child(3) { width:29% }
+  .actions button { font-size:13px; padding:7px 10px }
+  .math { font-size:13px }
+}
+@media (max-width:375px) {
+  nav a { font-size:12px }
+  nav { gap:3px }
+  h1 { font-size:22px }
+  #card-question { font-size:18px }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" fill="#006d61">
+        <rect y="1" width="8" height="8" rx="2"/><rect y="11" width="8" height="8" rx="2" opacity=".6"/>
+        <rect x="10" y="11" width="8" height="8" rx="2"/><rect y="21" width="8" height="8" rx="2" opacity=".3"/>
+        <rect x="10" y="21" width="8" height="8" rx="2" opacity=".6"/><rect x="20" y="21" width="8" height="8" rx="2"/>
+      </svg>
+      大模型架构实验室
+    </div>
+    <nav aria-label="选择实验">
+      <a href="#mask"><span>01</span>注意力掩码</a>
+      <a href="#rope"><span>02</span>RoPE</a>
+      <a href="#cache"><span>03</span>KV 缓存</a>
+      <a href="#moe"><span>04</span>MoE 路由</a>
+      <a href="#sample"><span>05</span>采样</a>
+      <a href="#review"><span>06</span>复习卡</a>
+    </nav>
+    <button id="reset" type="button" title="重置当前实验">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/>
+      </svg>重置
+    </button>
+  </div>
+</header>
+<main class="wrap">
+<noscript>实验需要浏览器启用 JavaScript。所有计算都在本机完成。</noscript>
+<section id="lab-mask">
+  <div class="intro">
+    <h1>一个字能看见哪些字？</h1>
+    <p>把「小猫在晒太阳」的每个字当成一个 token。点选任意格子，查看这一行的字给那一列分了多少注意力。</p>
+  </div>
+  <div class="panels">
+    <div class="panel">
+      <div class="row"><h2>注意力权重</h2><span class="tag" id="visible"></span></div>
+      <div class="segment" id="modes" role="group" aria-label="掩码类型">
+        <button data-mode="causal">因果</button><button data-mode="all">双向</button>
+        <button data-mode="window">滑动窗口</button><button data-mode="block">块扩散</button>
+      </div>
+      <div id="mask-grid" role="group" aria-label="行是查询 Q，列是键 K"></div>
+      <p class="note">行是查询 Q，列是键 K。颜色越深，权重越大。× 表示不可见。每行合计 100%（取整前）。</p>
+    </div>
+    <div class="panel">
+      <div class="row"><h2 id="mask-model"></h2><span class="note" id="coords"></span></div>
+      <div class="row"><span id="relation"></span><span id="visibility" class="tag"></span></div>
+      <p id="mask-why" class="explain" aria-live="polite"></p>
+      <div class="readout">
+        <b>这格的权重</b>
+        <p class="math" id="score"></p>
+        <p class="math" id="masked-score"></p>
+        <p class="math" id="probability"></p>
+      </div>
+      <b id="row-title"></b>
+      <div id="row-sum" class="math rule"></div>
+      <p class="explain">先把挡住的分数设为 −∞，再按行做 softmax。最后按列的顺序，把权重乘上各自的 V 再求和。这里用手设的二维 Q、K 和一维 V 演示单个头。</p>
+    </div>
+  </div>
+  <aside>
+    <details>
+      <summary><b>试一试</b>把因果切换为块扩散。后 3 个字当作画布，哪几格新亮起来？</summary>
+      <p>用从 1 开始的行列编号，新增 (4, 5)、(4, 6)、(5, 6) 三格。画布内可以互看，提示词依旧看不到画布，所以提示词的 K/V 能在去噪时复用。这张图把读提示词和画布去噪两个阶段合在一起展示。</p>
+    </details>
+    <a href="#rope">下一实验 · RoPE →</a>
+  </aside>
+</section>
+
+<section id="lab-rope" hidden>
+  <div class="intro">
+    <h1>两个位置一起平移，点积会变吗？</h1>
+    <p>取 Llama 的旋转位置编码（RoPE）中的一对维度。固定 Q、K 的内容，只改变它们在句子里的位置。</p>
+  </div>
+  <div class="panels">
+    <div class="panel">
+      <div class="row"><h2>单位圆上的旋转</h2><span class="pair"><small><i class="key"></i>Q 实线</small><small><i class="key k"></i>K 虚线</small></span></div>
+      <svg id="dial" viewBox="-155 -155 310 310" role="img" aria-label="旋转后的 Q 和 K 向量">
+        <circle r="118" fill="#f7fbf9" stroke="#bcd1cc"/>
+        <circle r="59" fill="none" stroke="#d3e4df" stroke-dasharray="3 4"/>
+        <path d="M-128 0H128 M0 -128V128" stroke="#bcd1cc"/>
+        <g id="ticks"></g>
+        <g id="vectors"></g>
+      </svg>
+      <div class="row"><button id="move-left">一起 −1</button><span id="distance" class="number"></span><button id="move-right">一起 +1</button></div>
+    </div>
+    <div class="panel">
+      <div class="row"><h2>旋转位置编码</h2><span class="note">图 04 · Llama</span></div>
+      <label class="control"><span class="row"><span>查询位置 m</span><output class="number" id="q-pos"></output></span><input type="range" id="pos-q" min="0" max="12" value="4"></label>
+      <label class="control"><span class="row"><span>键的位置 n</span><output class="number" id="k-pos"></output></span><input type="range" id="pos-k" min="0" max="12" value="2"></label>
+      <label class="row">每个位置转过的角度 θ
+        <select id="angle"><option value="15">15°</option><option value="30" selected>30°</option><option value="60">60°</option></select>
+      </label>
+      <div class="readout" aria-live="polite">
+        <b>旋转后的点积</b>
+        <div class="big" id="rope-dot"></div>
+        <div class="math" id="rope-eq"></div>
+      </div>
+      <p class="explain">这里让 Q 和 K 都从 (1, 0) 出发。真实模型中它们的初始向量通常不同，每对维度的旋转频率也不同。此处只看点积，暂不加掩码。</p>
+    </div>
+  </div>
+  <aside>
+    <details>
+      <summary><b>试一试</b>按两次「一起 +1」，再只移动 K。为什么第一次操作不会改变点积？</summary>
+      <p>相同的旋转会保留夹角和长度。把两根箭头一起转回 −mθ，Q 回到原位，K 只剩下 (n − m)θ 的旋转。对任意固定的 q 和 k 都有 (R(mθ)q)ᵀ R(nθ)k = qᵀ R((n − m)θ)k。</p>
+    </details>
+    <a href="#cache">下一实验 · KV 缓存 →</a>
+  </aside>
+</section>
+
+<section id="lab-cache" hidden>
+  <div class="intro">
+    <h1>历史越长，KV 缓存占多少显存？</h1>
+    <p>设置每条序列已缓存的 token 数，点一行看算式。前三行固定 Llama 的层数和头维度，只改 K/V 头数。</p>
+  </div>
+  <div class="panels">
+    <div class="panel">
+      <div class="row"><h2>缓存大小对比</h2><span class="note">等长序列，按需分配</span></div>
+      <label class="control"><span class="row"><span>每条序列长度</span><output id="tokens" class="number"></output></span>
+        <input type="range" id="length" min="9" max="17" value="13">
+      </label>
+      <div class="row">
+        <label>批量 <select id="batch"><option>1</option><option>2</option><option>4</option><option>8</option></select></label>
+        <label>每个数 <select id="bytes"><option value="2">16 位</option><option value="1">8 位</option></select></label>
+      </div>
+      <div id="cache-bars" role="group" aria-label="选择缓存方案"></div>
+    </div>
+    <div class="panel">
+      <div class="row"><h2 id="cache-title"></h2><span class="note" id="cache-ref"></span></div>
+      <div class="readout" aria-live="polite">
+        <div class="big" id="cache-size"></div>
+        <div class="math" id="cache-formula"></div>
+      </div>
+      <b>怎么算出来的？</b>
+      <p class="explain" id="cache-record"></p>
+      <p class="explain" id="cache-layers"></p>
+      <p class="rule note">只计 K/V 有效数据，忽略权重、激活、分页空隙、量化元数据和并行开销。1 MiB = 2²⁰ 字节，1 GiB = 2³⁰ 字节。不同模型的注意力层数和维度也会影响结果。</p>
+    </div>
+  </div>
+  <aside>
+    <details>
+      <summary><b>试一试</b>将序列从 1,024 拉到 8,192。为什么 Gemma 3 的混合层缓存只增加到约 2.17 倍？</summary>
+      <p>局部层在 1,024 处封顶，只有 8 个全局层还在增长。总量之比为 (40 × 1,024 + 8 × 8,192) ÷ (48 × 1,024) = 13/6。若全部改用全局层，才会增至 8 倍。</p>
+    </details>
+    <a href="#moe">下一实验 · MoE 路由 →</a>
+  </aside>
+</section>
+
+<section id="lab-moe" hidden>
+  <div class="intro">
+    <h1>一个 token 会交给哪些专家？</h1>
+    <p>复现 Mixtral 的「8 选 2」。换一个字，或拖动某个专家的分数，观察入选名单和最终权重怎样变化。</p>
+  </div>
+  <div class="panels">
+    <div class="panel">
+      <div class="row">
+        <h2>路由器</h2>
+        <div class="pair">
+          <label>字 <select id="word"><option>晒</option><option>猫</option><option>阳</option></select></label>
+          <label>Top-k <select id="topk"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>专家</th><th>原始分数</th><th>Softmax</th><th>最终权重</th></tr></thead>
+        <tbody id="router"></tbody>
+      </table>
+      <p class="explain">先在 8 个专家上做 softmax，再保留前 k 名，把它们的权重重新归一化。这里用手设分数，同分时让编号小的排在前面。</p>
+    </div>
+    <div class="panel">
+      <div class="row"><h2>加权求和</h2><span class="note">图 07 · Mixtral</span></div>
+      <div aria-live="polite">
+        <div class="row"><b id="experts"></b><span class="tag" id="skipped"></span></div>
+        <div class="readout">
+          <b>输出向量的一个分量</b>
+          <div class="big" id="mixture"></div>
+          <div class="math" id="mixture-eq"></div>
+        </div>
+      </div>
+      <table>
+        <thead><tr><th>入选专家</th><th>示例输出</th><th>最终权重</th><th>贡献</th></tr></thead>
+        <tbody id="contributions"></tbody>
+      </table>
+      <p class="explain">编号决定执行哪几个专家，权重决定各取多少。真实的 Mixtral 会对 4,096 个分量分别做同样的加权。此处用示例输出，计算时保留完整精度。</p>
+    </div>
+  </div>
+  <aside>
+    <details>
+      <summary><b>试一试</b>重置后只调低 E8 的分数。为什么 E2、E6 的 softmax 概率变了，最终权重却没变？</summary>
+      <p>第一次归一化的分母包含所有专家。入选后再除以 E2、E6 的概率之和，公共分母就约掉了。只要入选的两个专家和它们的原始分数不变，最终权重就不变。</p>
+    </details>
+    <a href="#sample">下一实验 · 采样 →</a>
+  </aside>
+</section>
+
+<section id="lab-sample" hidden>
+  <div class="intro">
+    <h1>下一个 token 一定选最高分吗？</h1>
+    <p>给「小猫趴在」接一个词。调节温度和 Top-p，再多抽几次，对比理论概率与实际频率。</p>
+  </div>
+  <div class="panels">
+    <div class="panel">
+      <div class="row"><h2>候选词</h2><span class="pair"><small><i class="key"></i>采样概率</small><small><i class="key k"></i>实际频率</small></span></div>
+      <table>
+        <thead><tr><th>词</th><th>logit</th><th>概率与频率</th><th>概率</th><th>频率</th></tr></thead>
+        <tbody id="distribution"></tbody>
+      </table>
+      <div class="row rule"><h2>小猫趴在<span id="drawn">……</span></h2><span class="tag" id="total"></span></div>
+      <div class="actions" style="margin-top:14px">
+        <button class="primary" id="draw">抽一次</button><button id="many">抽 1,000 次</button><button id="clear">清空统计</button>
+      </div>
+      <p id="draws" aria-live="polite"></p>
+    </div>
+    <div class="panel">
+      <div class="row"><h2>从分数到概率</h2><span class="note">图 03 · GPT-2 输出端</span></div>
+      <label class="control"><span class="row"><span>温度 T</span><output id="t-value" class="number"></output></span><input id="temp" type="range" min="0" max="2" step="0.05" value="1"></label>
+      <label class="control"><span class="row"><span>累积概率阈值 Top-p</span><output id="p-value" class="number"></output></span><input id="top-p" type="range" min="0.05" max="1" step="0.05" value="0.9"></label>
+      <div class="readout">
+        <b id="retained"></b>
+        <p id="sampling-eq"></p>
+      </div>
+      <p class="explain">温度大于零时，先用 softmax(logits / T) 得到概率。按概率从高到低，保留累积概率首次达到 Top-p 的最短前缀，再归一化、随机抽取。</p>
+      <p class="rule note">这里用六个词作微型词表，每个词算一个 token，分数为示例值。每抽一次都从同一句提示词出发。改变参数会清空统计。</p>
+    </div>
+  </div>
+  <aside>
+    <details>
+      <summary><b>试一试</b>把 Top-p 调到 1，再分别用温度 0 和 2 抽 1,000 次，哪些词能被抽到？</summary>
+      <p>这里把 T = 0 约定为贪心选择，每次都取「窗台」。T = 2 时分布更平缓，六个词都有机会出现。抽样有随机性，实测频率通常不会精确等于概率。</p>
+    </details>
+    <a href="#review">读图复习 · 24 张卡 →</a>
+  </aside>
+</section>
+<section id="lab-review" hidden>
+  <div class="intro">
+    <h1>看完一张图，合上图做一道题</h1>
+    <p>卡片编号与仓库首页一致。先自己推一遍，翻开答案后标记掌握程度。先做新题，再回看标记为「再练」的题。</p>
+  </div>
+  <div class="panels">
+    <div class="panel">
+      <div aria-live="polite">
+        <div class="row"><h2 id="card-model"></h2><span class="tag" id="card-part"></span></div>
+        <p id="card-question"></p>
+      </div>
+      <button class="primary" id="reveal" aria-expanded="false" aria-controls="solution">查看解答</button>
+      <div id="solution" hidden>
+        <div class="readout"><b>推一遍</b><p id="card-answer"></p></div>
+        <div class="actions"><button id="retry">再练</button><button class="primary" id="known">我会了</button></div>
+      </div>
+      <p id="card-feedback" role="status"></p>
+    </div>
+    <div class="panel">
+      <div class="row"><h2>按图号选题</h2><button id="export">导出 Anki 文件 ↓</button></div>
+      <div id="card-progress"><span id="mastered" class="tag"></span><span id="pending" class="tag warn"></span><span class="note" id="unseen"></span></div>
+      <div id="cards" role="group" aria-label="按图号选题"></div>
+      <p class="note">01–13 是基础篇，14–24 是前沿篇。题目按仓库中的图和说明设定。复习进度只保留到刷新或重置本页为止。</p>
+      <p class="rule note">导出的文本含全部题目、答案和标签。用 Anki 导入时选择基础题型，三列依次为正面、背面和标签。</p>
+    </div>
+  </div>
+  <aside><a href="#mask">← 回到注意力掩码</a></aside>
+</section>
+</main>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const write = (id, value) => { $(id).textContent = value; };
+const number = id => Number($(id).value);
+const count = n => n.toLocaleString("en-US");
+const pct = p => (100 * p).toFixed(1) + "%";
+const sum = xs => xs.reduce((a, b) => a + b, 0);
+function softmax(scores) {
+  const peak = Math.max(...scores);
+  const exp = scores.map(x => Math.exp(x - peak));
+  const total = sum(exp);
+  return exp.map(x => x / total);
+}
+
+// 01 先按规则决定可见位置，再用同一套 Q、K、V 比较四种掩码。
+const chars = [..."小猫在晒太阳"];
+const queries = [[1,0],[2,1],[1,-1],[1,2],[-1,2],[0,2]];
+const keys = [[1,0],[1,1],[-1,0],[0,1],[1,2],[-1,1]];
+const values = [2, 1, -1, 3, 4, 0];
+const masks = {
+  causal: {model:"GPT-2", allow:(i,j) => j <= i, rule:"每行只能看自己和左边，训练时要预测的下一个字被挡住了。"},
+  all: {model:"BERT", allow:() => true, rule:"每行能读到两侧。BERT 训练时还会改动部分输入，让模型还原被遮掉的内容。"},
+  window: {model:"Gemma 3 · 局部层", allow:(i,j) => j <= i && i - j < 3, rule:"窗口宽度设为 3，包含自己和左边最多两个字。Gemma 3 的局部窗口实际为 1,024。"},
+  block: {model:"DiffusionGemma", allow:(i,j) => i >= 3 || j <= i, rule:"「小猫在」按因果规则读入。「晒太阳」代表同一块画布，能读提示词，也能互相看。"}
+};
+let mode, row, col;
+const modeButtons = $("modes").querySelectorAll("button");
+for (const button of modeButtons) {
+  button.onclick = () => { mode = button.dataset.mode; renderMask(); };
+}
+$("mask-grid").innerHTML = "<small>Q/K</small>" + chars.map((c, j) => `<span id="k${j}">${c}</span>`).join("") +
+  chars.map((c, i) => `<span id="q${i}">${c}</span>` +
+    chars.map((_, j) => `<button id="cell-${i}-${j}"></button>`).join("")).join("");
+for (const cell of $("mask-grid").querySelectorAll("button")) {
+  cell.onclick = () => {
+    [row, col] = cell.id.split("-").slice(1).map(Number);
+    renderMask();
+  };
+}
+function score(i, j) {
+  return (queries[i][0] * keys[j][0] + queries[i][1] * keys[j][1]) / Math.sqrt(2);
+}
+function maskRow(i, allow) {
+  return softmax(keys.map((_, j) => allow(i, j) ? score(i, j) : -Infinity));
+}
+function renderMask() {
+  const {model, allow, rule} = masks[mode];
+  for (const btn of modeButtons) btn.setAttribute("aria-pressed", btn.dataset.mode === mode);
+  let visible = 0;
+  const weights = chars.map((_, i) => maskRow(i, allow));
+  weights.forEach((line, i) => {
+    $("q" + i).classList.toggle("active", i === row);
+    $("k" + i).classList.toggle("active", i === col);
+    line.forEach((p, j) => {
+      const cell = $("cell-" + i + "-" + j);
+      const ok = allow(i, j);
+      if (ok) visible++;
+      cell.textContent = ok ? Math.round(p * 100) + "%" : "×";
+      cell.classList.toggle("blocked", !ok);
+      const light = p < 0.45 ? 94 - Math.sqrt(p)*61 : 44 - p*22;
+      cell.style.backgroundColor = ok ? `hsl(169 47% ${light}%)` : "";
+      cell.style.color = ok ? (p >= 0.45 ? "white" : "#0b322d") : "";
+      cell.setAttribute("aria-pressed", i === row && j === col);
+      cell.setAttribute("aria-label", `${chars[i]} 看 ${chars[j]}，${ok ? pct(p) : "不可见"}`);
+    });
+  });
+  const allowed = allow(row, col);
+  const line = weights[row];
+  write("visible", `可见 ${visible} / 36`);
+  write("mask-model", model);
+  write("coords", `第 ${row + 1} 行 × 第 ${col + 1} 列`);
+  write("relation", `${chars[row]} → ${chars[col]}`);
+  write("visibility", allowed ? "可见" : "被遮住");
+  $("visibility").classList.toggle("warn", !allowed);
+  write("mask-why", rule);
+  write("score", `Q · K / √2 = [${queries[row]}] · [${keys[col]}] / √2 ≈ ${score(row,col).toFixed(2)}`);
+  const exps = keys.map((_,j) => allow(row,j) ? Math.exp(score(row,j)) : 0);
+  write("masked-score", `掩码后取指数 exp(${allowed ? score(row,col).toFixed(2) : "−∞"}) ≈ ${exps[col].toFixed(2)}`);
+  write("probability", `除以本行指数和 ${exps[col].toFixed(2)} / ${sum(exps).toFixed(2)} ≈ ${pct(line[col])}`);
+  write("row-title", `「${chars[row]}」这一行的输出`);
+  const terms = line.map((p, j) => {
+    if (!p) return "";
+    const v = values[j];
+    return `<span>${p.toFixed(3)} × ${v < 0 ? "("+v+")" : v}</span>`;
+  }).filter(Boolean);
+  $("row-sum").innerHTML = terms.join(" + ") + " <span>≈ " + sum(line.map((p,j) => p*values[j])).toFixed(3) + "</span>";
+}
+function resetMask() {
+  mode = "causal"; row = 3; col = 4;
+  renderMask();
+}
+
+// 02 角度按数学坐标计算，SVG 的纵轴向下，因此绘制时取负。
+const radians = degrees => degrees * Math.PI / 180;
+function point(degrees, r) {
+  return [r * Math.cos(radians(degrees)), -r * Math.sin(radians(degrees))];
+}
+$("ticks").innerHTML = Array.from({length:12}, (_,i) => {
+  const a = 30*i;
+  const [x,y] = point(a,137);
+  return `<path d="M${point(a,113)}L${point(a,119)}" stroke="#93aaa5"/>
+    <text x="${x}" y="${y + 4}" text-anchor="middle">${a}°</text>`;
+}).join("");
+function arrow(angle, color, dashed) {
+  return `<g transform="rotate(${-angle})" fill="${color}">
+    <line x2="103" stroke="${color}" stroke-width="4" stroke-dasharray="${dashed ? "6 5" : "none"}"/>
+    <path d="M118 0L101 -7V7Z"/></g>`;
+}
+function renderRope() {
+  const m = number("pos-q"), n = number("pos-k"), angle = number("angle");
+  const q = m * angle, k = n * angle;
+  write("q-pos", `${m} × ${angle}° = ${q}°`);
+  write("k-pos", `${n} × ${angle}° = ${k}°`);
+  write("distance", `n − m = ${n - m}`);
+  $("move-left").disabled = Math.min(m,n) === 0;
+  $("move-right").disabled = Math.max(m,n) === 12;
+  // 只画两向量之间的小夹角，两个方向重合时把提示放在反向，避开箭头。
+  const gap = ((k - q) % 360 + 540) % 360 - 180;
+  const [x,y] = point(q + 180,68);
+  const sector = gap === 0 ? `<text x="${x}" y="${y+4}" text-anchor="middle">Q = K</text>` :
+    `<path d="M0 0L${point(q,58)}A58 58 0 0 ${gap < 0 ? 1 : 0} ${point(k,58)}Z" fill="#cce9de"/>`;
+  $("vectors").innerHTML = sector + arrow(q, "#006d61", false) + arrow(k, "#bb511c", true) +
+    '<circle r="4.5" fill="#173537"/>';
+  $("dial").setAttribute("aria-label", `Q 转过 ${q} 度，K 转过 ${k} 度，夹角 ${Math.abs(gap)} 度`);
+  const dot = Math.cos(radians(k - q));
+  write("rope-dot", (Math.abs(dot) < 1e-10 ? 0 : dot).toFixed(3));
+  write("rope-eq", `cos((n − m) × θ) = cos(${k - q}°)`);
+}
+function moveBoth(delta) {
+  for (const id of ["pos-q","pos-k"]) $(id).value = number(id) + delta;
+  renderRope();
+}
+$("move-left").onclick = () => moveBoth(-1);
+$("move-right").onclick = () => moveBoth(1);
+for (const id of ["pos-q","pos-k","angle"]) $(id).oninput = renderRope;
+
+// 03 每个方案单独列出记录宽度和层数，不把压缩的 MLA 当作普通 K/V 两份来算。
+const plans = [
+  {name:"Llama · 假设用 MHA", ref:"图 04", heads:32, dim:128, full:32,
+    note:"假如 32 个 Q 头各有一组 K/V，缓存会是原模型的 4 倍。"},
+  {name:"Llama-3.1-8B · GQA", ref:"图 04", heads:8, dim:128, full:32,
+    note:"32 个 Q 头分成 8 组，每 4 个 Q 头共用一份 K/V。缓存里只需存 8 组。"},
+  {name:"Llama · 假设用 MQA", ref:"图 04", heads:1, dim:128, full:32,
+    note:"假如 32 个 Q 头都共用一组 K/V，缓存会降到原模型的 1/8。"},
+  {name:"Gemma 3 · 假设全局", ref:"图 06", heads:8, dim:256, full:48,
+    note:"保留 Gemma-3-12B 的头数和头维度，假设 48 层都保存全部历史。"},
+  {name:"Gemma-3-12B · 混合", ref:"图 06", heads:8, dim:256, full:8, local:40, window:1024,
+    note:"8 层看全部历史，另外 40 层各自最多缓存最近 1,024 个位置。"},
+  {name:"DeepSeek-V3 · MLA", ref:"图 09", width:512+64, full:61,
+    note:"按压缩存储估算，每条记录由 512 维共享潜向量和 64 维位置键组成。两者都只存一份，不含 MTP。"}
+];
+let selectedPlan;
+const cacheBytes = (plan,t,batch,bytes) => {
+  const width = plan.width ?? 2 * plan.heads * plan.dim;
+  const local = plan.local ? plan.local * Math.min(t, plan.window) : 0;
+  const records = plan.full * t + local;
+  return {width, records, total:batch * bytes * records * width};
+};
+function formatBytes(bytes) {
+  const gib = bytes >= 2**30;
+  const value = bytes / 2**(gib ? 30 : 20);
+  return Number(value.toFixed(2)) + (gib ? " GiB" : " MiB");
+}
+$("cache-bars").innerHTML = plans.map((plan,i) =>
+  `<button class="cache-bar" id="plan-${i}">
+    <span class="row"><span>${plan.name}</span><span class="number"></span></span>
+    <span class="track"><i></i></span>
+  </button>`).join("");
+plans.forEach((_,i) => {
+  $("plan-" + i).onclick = () => { selectedPlan = i; renderCache(); };
+});
+function renderCache() {
+  const t = 2**number("length"), b = number("batch"), bytes = number("bytes");
+  const sizes = plans.map(plan => cacheBytes(plan, t, b, bytes));
+  const max = Math.max(...sizes.map(s => s.total));
+  write("tokens", count(t) + " tokens");
+  $("length").setAttribute("aria-valuetext", count(t) + " tokens");
+  sizes.forEach(({total},i) => {
+    const bar = $("plan-" + i);
+    bar.setAttribute("aria-pressed", i === selectedPlan);
+    bar.querySelector(".number").textContent = formatBytes(total);
+    bar.querySelector("i").style.width = (100 * total / max) + "%";
+  });
+  const plan = plans[selectedPlan];
+  const {width, records, total} = sizes[selectedPlan];
+  write("cache-title", plan.name);
+  write("cache-ref", plan.ref);
+  write("cache-size", formatBytes(total));
+  write("cache-formula", `${b} 条序列 × ${count(records)} 条记录 × ${count(width)} 个数 × ${bytes} 字节 = ${count(total)} 字节`);
+  const record = plan.width ? "512 + 64" : `2（K 和 V）× ${plan.heads} 头 × ${plan.dim} 维`;
+  write("cache-record", `每条记录有 ${record} = ${count(width)} 个数。${plan.note}`);
+  const local = plan.local ? ` + ${plan.local} × ${count(Math.min(t,plan.window))}` : "";
+  write("cache-layers", `按层累加，每条序列存 ${plan.full} × ${count(t)}${local} = ${count(records)} 条记录。`);
+}
+for (const id of ["length","batch","bytes"]) $(id).oninput = renderCache;
+
+// 04 对每个 token 分别选出专家，输出用单个分量举例。
+const examples = {
+  "晒": {scores:[0.3, 2.4,-0.4, 1.0,-0.2, 2.0, 0.8, 0.2], values:[1,3,-2,4,2,-1,0,5]},
+  "猫": {scores:[1.6,-0.6, 2.6, 0.1, 0.4, 0.2,-0.4, 0.7], values:[2,-1,3,1,0,-2,5,1]},
+  "阳": {scores:[0.5, 1.2, 0.0,-0.8, 1.9, 0.2, 2.4, 1.0], values:[-3,0,2,1,2,-1,4,2]}
+};
+function route(scores, k) {
+  const probs = softmax(scores);
+  const selected = scores.map((_,i) => i).sort((a,b) => scores[b] - scores[a] || a - b).slice(0, k);
+  const total = sum(selected.map(i => probs[i]));
+  const weights = probs.map((p,i) => selected.includes(i) ? p / total : 0);
+  return {probs, selected, weights};
+}
+$("router").innerHTML = examples["晒"].scores.map((_,i) =>
+  `<tr id="expert${i}"><td>E${i+1}</td><td><label>
+    <input type="range" id="logit${i}" min="-2" max="3" step="0.1" aria-label="专家 ${i+1} 原始分数">
+    <output id="raw${i}"></output></label></td><td id="soft${i}"></td><td id="weight${i}"></td></tr>`).join("");
+const sliders = [...$("router").querySelectorAll("input")];
+function renderRouter() {
+  const scores = sliders.map(s => Number(s.value));
+  const {values} = examples[$("word").value];
+  const {probs, selected, weights} = route(scores, number("topk"));
+  scores.forEach((s,i) => {
+    $("expert" + i).classList.toggle("chosen", selected.includes(i));
+    write("raw" + i, s.toFixed(1));
+    write("soft" + i, pct(probs[i]));
+    write("weight" + i, weights[i] ? pct(weights[i]) : "跳过");
+  });
+  write("experts", selected.map(i => "E" + (i+1)).join("、") + " 入选");
+  write("skipped", "跳过 " + (scores.length - selected.length) + " 个");
+  write("mixture", sum(selected.map(i => weights[i] * values[i])).toFixed(3));
+  write("mixture-eq", selected.map(i => `${weights[i].toFixed(3)} × ${values[i] < 0 ? "("+values[i]+")" : values[i]}`).join(" + "));
+  $("contributions").innerHTML = selected.map(i =>
+    `<tr><td>E${i+1}</td><td>${values[i]}</td><td>${pct(weights[i])}</td><td>${(weights[i]*values[i]).toFixed(3)}</td></tr>`).join("");
+}
+function loadWord() {
+  examples[$("word").value].scores.forEach((s,i) => { sliders[i].value = s; });
+  renderRouter();
+}
+$("word").oninput = loadWord;
+$("topk").oninput = renderRouter;
+for (const slider of sliders) slider.oninput = renderRouter;
+
+// 05 先按温度缩放，再取累积概率达到 p 的最小集合，最后重新归一化。
+const words = ["窗台", "沙发", "屋顶", "地上", "书桌", "草丛"];
+const logits = [3.2, 2.6, 2.0, 1.5, 0.9, 0.2];
+function nucleus(scores, t, p) {
+  const best = Math.max(...scores);
+  const probs = t === 0 ? scores.map((_,i) => Number(i === scores.indexOf(best)))
+                        : softmax(scores.map(s => s/t));
+  const order = scores.map((_,i) => i).sort((a,b) => scores[b] - scores[a]);
+  let mass = 0;
+  const kept = [];
+  for (const i of order) {
+    if (probs[i] === 0) continue;
+    kept.push(i);
+    mass += probs[i];
+    if (p < 1 && mass >= p) break;
+  }
+  return {kept, mass, distribution:probs.map((v,i) => kept.includes(i) ? v/mass : 0)};
+}
+function sample(probs, u) {
+  let last = 0;
+  for (let i = 0; i < probs.length; i++) {
+    if (probs[i] > 0) last = i;
+    u -= probs[i];
+    if (u < 0) return i;
+  }
+  return last; // 处理浮点累加的尾差
+}
+let counts, distribution, recent;
+function renderDistribution() {
+  const total = sum(counts);
+  write("total", `已抽 ${count(total)} 次`);
+  write("drawn", total ? recent[recent.length - 1] : "……");
+  write("draws", total ? "最近几次 · " + recent.join("、") : "抽一次，看看模型会接哪个词。");
+  $("clear").disabled = !total;
+  $("distribution").innerHTML = words.map((token,i) => {
+    const prob = distribution[i], freq = total ? counts[i]/total : 0;
+    return `<tr><td>${token}</td><td>${logits[i].toFixed(1)}</td>
+      <td><span class="track"><i style="width:${100*prob}%"></i></span>
+      <span class="track"><i class="observed" style="width:${100*freq}%"></i></span></td>
+      <td>${prob > 0 ? (prob < 0.0005 ? "&lt;0.1%" : pct(prob)) : "0%"}</td><td>${total ? pct(freq) : "—"}</td></tr>`;
+  }).join("");
+}
+function resetStats() {
+  const t = number("temp"), p = number("top-p");
+  const result = nucleus(logits, t, p);
+  distribution = result.distribution;
+  recent = [];
+  counts = words.map(() => 0);
+  write("t-value", t.toFixed(2));
+  write("p-value", p.toFixed(2));
+  write("retained", `保留 ${result.kept.length} / ${words.length} 个词`);
+  write("sampling-eq", t === 0 ? "温度为零，直接取分数最高的「窗台」。" :
+    `截断前，这些词合计占 ${pct(result.mass)}。重新归一化后，「窗台」被抽中的概率为 ${pct(distribution[0])}。`);
+  renderDistribution();
+}
+function draw(n) {
+  for (let j = 0; j < n; j++) {
+    const i = sample(distribution, Math.random());
+    counts[i]++;
+    recent.push(words[i]);
+    if (recent.length > 5) recent.shift();
+  }
+  renderDistribution();
+}
+$("temp").oninput = $("top-p").oninput = $("clear").onclick = resetStats;
+$("draw").onclick = () => draw(1);
+$("many").onclick = () => draw(1000);
+
+// 06 一图一题。导出文件和页面使用同一份题目。
+const cards = [
+  ["Transformer",
+   "翻译时，原文有 9 个 token，译文已输入 5 个。批量为 2，有 8 个头。交叉注意力的分数张量是什么形状？",
+   "[2, 8, 5, 9]，共 720 个数。行数跟着译文的 Q，列数跟着原文的 K。每一行在 9 个源位置上归一化。"],
+  ["BERT-base",
+   "一个样本补齐后有 8 个位置，其中 3 个是 PAD。只数有效位置之间的注意力，双向和因果规则各允许多少对？包含自己。",
+   "双向有 5 × 5 = 25 对，因果有 1 + 2 + 3 + 4 + 5 = 15 对。这里数可见关系，实际实现仍可能计算整个 8 × 8 矩阵。"],
+  ["GPT-2",
+   "把「小猫在晒太阳」切成 6 个 token，不加首尾标记。只用句内相邻字做下一字预测，能得到几个标签？「晒」这一行对应哪个标签？",
+   "5 个标签，依次是「猫、在、晒、太、阳」。「晒」要预测「太」，它能看到前 4 个位置。最后一行没有句内的下一个字。"],
+  ["Llama-3.1-8B",
+   "单序列长 4,096，32 层、8 个 KV 头、每头 128 维，每个数 2 字节。只算 K/V 内容，占多少 MiB？",
+   "2 × 32 × 4,096 × 8 × 128 × 2 = 536,870,912 字节，即 512 MiB。第一个 2 表示 K 和 V 两份，最后一个 2 是每个数的字节数。"],
+  ["Qwen3-8B",
+   "输入 ID 形状是 [2, 7]，隐藏维 4,096，词表有 151,936 项。词嵌入、所有位置的 logits、只取最后位置的 logits 各是什么形状？",
+   "依次为 [2, 7, 4096]、[2, 7, 151936]、[2, 151936]。LM Head 把最后一维投到词表，取最后位置去掉的是序列维。"],
+  ["Gemma-3-12B",
+   "每 6 层有 5 个局部层、1 个全局层。上下文长 2,048，局部窗口 1,024。与 6 层都用全局注意力相比，缓存占几成？假设记录等宽。",
+   "占 (5 × 1,024 + 2,048) ÷ (6 × 2,048) = 7/12，约 58.3%。只有上下文远长于窗口时，这个比例才接近 1/6。"],
+  ["Mixtral-8x7B",
+   "Top-2 选中的专家概率是 0.3 和 0.2，同一分量的输出是 4 和 −1。重归一化后的混合输出是多少？",
+   "先除以概率和 0.5，得到 0.6 和 0.4。混合输出为 0.6 × 4 + 0.4 × (−1) = 2。剩下六个专家对这个 token 不执行。"],
+  ["Qwen3-30B-A3B",
+   "隐藏维为 2,048，Q 有 32 头，K/V 各 4 头，头维 128。把 Q、K、V 拼成一次线性投影，需要输出多少维？",
+   "(32 + 4 + 4) × 128 = 5,120 维，可切为 4,096、512、512。拼接注意力各头的输出只有 4,096 维，随后 o_proj 将它投回 2,048 维。"],
+  ["DeepSeek-V3",
+   "按 MLA 压缩存储，潜向量 512 维，位置键 64 维，每个数 2 字节。每层多缓存 1,024 个 token 要增加多少 KiB？",
+   "(512 + 64) × 2 × 1,024 字节 = 1,152 KiB。潜向量由 K 和 V 共用，无需再乘 2。这里不计额外缓存管理开销。"],
+  ["Mamba-2.8B",
+   "单层的 SSM 状态形状为 [5120, 16]。若每个数 2 字节，单条序列从 100 个 token 增至 1 万个，这个状态从多大变到多大？",
+   "始终是 5,120 × 16 × 2 = 163,840 字节，即 160 KiB。随着输入变长，更新次数增加。这里只算推理时的 SSM 状态，不含卷积缓存。"],
+  ["Qwen3-Next-80B-A3B",
+   "48 层按 3 个线性注意力层、1 个标准注意力层重复。上下文翻倍，哪几层的历史 K/V 会翻倍？总缓存也一定翻倍吗？",
+   "第 4、8、…、48 层，共 12 层的历史 K/V 翻倍。另外 36 层的递推状态大小固定。若原来是 K + S，翻倍后是 2K + S。"],
+  ["DeepSeek-V4-Flash",
+   "只看 4,096 个能完整分组的历史 token，忽略近处滑窗。CSA 每 4 个生成一条、最多选 512 条，HCA 每 128 个生成一条且全看。各存和读多少条压缩记录？",
+   "CSA 生成 1,024 条，完整注意力读其中 512 条。HCA 生成 32 条，完整注意力读 32 条。索引器打分的读取另计。"],
+  ["Qwen3-VL-8B",
+   "一张图缩放后为 640 × 960，先切成 16 × 16 的块，再按 2 × 2 合并。忽略特殊标记，一共得到多少个视觉 token？",
+   "先有 40 × 60 = 2,400 块，合并后为 20 × 30 = 600 个视觉 token。浅层特征注入已有位置，不再额外增加 600 个位置。"],
+  ["GLM-5.3",
+   "78 层中只有 21 层重新给历史位置打分。与逐层重打分相比，索引器调用次数减少了多少？能据此推断 KV 缓存也减少相同比例吗？",
+   "少 57 次，约 73.1%。沿用的是入选位置，各层仍需自己的 K/V。这个比例也不能直接当作整网的加速比例。"],
+  ["Gemma-4-E4B",
+   "42 层中最后 18 层共享前面的 K/V。若按每层原先各存一份来数，还剩几个独立来源？可直接用这个比例估算字节数吗？",
+   "42 − 18 = 24 个独立来源。不能只数份数，局部层和全局层的头维度、保存的历史长度都可能不同。"],
+  ["Nemotron-3-Super",
+   "路由专家的输入从 4,096 维降到 1,024 维。假设发给 22 个专家，每个数 2 字节，各发送一次输入，理论数据量从多少降到多少？",
+   "从 22 × 4,096 × 2 字节（176 KiB）降到 22 × 1,024 × 2 字节（44 KiB）。这里只计路由专家输入，不计回传、共享专家和升降维运算。"],
+  ["Qwen4-35B-A3B",
+   "QSA 每 4 个 token 划为一块，选了 512 个互不重叠的完整块。后面的注意力会读 512 个位置还是 2,048 个位置的 K/V？",
+   "2,048 个。按块平均是为了打分，入选后读取 512 × 4 个原始位置的 K/V。把打分单位变粗不会自动压缩原始缓存。"],
+  ["Kimi-K3",
+   "按图中每 12 层完成一个块的简化规则，第 85 层刚开始时已有几份完整的块摘要？第 85 层属于哪一块？",
+   "前 84 层刚好形成 7 份完整摘要，第 85 层开启第 8 块。这里不算输入嵌入和当前块的部分和。该注意力选择的是层间信息。"],
+  ["DeepSeek-V4.1-Flash",
+   "每个 token 的全局缓存平均有 2.5 条记录。每条含 512 个 K/V 数和 128 个索引数，均为 4 位，另有每 token 90 字节缩放系数。合计多少字节？",
+   "2.5 × (512 + 128) × 4 ÷ 8 + 90 = 890 字节。2.5 来自 3 组两两压缩和 1 组不压缩。这里没有计入各层的局部滑窗。"],
+  ["Inkling-2-Mini",
+   "24 层权重里，中间 12 层跑 3 遍。假如改成 4 遍，执行深度从多少变成多少？是否需要多存一套中间层权重？",
+   "原来是 12 + 12 × 3 = 48，改后是 12 + 12 × 4 = 60。每遍复用权重，但若每遍单独保存历史 K/V，缓存会随遍数增加。"],
+  ["DiffusionGemma-26B-A4B",
+   "提示词有 4 个位置，画布有 5 个位置。假设全局层中画布内双向可见，和 9 个位置全用因果掩码相比，多出多少个可见位置对？",
+   "只增加画布右上角的 4 + 3 + 2 + 1 = 10 对。提示词仍然看不到画布，因此不必随每步去噪重算提示词的 K/V。"],
+  ["Mistral-5-Nano（预览版）",
+   "按图中 Shortcut MoE 的并行假设，混合器用 6 毫秒，路由专家支路用 4 毫秒，完全重叠时这两路最早多久都能完成？",
+   "从串行的 6 + 4 = 10 毫秒降到 max(6, 4) = 6 毫秒。两路工作量都还在。这里是假设值，忽略共享专家和通信，实际调度还受硬件限制。"],
+  ["Qwen3-Omni-30B-A3B",
+   "每 80 毫秒一帧，每帧 16 个码。生成 1.6 秒不含补齐的音频，Talker 和小码预测器分别负责多少个码？",
+   "共 1,600 ÷ 80 = 20 帧。Talker 每帧预测第一个码，一共 20 个。小码预测器补 20 × 15 = 300 个，合计 320 个。"],
+  ["GLM-5.4",
+   "按图中缓存估算，78 层中的 28 层各多跑一遍。上下文长 8,192，第二遍各层只新存 128 个位置，比第二遍完整缓存少多少条新增记录？",
+   "少 28 × (8,192 − 128) = 225,792 条。新增记录从 229,376 变为 3,584。执行深度仍为 78 + 28 = 106。该题沿用仓库的简化估算。"]
+];
+const cardNumber = i => String(i+1).padStart(2,"0");
+const chapter = i => i < 13 ? "基础篇" : "前沿篇";
+const marks = cards.map(() => "");
+const statuses = {"":"未练", known:"已掌握", retry:"再练"};
+let currentCard;
+const cardButtons = cards.map(([model],i) => {
+  const btn = document.createElement("button");
+  btn.textContent = cardNumber(i);
+  btn.title = model;
+  btn.onclick = () => showCard(i);
+  $("cards").append(btn);
+  return btn;
+});
+function showCard(i) {
+  currentCard = i;
+  const [model, question, answer] = cards[i];
+  write("card-model", `图 ${cardNumber(i)} · ${model}`);
+  write("card-part", chapter(i));
+  write("card-question", question);
+  write("card-answer", answer);
+  $("solution").hidden = true;
+  $("reveal").hidden = false;
+  $("reveal").setAttribute("aria-expanded", "false");
+  write("card-feedback", "");
+  cardButtons.forEach((btn,j) => {
+    btn.dataset.mark = marks[j];
+    btn.setAttribute("aria-pressed", i === j);
+    btn.setAttribute("aria-label", `图 ${cardNumber(j)} ${cards[j][0]}，${statuses[marks[j]]}`);
+  });
+  write("mastered", "✓ 已掌握 " + marks.filter(m => m === "known").length);
+  write("pending", "↻ 再练 " + marks.filter(m => m === "retry").length);
+  write("unseen", "未练 " + marks.filter(m => !m).length);
+}
+function markCard(mark) {
+  marks[currentCard] = mark;
+  const order = cards.map((_,j) => (currentCard + j + 1) % cards.length);
+  const next = order.find(i => !marks[i]) ?? order.find(i => marks[i] === "retry");
+  if (next === undefined) {
+    showCard(currentCard);
+    write("card-feedback", "24 张卡都已掌握。可以按图号重看任意一题。");
+  } else {
+    showCard(next);
+  }
+  $("reveal").focus();
+}
+$("reveal").onclick = () => {
+  $("reveal").hidden = true;
+  $("reveal").setAttribute("aria-expanded","true");
+  $("solution").hidden = false;
+  $("retry").focus();
+};
+$("retry").onclick = () => markCard("retry");
+$("known").onclick = () => markCard("known");
+$("export").onclick = () => {
+  const rows = cards.map(([model,q,a],i) => [`图 ${cardNumber(i)} · ${model} ｜ ${q}`, a, "大模型架构::" + chapter(i)].join("\t"));
+  const file = ["#separator:tab", "#html:false", "#tags column:3", ...rows].join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([file], {type:"text/plain;charset=utf-8"}));
+  a.download = "大模型架构复习卡.txt";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+};
+
+// 各实验保留自己的状态，重置只影响当前实验。
+const resets = {
+  mask:resetMask,
+  rope:renderRope,
+  cache:() => { selectedPlan = 1; renderCache(); },
+  moe:loadWord,
+  sample:resetStats,
+  review:() => { marks.fill(""); showCard(0); }
+};
+function reset(name) {
+  const panel = $("lab-" + name);
+  for (const input of panel.querySelectorAll("input")) input.value = input.defaultValue;
+  for (const menu of panel.querySelectorAll("select")) {
+    menu.selectedIndex = Math.max(0, [...menu.options].findIndex(o => o.defaultSelected));
+  }
+  const tip = panel.querySelector("details");
+  if (tip) tip.open = false;
+  resets[name]();
+}
+function current() {
+  const name = location.hash.slice(1);
+  return Object.keys(resets).includes(name) ? name : "mask";
+}
+function navigate() {
+  const name = current();
+  for (const key of Object.keys(resets)) $("lab-" + key).hidden = key !== name;
+  for (const a of document.querySelectorAll("nav a")) {
+    if (a.hash === "#" + name) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  }
+  document.title = $("lab-" + name).querySelector("h1").textContent + " · 大模型架构实验室";
+  window.scrollTo(0,0);
+}
+for (const name of Object.keys(resets)) reset(name);
+$("reset").onclick = () => reset(current());
+window.addEventListener("hashchange", navigate);
+navigate();
+</script>
+</body>
+</html>
