@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1180" width="1400" height="1180" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>Nemotron-3.5-Decision-8B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="1180" fill="#ffffff"/>
+<rect x="20" y="96" width="400" height="1060" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="36" y="142" width="164" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="226" y="142" width="176" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="226" y="212" width="176" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<rect x="60" y="284" width="320" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M90 188 L90 284" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M314 188 L314 212" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M314 258 L314 284" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38" y="350" width="364" height="412" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="95" y="384" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="95" y="439" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M220 430 L220 439" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="480" width="250" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 471 L220 480" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="220" cy="548" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M220 526 L220 535" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="570" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M220 561 L220 570" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="625" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M220 616 L220 625" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="95" y="666" width="250" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M220 657 L220 666" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="220" cy="734" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M220 712 L220 721" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 330 L220 384" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="95" cy="407" r="4" fill="#1c6ff0"/>
+<path d="M95 407 L47 407 L47 548 L207 548" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<circle cx="95" cy="593" r="4" fill="#1c6ff0"/>
+<path d="M95 593 L47 593 L47 734 L207 734" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="60" y="784" width="320" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="60" y="833" width="320" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M220 816 L220 833" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="60" y="896" width="320" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M220 879 L220 896" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="60" y="959" width="320" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M220 942 L220 959" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 747 L220 784" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="440" y="96" width="480" height="344" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="456" y="140" width="448" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="167" width="448" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="194" width="448" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="221" width="448" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="248" width="448" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="275" width="448" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="302" width="448" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="440" y="460" width="480" height="696" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<rect x="494" y="548" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="517" y="548" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="540" y="548" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="563" y="548" width="21" height="21" rx="3" fill="#f7a35c"/>
+<rect x="586" y="548" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="609" y="548" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="632" y="548" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="655" y="548" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="494" y="571" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="517" y="571" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="540" y="571" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="563" y="571" width="21" height="21" rx="3" fill="#f7a35c"/>
+<rect x="586" y="571" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="609" y="571" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="632" y="571" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="655" y="571" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="494" y="594" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="517" y="594" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="540" y="594" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="563" y="594" width="21" height="21" rx="3" fill="#f7a35c"/>
+<rect x="586" y="594" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="609" y="594" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="632" y="594" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="655" y="594" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="494" y="617" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="517" y="617" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="540" y="617" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="563" y="617" width="21" height="21" rx="3" fill="#f7a35c"/>
+<rect x="586" y="617" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="609" y="617" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="632" y="617" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="655" y="617" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="494" y="640" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="517" y="640" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="540" y="640" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="563" y="640" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="586" y="640" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="609" y="640" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="632" y="640" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="655" y="640" width="21" height="21" rx="3" fill="#b197fc"/>
+<rect x="494" y="663" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="517" y="663" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="540" y="663" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="563" y="663" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="586" y="663" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="609" y="663" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="632" y="663" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="655" y="663" width="21" height="21" rx="3" fill="#b197fc"/>
+<rect x="494" y="686" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="517" y="686" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="540" y="686" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="563" y="686" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="586" y="686" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="609" y="686" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="632" y="686" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="655" y="686" width="21" height="21" rx="3" fill="#b197fc"/>
+<rect x="494" y="709" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="517" y="709" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="540" y="709" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="563" y="709" width="21" height="21" rx="3" fill="#edf0f5"/>
+<rect x="586" y="709" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="609" y="709" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="632" y="709" width="21" height="21" rx="3" fill="#74c0fc"/>
+<rect x="655" y="709" width="21" height="21" rx="3" fill="#b197fc"/>
+<rect x="734" y="548" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="761" y="548" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="788" y="548" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="815" y="548" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="842" y="548" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="734" y="575" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="761" y="575" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="788" y="575" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="815" y="575" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="842" y="575" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="734" y="602" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="761" y="602" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="788" y="602" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="815" y="602" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="842" y="602" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="734" y="629" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="761" y="629" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="788" y="629" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="815" y="629" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="842" y="629" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="734" y="656" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="761" y="656" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="788" y="656" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="815" y="656" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="842" y="656" width="25" height="25" rx="3" fill="#b197fc"/>
+<rect x="940" y="96" width="440" height="390" rx="12" fill="#fffafc" stroke="#d6336c" stroke-width="1.6"/>
+<rect x="954" y="142" width="122" height="64" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="1102" y="142" width="264" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1076 174 L1102 174" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="954" y="224" width="122" height="64" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="1102" y="224" width="264" height="64" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M1076 256 L1102 256" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="954" y="306" width="122" height="64" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<rect x="1102" y="306" width="264" height="64" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M1076 338 L1102 338" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="940" y="506" width="440" height="300" rx="12" fill="#fafffb" stroke="#2f9e58" stroke-width="1.6"/>
+<rect x="960" y="550" width="400" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="960" y="618" width="400" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M1160 596 L1160 618" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="960" y="686" width="400" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M1160 664 L1160 686" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="940" y="826" width="440" height="330" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="956" y="870" width="408" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="897" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="924" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="951" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="978" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="1005" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="1032" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="1059" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Nemotron-3.5-Decision-8B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">决策模型：不写文字，只做选择题。整段内容读一遍，直接给出每个选项的概率；适合分类、审核、给大模型分派任务</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程：只跑一遍</text>
+<text x="118" y="161.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">材料 state</text>
+<text x="118" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">例：一张工单</text>
+<text x="314" y="161.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">问题 + 选项 A、B、C</text>
+<text x="314" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">由哪个组处理？</text>
+<text x="314" y="231.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">★ 读出位置</text>
+<text x="314" y="249.5" font-size="13" text-anchor="middle" fill="#48527a">一个 [MASK] token</text>
+<text x="220" y="303.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Embedding</text>
+<text x="220" y="321.5" font-size="13" text-anchor="middle" fill="#48527a">131072 → 4096</text>
+<text x="156" y="232" font-size="12.5" text-anchor="middle" fill="#48527a">按顺序</text>
+<text x="156" y="250" font-size="12.5" text-anchor="middle" fill="#48527a">拼成一串</text>
+<text x="52" y="374" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 34</text>
+<text x="220" y="403.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
+<text x="220" y="421.5" font-size="13" text-anchor="middle" fill="#48527a">[1, T, 4096]</text>
+<text x="220" y="460.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="220" y="499.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">双向注意力（GQA）</text>
+<text x="220" y="517.5" font-size="13" text-anchor="middle" fill="#48527a">前后都能看，没有因果掩码</text>
+<text x="220" y="554" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="220" y="589.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">h</text>
+<text x="220" y="607.5" font-size="13" text-anchor="middle" fill="#48527a">[1, T, 4096]</text>
+<text x="220" y="646.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="220" y="685.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">SwiGLU</text>
+<text x="220" y="703.5" font-size="13" text-anchor="middle" fill="#48527a">4096 → 14336 → 4096</text>
+<text x="220" y="740" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="220" y="805.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="220" y="852.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">只取读出位置的向量</text>
+<text x="220" y="870.5" font-size="13" text-anchor="middle" fill="#48527a">[4096]，其余 T − 1 个不用</text>
+<text x="220" y="915.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head，只看 A、B、C 三个字母的分</text>
+<text x="220" y="933.5" font-size="13" text-anchor="middle" fill="#48527a">131072 个词里挑出选项代号</text>
+<text x="220" y="978.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">softmax → 每个选项的概率</text>
+<text x="220" y="996.5" font-size="13" text-anchor="middle" fill="#48527a">例：A 0.03　B 0.95　C 0.02（示意）</text>
+<text x="40" y="1034" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">直觉：像做选择题，不写解答过程</text>
+<text x="40" y="1057" font-size="14" text-anchor="start" fill="#1b2550">普通大模型要逐字写出“运维组”，它直接涂 B。</text>
+<text x="40" y="1080" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">没有新零件</text>
+<text x="40" y="1103" font-size="14" text-anchor="start" fill="#1b2550">层结构就是 Ministral 3 8B，变的是掩码（双向）</text>
+<text x="40" y="1126" font-size="14" text-anchor="start" fill="#1b2550">和输出方式（只读一个位置）。</text>
+<text x="458" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. 和逐字生成比一比</text>
+<text x="465" y="158.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550"></text>
+<text x="583" y="158.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">普通大模型</text>
+<text x="733" y="158.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">决策模型</text>
+<text x="465" y="185.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">注意力</text>
+<text x="583" y="185.5" font-size="13" text-anchor="start" fill="#1b2550">因果，只看前面</text>
+<text x="733" y="185.5" font-size="13" text-anchor="start" fill="#1b2550">双向，前后都看</text>
+<text x="465" y="212.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">前向次数</text>
+<text x="583" y="212.5" font-size="13" text-anchor="start" fill="#1b2550">每个输出 token 1 遍</text>
+<text x="733" y="212.5" font-size="13" text-anchor="start" fill="#1b2550">每次读取 1 遍</text>
+<text x="465" y="239.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">KV 缓存</text>
+<text x="583" y="239.5" font-size="13" text-anchor="start" fill="#1b2550">需要</text>
+<text x="733" y="239.5" font-size="13" text-anchor="start" fill="#1b2550">不需要</text>
+<text x="465" y="266.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">输出</text>
+<text x="583" y="266.5" font-size="13" text-anchor="start" fill="#1b2550">任意文字，可能跑题</text>
+<text x="733" y="266.5" font-size="13" text-anchor="start" fill="#1b2550">只能是给定的选项</text>
+<text x="465" y="293.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">附带信息</text>
+<text x="583" y="293.5" font-size="13" text-anchor="start" fill="#1b2550">要另外想办法算</text>
+<text x="733" y="293.5" font-size="13" text-anchor="start" fill="#1b2550">直接得到各选项的概率</text>
+<text x="465" y="320.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">能否解释理由</text>
+<text x="583" y="320.5" font-size="13" text-anchor="start" fill="#1b2550">可以写出推理</text>
+<text x="733" y="320.5" font-size="13" text-anchor="start" fill="#1b2550">不能</text>
+<text x="458" y="359" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">为什么双向更合适？</text>
+<text x="458" y="384" font-size="14" text-anchor="start" fill="#1b2550">答案不是写出来的，不存在“偷看后文”的问题。</text>
+<text x="458" y="409" font-size="14" text-anchor="start" fill="#1b2550">材料在读的时候就能看到问题，知道该留意什么。</text>
+<text x="458" y="490" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">3. 一份材料，多个问题：两种掩码</text>
+<text x="585" y="514" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">准确模式（默认）</text>
+<text x="800" y="514" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1b2550">高吞吐模式</text>
+<text x="527.5" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">材料</text>
+<text x="486" y="586.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">材料</text>
+<text x="573.5" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">问1</text>
+<text x="486" y="632.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">问1</text>
+<text x="619.5" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">材料</text>
+<text x="486" y="678.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">材料</text>
+<text x="665.5" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">问2</text>
+<text x="486" y="724.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">问2</text>
+<text x="773.5" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">材料</text>
+<text x="726" y="592.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">材料</text>
+<text x="827.5" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">问1</text>
+<text x="726" y="646.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">问1</text>
+<text x="854.5" y="540" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">问2</text>
+<text x="726" y="673.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">问2</text>
+<text x="585" y="754" font-size="12.5" text-anchor="middle" fill="#48527a">每个问题各读一遍材料</text>
+<text x="800" y="754" font-size="12.5" text-anchor="middle" fill="#48527a">材料只读一遍</text>
+<text x="458" y="790" font-size="14" text-anchor="start" fill="#1b2550">行 = 当前 token，列 = 它能看到的内容，灰色 = 看不到。</text>
+<text x="458" y="816" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">准确模式</text>
+<text x="458" y="842" font-size="14" text-anchor="start" fill="#1b2550">材料和问题互相看。材料会“带着问题”去读，通常更准；</text>
+<text x="458" y="868" font-size="14" text-anchor="start" fill="#1b2550">但 10 个问题就要把材料处理 10 遍。</text>
+<text x="458" y="894" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">高吞吐模式</text>
+<text x="458" y="920" font-size="14" text-anchor="start" fill="#1b2550">材料只看自己；每个问题看材料和自己，问题之间互相看不见。</text>
+<text x="458" y="946" font-size="14" text-anchor="start" fill="#1b2550">各问题的位置编号都从材料末尾重新开始，</text>
+<text x="458" y="972" font-size="14" text-anchor="start" fill="#1b2550">对每个问题来说，就像材料后面只跟着自己。</text>
+<text x="458" y="998" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">代价</text>
+<text x="458" y="1024" font-size="14" text-anchor="start" fill="#1b2550">材料读的时候不知道会问什么，答案可能变化，准确率可能下降。</text>
+<text x="458" y="1050" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">和谁像？</text>
+<text x="458" y="1076" font-size="14" text-anchor="start" fill="#1b2550">DiffusionGemma 也是“提示词不看后面，后面能看提示词”，</text>
+<text x="458" y="1102" font-size="14" text-anchor="start" fill="#1b2550">只是它的提示词用因果注意力，这里的材料内部是双向的。</text>
+<text x="958" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#d6336c">4. 三种题型，怎样算出答案</text>
+<text x="1015" y="179.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">选择题 choice</text>
+<text x="1234" y="170.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">选概率最大的：B</text>
+<text x="1234" y="188.5" font-size="13" text-anchor="middle" fill="#48527a">A 0.03　B 0.95　C 0.02</text>
+<text x="1015" y="261.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">是非题</text>
+<text x="1234" y="252.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">直接返回“是”的概率：0.90</text>
+<text x="1234" y="270.5" font-size="13" text-anchor="middle" fill="#48527a">否 0.10　是 0.90</text>
+<text x="1015" y="343.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">打分题 score</text>
+<text x="1234" y="334.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">按概率加权平均：0.2＋1.4 ＝ 1.6 分</text>
+<text x="1234" y="352.5" font-size="13" text-anchor="middle" fill="#48527a">0 分 0.1　1 分 0.2　2 分 0.7</text>
+<text x="958" y="418" font-size="13.5" text-anchor="start" fill="#1b2550">打分题的结果可以是小数，能表达“介于两档之间”。</text>
+<text x="958" y="441" font-size="13.5" text-anchor="start" fill="#1b2550">官方提醒：返回的 confidence 不等于答对的概率，</text>
+<text x="958" y="464" font-size="13.5" text-anchor="start" fill="#1b2550">用它设门槛前，要先在自己的数据上验证。</text>
+<text x="958" y="536" font-size="18" font-weight="700" text-anchor="start" fill="#2f9e58">5. 它从哪里来</text>
+<text x="1160" y="569.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Ministral 3 8B</text>
+<text x="1160" y="587.5" font-size="13" text-anchor="middle" fill="#48527a">逐字生成的普通大模型</text>
+<text x="1160" y="637.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Nemotron-Labs-Diffusion 8B</text>
+<text x="1160" y="655.5" font-size="13" text-anchor="middle" fill="#48527a">改成扩散模型：学会双向看、猜出 [MASK] 处的词</text>
+<text x="1160" y="705.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">Nemotron 3.5 Decision 8B</text>
+<text x="1160" y="723.5" font-size="13" text-anchor="middle" fill="#48527a">再用 1900 多万条选择、是非、打分题微调</text>
+<text x="958" y="752" font-size="13.5" text-anchor="start" fill="#1b2550">扩散模型本来就会“看前后文、填空”，</text>
+<text x="958" y="775" font-size="13.5" text-anchor="start" fill="#1b2550">所以把填空位置直接当成答题位置，非常自然。</text>
+<text x="958" y="856" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">6. 关键参数</text>
+<text x="965" y="888.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">参数</text>
+<text x="1107" y="888.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">值</text>
+<text x="965" y="915.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">层数 / 隐藏维度</text>
+<text x="1107" y="915.5" font-size="13" text-anchor="start" fill="#1b2550">34 / 4096</text>
+<text x="965" y="942.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">参数量</text>
+<text x="1107" y="942.5" font-size="13" text-anchor="start" fill="#1b2550">84.9 亿，稠密</text>
+<text x="965" y="969.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">Q 头 / KV 头</text>
+<text x="1107" y="969.5" font-size="13" text-anchor="start" fill="#1b2550">32 / 8，每头 128</text>
+<text x="965" y="996.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">前馈中间维度</text>
+<text x="1107" y="996.5" font-size="13" text-anchor="start" fill="#1b2550">14336</text>
+<text x="965" y="1023.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">单次读取上限</text>
+<text x="1107" y="1023.5" font-size="13" text-anchor="start" fill="#1b2550">131072 个 token</text>
+<text x="965" y="1050.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">选项 / 问题上限</text>
+<text x="1107" y="1050.5" font-size="13" text-anchor="start" fill="#1b2550">每题 256 个 / 每次请求 512 题</text>
+<text x="965" y="1077.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">许可证</text>
+<text x="1107" y="1077.5" font-size="13" text-anchor="start" fill="#1b2550">OpenMDW 1.1</text>
+<text x="958" y="1112" font-size="13.5" text-anchor="start" fill="#1b2550">同类模型：Liquid d1、SenseNova-Decision 等。</text>
+</svg>
