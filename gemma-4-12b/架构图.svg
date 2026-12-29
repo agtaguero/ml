@@ -1,0 +1,352 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1312" width="1400" height="1312" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','WenQuanYi Zen Hei',sans-serif">
+<title>Gemma-4-12B 架构图</title>
+<defs><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1b2550"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e8590c"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ff0"/></marker></defs>
+<rect width="1400" height="1312" fill="#ffffff"/>
+<rect x="20" y="96" width="400" height="1192" rx="12" fill="#fbfcff" stroke="#3b5bdb" stroke-width="1.6"/>
+<rect x="36" y="142" width="112" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<rect x="164" y="142" width="112" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="292" y="142" width="112" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="36" y="214" width="112" height="64" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<rect x="164" y="214" width="112" height="64" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<rect x="292" y="214" width="112" height="64" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M92 188 L92 214" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 188 L220 214" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M348 188 L348 214" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="36" y="306" width="368" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M92 278 L92 306" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M220 278 L220 306" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M348 278 L348 306" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="38" y="376" width="364" height="500" rx="10" fill="#f3f7ff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="107" y="410" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="107" y="471" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M232 456 L232 471" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="107" y="518" width="250" height="46" rx="8" fill="#ffe8d1" stroke="#f07f13" stroke-width="1.5"/>
+<path d="M232 503 L232 518" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="107" y="579" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M232 564 L232 579" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="232" cy="639" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M232 611 L232 626" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="107" y="667" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M232 652 L232 667" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="107" y="714" width="250" height="46" rx="8" fill="#ffe1ec" stroke="#e0427c" stroke-width="1.5"/>
+<path d="M232 699 L232 714" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="107" y="775" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M232 760 L232 775" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="232" cy="835" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M232 807 L232 822" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M232 352 L232 410" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="107" cy="433" r="4" fill="#1c6ff0"/>
+<path d="M107 433 L65 433 L65 639 L219 639" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<circle cx="232" cy="657" r="4" fill="#1c6ff0"/>
+<path d="M232 657 L65 657 L65 835 L219 835" fill="none" stroke="#1c6ff0" stroke-width="2.2" marker-end="url(#b)"/>
+<rect x="107" y="900" width="250" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="107" y="946" width="250" height="46" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M232 932 L232 946" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="107" y="1006" width="250" height="46" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<path d="M232 992 L232 1006" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M232 848 L232 900" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="440" y="96" width="480" height="560" rx="12" fill="#fffaf5" stroke="#e8590c" stroke-width="1.6"/>
+<rect x="462" y="146" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="489" y="146" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="516" y="146" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="543" y="146" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="462" y="173" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="489" y="173" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="516" y="173" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="543" y="173" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="462" y="200" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="489" y="200" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="516" y="200" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="543" y="200" width="25" height="25" rx="3" fill="#ffe0c2"/>
+<rect x="460" y="270" width="300" height="46" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="460" y="329" width="300" height="46" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M610 316 L610 329" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="460" y="388" width="300" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M610 375 L610 388" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<circle cx="610" cy="446" r="13" fill="#fff" stroke="#1b2550" stroke-width="1.8"/>
+<path d="M610 420 L610 433" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="460" y="472" width="300" height="32" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<path d="M610 459 L610 472" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="460" y="517" width="300" height="46" rx="8" fill="#eee9ff" stroke="#7c5cdb" stroke-width="1.5"/>
+<path d="M610 504 L610 517" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="777" y="410" width="130" height="72" rx="8" fill="#fff6cf" stroke="#c99a06" stroke-width="1.5"/>
+<path d="M777 446 L623 446" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="440" y="676" width="480" height="312" rx="12" fill="#f8fffb" stroke="#2b8a57" stroke-width="1.6"/>
+<polyline points="462,742.0 464,741.9 466,741.4 468,740.8 470,740.0 472,739.0 474,738.1 476,737.1 478,736.4 480,735.9 482,735.7 484,735.8 486,736.4 488,737.4 490,738.8 492,740.6 494,742.6 496,744.9 498,747.3 500,749.7 502,752.0 504,754.0 506,755.6 508,756.8 510,757.3 512,757.2 514,756.5 516,755.0 518,752.9 520,750.2 522,747.1 524,743.5 526,739.8 528,736.0 530,732.3 532,728.9 534,726.0 536,723.6 538,722.0 540,721.1 542,721.1 544,721.9 546,723.6 548,726.1 550,729.3 552,733.0 554,737.1 556,741.5 558,745.8 560,750.1 562,754.0 564,757.4 566,760.1 568,762.1 570,763.3 572,763.5 574,762.9 576,761.5 578,759.3 580,756.4 582,753.0 584,749.3 586,745.3 588,741.3 590,737.5 592,734.0 594,731.0 596,728.5 598,726.6 600,725.5 602,725.2 604,725.5 606,726.5 608,728.1 610,730.1 612,732.5 614,735.2 616,737.9 618,740.6 620,743.1 622,745.4 624,747.2 626,748.7 628,749.7 630,750.2 632,750.2 634,749.9 636,749.2 638,748.2 640,747.1 642,745.9 644,744.7 646,743.7 648,742.8 650,742.1 652,741.7 654,741.7 656,741.9 658,742.3 660,742.9 662,743.7 664,744.5 666,745.3 668,745.9 670,746.3 672,746.5 674,746.3 676,745.7 678,744.8 680,743.5 682,741.9 684,740.1 686,738.0 688,735.9 690,733.9 692,732.0 694,730.4 696,729.2 698,728.4 700,728.3 702,728.7 704,729.8 706,731.5 708,733.8 710,736.6 712,739.7 714,743.2 716,746.7 718,750.3 720,753.6 722,756.6 724,759.0 726,760.9 728,762.0 730,762.3 732,761.7 734,760.3 736,758.2 738,755.3 740,751.8 742,747.8 744,743.6 746,739.3 748,735.0 750,731.0 752,727.4 754,724.4 756,722.2 758,720.7 760,720.1 762,720.4 764,721.6 766,723.6 768,726.4 770,729.7 772,733.5 774,737.5 776,741.7 778,745.7 780,749.5 782,752.9 784,755.8 786,758.0 788,759.4 790,760.1 792,760.0 794,759.2 796,757.7 798,755.7 800,753.2 802,750.3 804,747.3 806,744.3 808,741.4 810,738.7 812,736.4 814,734.5 816,733.1 818,732.2 820,731.9 822,732.0 824,732.6 826,733.5 828,734.7 830,736.1 832,737.6 834,739.1 836,740.4 838,741.5 840,742.4 842,743.0 844,743.3 846,743.3 848,743.0 850,742.5 852,741.8 854,741.1 856,740.4 858,739.8 860,739.4 862,739.3 864,739.4 866,739.8 868,740.6 870,741.7 872,743.1 874,744.7 876,746.5 878,748.3 880,750.0 882,751.5 884,752.7 886,753.6 888,754.0 890,753.8 892,753.1 894,751.8 896,749.9" fill="none" stroke="#2b8a57" stroke-width="1.6"/>
+<path d="M462.0 716V768" stroke="#94d3a2" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M549.2 716V768" stroke="#94d3a2" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M636.4 716V768" stroke="#94d3a2" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M723.6 716V768" stroke="#94d3a2" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M810.8 716V768" stroke="#94d3a2" stroke-width="1.2" stroke-dasharray="4 3"/>
+<path d="M898.0 716V768" stroke="#94d3a2" stroke-width="1.2" stroke-dasharray="4 3"/>
+<rect x="458" y="806" width="124" height="48" rx="8" fill="#e3f0ff" stroke="#3b82f6" stroke-width="1.5"/>
+<rect x="618" y="806" width="124" height="48" rx="8" fill="#e4f7ea" stroke="#2f9e58" stroke-width="1.5"/>
+<rect x="775" y="806" width="130" height="48" rx="8" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<path d="M582 830 L618 830" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<path d="M742 830 L775 830" fill="none" stroke="#1b2550" stroke-width="1.8" marker-end="url(#k)"/>
+<rect x="440" y="1008" width="480" height="280" rx="12" fill="#fcfaff" stroke="#7c3aed" stroke-width="1.6"/>
+<rect x="456" y="1052" width="448" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="1079" width="448" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="1106" width="448" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="1133" width="448" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="456" y="1160" width="448" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="940" y="96" width="440" height="520" rx="12" fill="#fffafc" stroke="#d6336c" stroke-width="1.6"/>
+<rect x="1032" y="168" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1086" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1113" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1140" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1167" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1194" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1221" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1248" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="168" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="195" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="195" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1113" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1140" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1167" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1194" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1221" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1248" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="195" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="222" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="222" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="222" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="222" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="222" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="222" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="222" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1221" y="222" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1248" y="222" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="222" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="249" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="249" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="249" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="249" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="249" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="249" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="249" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1221" y="249" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1248" y="249" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="249" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="276" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="276" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="276" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="276" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="276" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="276" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="276" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1221" y="276" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1248" y="276" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="276" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="303" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="303" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="303" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="303" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="303" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="303" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="303" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1221" y="303" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1248" y="303" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="303" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="330" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="330" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="330" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="330" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="330" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="330" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="330" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1221" y="330" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1248" y="330" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="330" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="357" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="357" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="357" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="357" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="357" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="357" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="357" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1221" y="357" width="25" height="25" rx="3" fill="#69db7c"/>
+<rect x="1248" y="357" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1275" y="357" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="384" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="384" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="384" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="384" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="384" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="384" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="384" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1221" y="384" width="25" height="25" rx="3" fill="#69db7c"/>
+<rect x="1248" y="384" width="25" height="25" rx="3" fill="#69db7c"/>
+<rect x="1275" y="384" width="25" height="25" rx="3" fill="#edf0f5"/>
+<rect x="1032" y="411" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1059" y="411" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1086" y="411" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1113" y="411" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1140" y="411" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1167" y="411" width="25" height="25" rx="3" fill="#f7a35c"/>
+<rect x="1194" y="411" width="25" height="25" rx="3" fill="#74c0fc"/>
+<rect x="1221" y="411" width="25" height="25" rx="3" fill="#69db7c"/>
+<rect x="1248" y="411" width="25" height="25" rx="3" fill="#69db7c"/>
+<rect x="1275" y="411" width="25" height="25" rx="3" fill="#69db7c"/>
+<rect x="940" y="636" width="440" height="352" rx="12" fill="#fafffb" stroke="#2f9e58" stroke-width="1.6"/>
+<rect x="956" y="680" width="408" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="707" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="734" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="761" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="788" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="940" y="1008" width="440" height="280" rx="12" fill="#f8fbff" stroke="#1c6ff0" stroke-width="1.6"/>
+<rect x="956" y="1052" width="408" height="27" fill="#dfe7ff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="1079" width="408" height="27" fill="#ffffff" stroke="#d5dcf0" stroke-width="1"/>
+<rect x="956" y="1106" width="408" height="27" fill="#f4f6fd" stroke="#d5dcf0" stroke-width="1"/>
+<text x="28" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#14206b">Gemma-4-12B 架构图</text>
+<text x="28" y="76" font-size="16" text-anchor="start" fill="#48527a">无编码器的多模态模型：图片和声音不经过专门的视觉、声音网络，切成小块、做个线性投影，就直接和文字一起进入解码器</text>
+<text x="38" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#3b5bdb">1. 整体流程：三种输入，一个解码器</text>
+<text x="92" y="161.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">图片</text>
+<text x="92" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">切成 48×48 块</text>
+<text x="220" y="161.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">文字</text>
+<text x="220" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">token ID</text>
+<text x="348" y="161.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">声音</text>
+<text x="348" y="179.5" font-size="13" text-anchor="middle" fill="#48527a">切成 40 毫秒段</text>
+<text x="92" y="233.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">★ 图片投影</text>
+<text x="92" y="251.5" font-size="13" text-anchor="middle" fill="#48527a">约 5000 万参数</text>
+<text x="92" y="269.5" font-size="13" text-anchor="middle" fill="#48527a">见第 2 栏</text>
+<text x="220" y="233.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">Embedding</text>
+<text x="220" y="251.5" font-size="13" text-anchor="middle" fill="#48527a">262144</text>
+<text x="220" y="269.5" font-size="13" text-anchor="middle" fill="#48527a">→ 3840</text>
+<text x="348" y="233.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">★ 声音投影</text>
+<text x="348" y="251.5" font-size="13" text-anchor="middle" fill="#48527a">约 246 万参数</text>
+<text x="348" y="269.5" font-size="13" text-anchor="middle" fill="#48527a">见第 3 栏</text>
+<text x="220" y="325.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">按出现顺序拼成一条序列</text>
+<text x="220" y="343.5" font-size="13" text-anchor="middle" fill="#48527a">[1, T, 3840]，之后共用同一套解码器</text>
+<text x="52" y="400" font-size="15" font-weight="700" text-anchor="start" fill="#1d4ed8">DecoderLayer × 48</text>
+<text x="232" y="429.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">x</text>
+<text x="232" y="447.5" font-size="13" text-anchor="middle" fill="#48527a">[1, T, 3840]</text>
+<text x="232" y="492.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="232" y="537.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">GQA + QK-Norm</text>
+<text x="232" y="555.5" font-size="13" text-anchor="middle" fill="#48527a">局部:全局 = 5:1（40 层:8 层）</text>
+<text x="232" y="600.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="232" y="645" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="232" y="688.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="232" y="733.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">GeGLU</text>
+<text x="232" y="751.5" font-size="13" text-anchor="middle" fill="#48527a">3840 → 15360 → 3840</text>
+<text x="232" y="796.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="232" y="841" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="232" y="921.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="232" y="965.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LM Head</text>
+<text x="232" y="983.5" font-size="13" text-anchor="middle" fill="#48527a">→ 262144，与 Embedding 共用权重</text>
+<text x="232" y="1025.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">下一个文字 token</text>
+<text x="232" y="1043.5" font-size="13" text-anchor="middle" fill="#48527a">只输出文字，不输出图片和声音</text>
+<text x="40" y="1096" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">直觉：不请翻译</text>
+<text x="40" y="1122" font-size="13.5" text-anchor="start" fill="#1b2550">常见做法是先请“翻译”（编码器）把图片、声音</text>
+<text x="40" y="1148" font-size="13.5" text-anchor="start" fill="#1b2550">整理成模型好懂的特征。这里直接给原始像素和</text>
+<text x="40" y="1174" font-size="13.5" text-anchor="start" fill="#1b2550">波形，让解码器自己学会看和听。</text>
+<text x="40" y="1200" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">没有新的层</text>
+<text x="40" y="1226" font-size="13.5" text-anchor="start" fill="#1b2550">解码器的骨架和 Gemma 3 12B 一致，变的是输入方式</text>
+<text x="40" y="1252" font-size="13.5" text-anchor="start" fill="#1b2550">和全局层的省缓存细节（见第 6 栏）。</text>
+<text x="458" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#e8590c">2. 图片怎样变成 token</text>
+<text x="516" y="246" font-size="12.5" text-anchor="middle" fill="#48527a">按比例缩放后切块</text>
+<text x="590" y="160" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">例：1024×768 的图，上限 280 个 token</text>
+<text x="590" y="184" font-size="13.5" text-anchor="start" fill="#1b2550">缩放到 912×672，切成 19×14 块</text>
+<text x="590" y="208" font-size="13.5" text-anchor="start" fill="#1b2550">→ 266 个图片 token</text>
+<text x="590" y="232" font-size="13.5" text-anchor="start" fill="#1b2550">每块 48×48×3 = 6912 个原始像素值</text>
+<text x="610" y="289.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm</text>
+<text x="610" y="307.5" font-size="13" text-anchor="middle" fill="#48527a">6912 个像素值</text>
+<text x="610" y="348.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">★ 一次矩阵乘法</text>
+<text x="610" y="366.5" font-size="13" text-anchor="middle" fill="#48527a">6912 → 3840，约 2650 万参数</text>
+<text x="610" y="409.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm</text>
+<text x="610" y="452" font-size="18" font-weight="700" text-anchor="middle" fill="#1b2550">+</text>
+<text x="610" y="493.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">LayerNorm</text>
+<text x="610" y="536.5" font-size="15" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm → Linear</text>
+<text x="610" y="554.5" font-size="13" text-anchor="middle" fill="#48527a">3840 → 3840</text>
+<text x="842" y="433.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">二维位置</text>
+<text x="842" y="451.5" font-size="13" text-anchor="middle" fill="#48527a">横、纵坐标各查一表</text>
+<text x="842" y="469.5" font-size="13" text-anchor="middle" fill="#48527a">两个向量相加</text>
+<text x="458" y="614" font-size="14" font-weight="700" text-anchor="start" fill="#1b2550">全程没有注意力：每块各算各的，互相看不见。</text>
+<text x="458" y="639" font-size="14" text-anchor="start" fill="#1b2550">块与块之间的关系，全部留给后面的 48 层解码器去学。</text>
+<text x="458" y="706" font-size="18" font-weight="700" text-anchor="start" fill="#2b8a57">3. 声音怎样变成 token</text>
+<text x="680" y="788" font-size="12.5" text-anchor="middle" fill="#48527a">每秒 16000 个采样点，每 640 个（40 毫秒）切成一段</text>
+<text x="520" y="826.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">一段波形</text>
+<text x="520" y="844.5" font-size="13" text-anchor="middle" fill="#48527a">640 个数</text>
+<text x="680" y="835.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">RMSNorm</text>
+<text x="840" y="826.5" font-size="14" font-weight="700" text-anchor="middle" fill="#1b2550">★ Linear</text>
+<text x="840" y="844.5" font-size="13" text-anchor="middle" fill="#48527a">640 → 3840</text>
+<text x="458" y="884" font-size="13.5" text-anchor="start" fill="#1b2550">1 秒声音 = 25 个 token；最长 30 秒 = 750 个 token。</text>
+<text x="458" y="910" font-size="13.5" text-anchor="start" fill="#1b2550">连频谱图都不做：常见做法会先把波形换算成“各频率的强弱”。</text>
+<text x="458" y="936" font-size="13.5" text-anchor="start" fill="#1b2550">声音本来就有先后，排在序列里就够了，不另加位置向量。</text>
+<text x="458" y="962" font-size="13.5" text-anchor="start" fill="#1b2550">（解码器里的 RoPE 照常起作用）</text>
+<text x="458" y="1038" font-size="18" font-weight="700" text-anchor="start" fill="#7c3aed">4. 和“带编码器”的做法比一比</text>
+<text x="465" y="1070.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550"></text>
+<text x="557" y="1070.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">Gemma 4 E4B</text>
+<text x="745" y="1070.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">Gemma 4 12B</text>
+<text x="465" y="1097.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">图片</text>
+<text x="557" y="1097.5" font-size="12.5" text-anchor="start" fill="#1b2550">16 层 ViT，约 1.5 亿参数</text>
+<text x="745" y="1097.5" font-size="12.5" text-anchor="start" fill="#1b2550">投影，约 5000 万</text>
+<text x="465" y="1124.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">声音</text>
+<text x="557" y="1124.5" font-size="12.5" text-anchor="start" fill="#1b2550">12 层 Conformer，约 3 亿</text>
+<text x="745" y="1124.5" font-size="12.5" text-anchor="start" fill="#1b2550">投影，约 246 万</text>
+<text x="465" y="1151.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">块间关系</text>
+<text x="557" y="1151.5" font-size="12.5" text-anchor="start" fill="#1b2550">编码器里先看一遍</text>
+<text x="745" y="1151.5" font-size="12.5" text-anchor="start" fill="#1b2550">全靠解码器</text>
+<text x="465" y="1178.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">训练</text>
+<text x="557" y="1178.5" font-size="12.5" text-anchor="start" fill="#1b2550">编码器单独训练好，冻结</text>
+<text x="745" y="1178.5" font-size="12.5" text-anchor="start" fill="#1b2550">从头一起训练</text>
+<text x="458" y="1214" font-size="13.5" text-anchor="start" fill="#1b2550">好处：少跑一套网络，官方称延迟更低；一次微调就能调整整个模型。</text>
+<text x="458" y="1240" font-size="13.5" text-anchor="start" fill="#1b2550">同系列的 26B、31B 用的是更大的视觉编码器（约 5.5 亿参数）。</text>
+<text x="958" y="126" font-size="18" font-weight="700" text-anchor="start" fill="#d6336c">5. 注意力掩码：只有图片能“看后文”</text>
+<text x="1058" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">文</text>
+<text x="1024" y="199" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">文</text>
+<text x="1139" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">图片</text>
+<text x="1024" y="280" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">图片</text>
+<text x="1206.5" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">文</text>
+<text x="1024" y="347.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">文</text>
+<text x="1260.5" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#1b2550">声音</text>
+<text x="1024" y="401.5" font-size="13" font-weight="700" text-anchor="end" fill="#1b2550">声音</text>
+<text x="958" y="470" font-size="13.5" text-anchor="start" fill="#1b2550">行 = 当前 token，列 = 它能看到的内容，灰色 = 看不到。</text>
+<text x="958" y="496" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">同一张图内，图块互相都能看见</text>
+<text x="958" y="522" font-size="13.5" text-anchor="start" fill="#1b2550">一张图没有“先后”，左上角也需要知道右下角有什么。</text>
+<text x="958" y="548" font-size="13.5" font-weight="700" text-anchor="start" fill="#1b2550">文字和声音仍然只看前面</text>
+<text x="958" y="574" font-size="13.5" text-anchor="start" fill="#1b2550">它们有先后顺序。</text>
+<text x="958" y="600" font-size="13.5" text-anchor="start" fill="#1b2550">（此图画的是全局层；局部层另外只看最近 1024 个）</text>
+<text x="958" y="666" font-size="18" font-weight="700" text-anchor="start" fill="#2f9e58">6. 两种注意力层与关键参数</text>
+<text x="965" y="698.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550"></text>
+<text x="1077" y="698.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">局部层 × 40</text>
+<text x="1219" y="698.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">全局层 × 8</text>
+<text x="965" y="725.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">能看多远</text>
+<text x="1077" y="725.5" font-size="13" text-anchor="start" fill="#1b2550">最近 1024 个</text>
+<text x="1219" y="725.5" font-size="13" text-anchor="start" fill="#1b2550">全部，最长 262144</text>
+<text x="965" y="752.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">Q 头</text>
+<text x="1077" y="752.5" font-size="13" text-anchor="start" fill="#1b2550">16 × 256 维</text>
+<text x="1219" y="752.5" font-size="13" text-anchor="start" fill="#1b2550">16 × 512 维</text>
+<text x="965" y="779.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">K/V 头</text>
+<text x="1077" y="779.5" font-size="13" text-anchor="start" fill="#1b2550">8 组</text>
+<text x="1219" y="779.5" font-size="13" text-anchor="start" fill="#1b2550">1 组，且 V 直接用 K</text>
+<text x="965" y="806.5" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">RoPE</text>
+<text x="1077" y="806.5" font-size="13" text-anchor="start" fill="#1b2550">全部维度</text>
+<text x="1219" y="806.5" font-size="13" text-anchor="start" fill="#1b2550">只转 25% 的维度</text>
+<text x="958" y="842" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">为什么全局层这么省？</text>
+<text x="958" y="868" font-size="13" text-anchor="start" fill="#1b2550">只有它的缓存会随上下文变长。V 沿用 K 的投影结果，两者只有</text>
+<text x="958" y="894" font-size="13" text-anchor="start" fill="#1b2550">被 RoPE 转动的 25% 不同，可以少存：论文称省 37.5%。</text>
+<text x="958" y="920" font-size="13" font-weight="700" text-anchor="start" fill="#1b2550">总参数约 119.6 亿，稠密；没有 E4B 的逐层嵌入和跨层共享</text>
+<text x="958" y="946" font-size="13" text-anchor="start" fill="#1b2550">词表 262144　前馈 15360　隐藏维度 3840</text>
+<text x="958" y="1038" font-size="18" font-weight="700" text-anchor="start" fill="#1c6ff0">7. 代价：token 给少了，看不清小字</text>
+<text x="965" y="1070.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">信息图问答，越高越好</text>
+<text x="1115" y="1070.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">E4B</text>
+<text x="1201" y="1070.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">12B</text>
+<text x="1287" y="1070.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">26B</text>
+<text x="965" y="1097.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">每图最多 1120 token</text>
+<text x="1115" y="1097.5" font-size="12.5" text-anchor="start" fill="#1b2550">70.0</text>
+<text x="1201" y="1097.5" font-size="12.5" text-anchor="start" fill="#1b2550">88.4</text>
+<text x="1287" y="1097.5" font-size="12.5" text-anchor="start" fill="#1b2550">89.3</text>
+<text x="965" y="1124.5" font-size="12.5" font-weight="700" text-anchor="start" fill="#1b2550">每图最多 280 token</text>
+<text x="1115" y="1124.5" font-size="12.5" text-anchor="start" fill="#1b2550">54.8</text>
+<text x="1201" y="1124.5" font-size="12.5" text-anchor="start" fill="#1b2550">58.7</text>
+<text x="1287" y="1124.5" font-size="12.5" text-anchor="start" fill="#1b2550">77.8</text>
+<text x="958" y="1160" font-size="13.5" text-anchor="start" fill="#1b2550">数据来自官方技术报告（InfographicVQA）。</text>
+<text x="958" y="1186" font-size="13.5" text-anchor="start" fill="#1b2550">token 充足时，12B 接近带编码器的 26B；</text>
+<text x="958" y="1212" font-size="13.5" text-anchor="start" fill="#1b2550">减到 280 个，12B 掉得最多。读文档、小字时要给足 token。</text>
+<text x="958" y="1238" font-size="13.5" text-anchor="start" fill="#1b2550">三者大小不同，差距不全由“有没有编码器”造成。</text>
+<text x="958" y="1264" font-size="13.5" text-anchor="start" fill="#1b2550">每图上限可选 70、140、280、560、1120。</text>
+</svg>
